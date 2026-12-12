@@ -1,0 +1,1251 @@
+[
+  {
+    "id": 1,
+    "title": "A Word at Low Tide",
+    "textbookTitle": "Slang and Language Change",
+    "discipline": "Communication Studies",
+    "skill": "Sequence markers",
+    "location": "Harbor sound archive",
+    "synopsis": "Four recordings disagree about a harbor expression. Restore their order before the listening booth opens.",
+    "stakes": "A mistaken caption would credit an advertiser for a word already in use on the docks.",
+    "briefing": "Listen for changes of speaker and audience. Give each stage a number and a short verb.",
+    "skillGuide": {
+      "rule": "Catch words such as first, later and meanwhile. Number events in the order they happened.",
+      "example": "“Before the poster appeared, the crew had a signal.” Write 1 crew signal, 2 poster."
+    },
+    "vocabulary": [
+      {
+        "word": "attitudes",
+        "meaning": "ways people think or feel about something",
+        "example": "The callers expressed different attitudes toward the new name."
+      },
+      {
+        "word": "constantly",
+        "meaning": "again and again",
+        "example": "The tide line was constantly moving."
+      },
+      {
+        "word": "construct",
+        "meaning": "build or put together",
+        "example": "The editors construct a timeline from several voices."
+      },
+      {
+        "word": "evolving",
+        "meaning": "changing over time",
+        "example": "The evolving greeting gained another meaning."
+      },
+      {
+        "word": "expanding",
+        "meaning": "growing in size or reach",
+        "example": "The expanding audience included visitors."
+      },
+      {
+        "word": "identity",
+        "meaning": "a sense of who someone is",
+        "example": "A local nickname became part of the crew’s identity."
+      },
+      {
+        "word": "inevitable",
+        "meaning": "certain to happen",
+        "example": "A change of meaning was possible, but hardly inevitable."
+      },
+      {
+        "word": "phenomenon",
+        "meaning": "something that can be observed",
+        "example": "The researcher recorded the same phenomenon at two markets."
+      },
+      {
+        "word": "reinforces",
+        "meaning": "makes stronger",
+        "example": "A shared joke reinforces the feeling of belonging."
+      },
+      {
+        "word": "widespread",
+        "meaning": "found across many places or groups",
+        "example": "The expression became widespread among ferry passengers."
+      }
+    ],
+    "lecture": {
+      "speaker": "Ina Vale",
+      "role": "Harbor oral historian",
+      "sections": [
+        {
+          "title": "A box with four voices",
+          "text": "When you walk into the harbor booth, you will hear someone say, “We're lantern.” What would you do? Reach for a light? In our invented port of Bell Quay, the answer once depended on who was speaking and what your hands were doing. The exhibition team has four recordings, but the file names show when a volunteer copied them. They tell us nothing about the order of the events inside. One beautifully clear recording is an advertisement. Its sound quality has already persuaded a designer to call it the original. Let's construct a different timeline from the voices themselves.\n\nFirst came a repair crew on the evening ferry. A worker holding a heavy panel needed to know when a second worker had a firm grip. “We're lantern” meant “you can let go now.” A lamp usually hung over the place where they passed the panel. That is one worker's explanation for the word. We have no recording of anybody inventing it."
+        },
+        {
+          "title": "Out of the workshop",
+          "text": "Next, off duty, two crew members used the expression at a soup counter. One held a bowl while the other found a chair. The vendor remembered the words because she nearly turned on another light. They laughed and explained. After that evening the vendor began saying it when a customer's lunch was ready to carry. Notice the small change. Nobody at the counter needed to take the weight of a metal panel. The words now announced that a handover could begin. A customer who heard the vendor regularly started using them at the next stall.\n\nMeanwhile, back in the workshop, people kept the older meaning. Language is constantly evolving, but an expanding audience does not wipe the first use away. Shared language sometimes reinforces an identity. A worker told us she liked hearing a colleague's voice in the phrase even when she was only buying soup."
+        },
+        {
+          "title": "Who gets the credit?",
+          "text": "Only later did the ferry office put “We're lantern” on a poster. Its designer had heard the phrase while collecting lunch. The poster used it to mean the whole port was ready to welcome visitors. Finally, a passenger recorded a message asking whether every shop in town sold lamps. The question shows the poster reached a new listener. It does not show the visitor adopted the phrase. Nor can four clips establish how widespread the expression became.\n\nListen to the attitudes in those voices. The designer calls the change inevitable. The vendor recalls having to explain the joke to nearly every new customer. Her account suggests that people did some work to make the new sense travel. For the Atlas, keep the poster. It documents a genuine phenomenon. Just put its credit under “public campaign,” and leave a space under “first person to say it.” An honest empty space is part of the history too."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "order",
+      "title": "Restore the harbor recordings",
+      "instructions": "Order these recorded events from earliest to latest.",
+      "items": [
+        {
+          "id": "i1",
+          "text": "A visitor asks about lamps.",
+          "answer": 4,
+          "feedback": "Finally, the passenger responds to the poster."
+        },
+        {
+          "id": "i2",
+          "text": "Workers coordinate a panel handover.",
+          "answer": 1,
+          "feedback": "First, the crew use the phrase under the hanging lamp."
+        },
+        {
+          "id": "i3",
+          "text": "The ferry office welcomes visitors.",
+          "answer": 3,
+          "feedback": "Only later does the office borrow the lunch-counter expression."
+        },
+        {
+          "id": "i4",
+          "text": "A vendor hears the crew at dinner.",
+          "answer": 2,
+          "feedback": "Next, off duty, workers use the signal at the counter."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What does the signal allow the first worker to do?",
+        "options": [
+          "Turn on a lamp",
+          "Let go of a panel",
+          "Open the ferry gate"
+        ],
+        "answer": 1,
+        "explanation": "The second worker has a firm grip."
+      },
+      {
+        "question": "What do the file names date?",
+        "options": [
+          "The copying of recordings",
+          "The invention of the phrase",
+          "The launch of the campaign"
+        ],
+        "answer": 0,
+        "explanation": "Volunteers named the files when they copied them."
+      },
+      {
+        "question": "What stayed the same at the counter?",
+        "options": [
+          "The speakers worked on metal",
+          "The customer needed a lamp",
+          "Someone was ready for a handover"
+        ],
+        "answer": 2,
+        "explanation": "The vendor applied the readiness signal to lunch."
+      },
+      {
+        "question": "What does “meanwhile” tell you?",
+        "options": [
+          "The older use continued alongside the newer one",
+          "The poster appeared before the dinner",
+          "The visitor worked in the shop"
+        ],
+        "answer": 0,
+        "explanation": "The speaker returns to the workshop while the counter use spreads."
+      },
+      {
+        "question": "Which caption fits the evidence?",
+        "options": [
+          "First spoken by the poster designer",
+          "Used on the ferry before the campaign",
+          "Adopted by every visitor"
+        ],
+        "answer": 1,
+        "explanation": "The designer heard it at lunch and the vendor heard it from workers."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "A designer says, “The poster brought the words to new ears.” Agree using evidence.",
+        "options": [
+          "Yes. The passenger asked about its wording.",
+          "Yes. Every shop sold lamps.",
+          "Yes. The designer invented the expression."
+        ],
+        "answer": 0,
+        "explanation": "The passenger’s recording documents a new listener."
+      },
+      {
+        "prompt": "A volunteer calls the first clip “original.” Clarify the claim.",
+        "options": [
+          "Does clear sound prove ownership?",
+          "Shall we remove the earliest use?",
+          "Do you mean earliest recorded use or the moment of invention?"
+        ],
+        "answer": 2,
+        "explanation": "These require different evidence."
+      },
+      {
+        "prompt": "The vendor asks you to paraphrase her change.",
+        "options": [
+          "You stopped using the word.",
+          "You used a crew signal to tell people lunch was ready.",
+          "You transferred a lamp to a passenger."
+        ],
+        "answer": 1,
+        "explanation": "This captures the new setting and retained idea of readiness."
+      }
+    ],
+    "reflection": {
+      "prompt": "Describe the gap between the first clip and an origin story.",
+      "model": "The crew clip gives us an early use. We still lack evidence identifying the person who first said it."
+    },
+    "debrief": {
+      "finding": "The ferry office borrowed a phrase already circulating between crew and counter. The Atlas credits the campaign and leaves authorship open.",
+      "transfer": "When you hear a new expression, record who said it, to whom, and what happened next."
+    }
+  },
+  {
+    "id": 2,
+    "title": "The Unfinished Bridge",
+    "textbookTitle": "The Genius Within",
+    "discipline": "Child Psychology",
+    "skill": "Examples",
+    "location": "Learning workshop",
+    "synopsis": "A prize card describes one child as a born engineer. Examine what the workshop actually observed.",
+    "stakes": "The workshop will use the caption to decide who gets a place at its next session.",
+    "briefing": "Listen for an observation after each claim. Note the action you could see and the suggested explanation separately.",
+    "skillGuide": {
+      "rule": "Write a short claim. After “for example,” add one concrete action that illustrates it.",
+      "example": "“She checked her idea: she moved the weight.” Note checking → moved weight."
+    },
+    "vocabulary": [
+      {
+        "word": "devoted",
+        "meaning": "gave time or effort to something",
+        "example": "Min devoted a morning to the hinge."
+      },
+      {
+        "word": "exhibit",
+        "meaning": "show",
+        "example": "Different tasks can exhibit different skills."
+      },
+      {
+        "word": "inconsistencies",
+        "meaning": "details that do not fit together",
+        "example": "The two score sheets contained inconsistencies."
+      },
+      {
+        "word": "motivation",
+        "meaning": "a reason or desire to act",
+        "example": "Having a real passenger gave the team motivation."
+      },
+      {
+        "word": "predominant",
+        "meaning": "most common or noticeable",
+        "example": "Drawing was the predominant activity that morning."
+      },
+      {
+        "word": "strategy",
+        "meaning": "a planned way to do something",
+        "example": "His strategy was to change one piece each time."
+      },
+      {
+        "word": "underlying",
+        "meaning": "beneath the surface or helping explain something",
+        "example": "The question revealed an underlying interest in balance."
+      }
+    ],
+    "lecture": {
+      "speaker": "Sol Neri",
+      "role": "Workshop observer",
+      "sections": [
+        {
+          "title": "A prize without a photograph",
+          "text": "Our next Atlas object is a bridge made from folded paper. There is a prize card beside it, but the object you are looking at never carried a prize. It never even carried the little wooden train. In this fictional workshop, three children were invited to find ways across a gap between tables. An observer wrote “born engineer” on a card at the end. Years later someone clipped it to the bridge. Before we decide what to print, let's ask what examples the observer actually recorded.\n\nThe first page describes Emi, who immediately made a neat drawing of an arch. Drawing was the predominant activity at her table. She devoted most of the opening minutes to the picture. The observer initially took the drawing as an example of advance planning. Then Emi explained that she was drawing the bridge she could see through the window. Her explanation changes what that particular drawing can tell us. It could still exhibit skill at looking closely."
+        },
+        {
+          "title": "One change at a time",
+          "text": "On the next page, Bo slides a paper support toward the middle and tries the train again. He keeps the same train, the same span and the same sheet of paper. When the bridge bends, he puts the support back. This is an example of a strategy: change one thing and look for a difference. Nobody timed Bo. We cannot use this note to say he was the fastest child. The underlying idea is easier to see in his repeated action than in the shape of the finished bridge.\n\nNow listen to a different example. Rai had stopped folding altogether. An assistant brought over a wooden passenger who needed to visit a friend across the gap. Rai returned to the table and asked which train the passenger could ride. The new purpose seemed to change Rai's motivation. The assistant also sat down beside Rai for the first time. We cannot separate the effect of the story from the effect of that company."
+        },
+        {
+          "title": "An invitation for next time",
+          "text": "There are inconsistencies between the notes and the prize card. The card mentions a bridge that carried a train. The paper bridge donated to the Atlas folded before the train reached its middle. More importantly, none of the three pages names the child who received the card. Even if we could repair that missing link, one afternoon would be a narrow basis for deciding which children should return.\n\nTry an invitation that follows the evidence. Ask Emi to draw what she notices before a test, ask Bo to explain what he will keep the same, and let Rai choose a reason for moving a passenger. These invitations build on actions we actually saw. They also leave each child room to surprise us. The unfinished bridge can go on display as an object from a workshop where children tried different things. If you have to choose between a grand label and a small example, listen once more to the sound of Bo moving just one support."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "match",
+      "title": "Reattach the observation slips",
+      "instructions": "Match each observed action to its best supported interpretation.",
+      "columns": [
+        {
+          "id": "looking",
+          "label": "Close observation"
+        },
+        {
+          "id": "testing",
+          "label": "Controlled comparison"
+        },
+        {
+          "id": "purpose",
+          "label": "Possible change in motivation"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "Copies the arch outside the window.",
+          "answer": "looking",
+          "feedback": "Emi says what she drew."
+        },
+        {
+          "id": "i2",
+          "text": "Moves only the support.",
+          "answer": "testing",
+          "feedback": "Bo keeps the other details constant."
+        },
+        {
+          "id": "i3",
+          "text": "Returns when a passenger needs transport.",
+          "answer": "purpose",
+          "feedback": "Rai returns after a purpose and company appear."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What did Emi say she was drawing?",
+        "options": [
+          "A design for tomorrow",
+          "A view through the window",
+          "Bo’s bridge"
+        ],
+        "answer": 1,
+        "explanation": "Her explanation identifies an existing arch."
+      },
+      {
+        "question": "What did Bo deliberately change?",
+        "options": [
+          "The train",
+          "The length of paper",
+          "The position of a support"
+        ],
+        "answer": 2,
+        "explanation": "The train, span and paper stayed the same."
+      },
+      {
+        "question": "Which second change complicates Rai’s example?",
+        "options": [
+          "An assistant sat beside Rai",
+          "The gap became smaller",
+          "Emi took the passenger"
+        ],
+        "answer": 0,
+        "explanation": "Company arrived together with the story."
+      },
+      {
+        "question": "Which inference about Bo is justified?",
+        "options": [
+          "He won the prize",
+          "He tested one difference at a time",
+          "He worked faster than Emi"
+        ],
+        "answer": 1,
+        "explanation": "The observation records a comparison and gives no times."
+      },
+      {
+        "question": "Why keep the object and card distinct?",
+        "options": [
+          "The card rejects paper bridges",
+          "The donor built the train",
+          "The card mentions success while this bridge folded"
+        ],
+        "answer": 2,
+        "explanation": "Their descriptions conflict and the recipient is unnamed."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "An editor asks for an example of careful testing.",
+        "options": [
+          "Bo won a prize.",
+          "Bo moved a support while keeping the train and span fixed.",
+          "Bo preferred paper."
+        ],
+        "answer": 1,
+        "explanation": "The unchanged conditions make the example specific."
+      },
+      {
+        "prompt": "Someone says Rai needed help. Ask for clarification.",
+        "options": [
+          "Do you mean the passenger story or the assistant’s company?",
+          "Can we announce the winner?",
+          "Should every child build the same arch?"
+        ],
+        "answer": 0,
+        "explanation": "Both changes occurred together."
+      },
+      {
+        "prompt": "Invite an opinion about Emi’s next session.",
+        "options": [
+          "Who is the cleverest?",
+          "Did the drawing show the window?",
+          "How might we let Emi use close observation during a test?"
+        ],
+        "answer": 2,
+        "explanation": "This invites ideas grounded in the observed action."
+      }
+    ],
+    "reflection": {
+      "prompt": "Choose one observation and give two plausible interpretations.",
+      "model": "Rai returned after a story and after an adult sat down. A meaningful task or company could have encouraged the return."
+    },
+    "debrief": {
+      "finding": "The display pairs each child with an observed action. The card’s recipient remains unknown.",
+      "transfer": "When someone describes a learner with a broad label, ask for a specific example and the conditions around it."
+    }
+  },
+  {
+    "id": 3,
+    "title": "The Brass Chair",
+    "textbookTitle": "Social Status: Flaunting Your Success",
+    "discipline": "Sociology",
+    "skill": "Key terms and definitions",
+    "location": "Assembly hall",
+    "synopsis": "A chair at the head of a table has acquired a wealthy owner in the exhibition draft. Trace who really occupied it.",
+    "stakes": "A misleading caption would erase the work that earned a place at the meeting.",
+    "briefing": "Leave room beside each term for a plain definition and a detail from the chair’s history.",
+    "skillGuide": {
+      "rule": "Listen for phrases such as “by this I mean.” Write the term, its meaning and one example.",
+      "example": "“A rota is a list of turns.” Note rota = whose turn."
+    },
+    "vocabulary": [
+      {
+        "word": "attaining",
+        "meaning": "reaching or achieving",
+        "example": "Attaining a place on the rota took an evening of service."
+      },
+      {
+        "word": "consumption",
+        "meaning": "using or buying goods and services",
+        "example": "The ledger tracks household consumption of fuel."
+      },
+      {
+        "word": "global",
+        "meaning": "involving the whole world",
+        "example": "A global audience saw the photograph."
+      },
+      {
+        "word": "hierarchies",
+        "meaning": "systems with different levels of rank",
+        "example": "Two committees used different hierarchies."
+      },
+      {
+        "word": "income",
+        "meaning": "money received over a period of time",
+        "example": "The interview asked about weekly income."
+      },
+      {
+        "word": "status",
+        "meaning": "standing or position within a group",
+        "example": "Her status changed when the meeting began."
+      },
+      {
+        "word": "symbols",
+        "meaning": "things that stand for ideas",
+        "example": "The clubs chose different symbols for service."
+      }
+    ],
+    "lecture": {
+      "speaker": "Mai Alder",
+      "role": "Community collections curator",
+      "sections": [
+        {
+          "title": "A photograph cuts off the door",
+          "text": "In the first photograph of our imaginary assembly hall, a woman sits in a brass chair at the head of a long table. Everybody else sits on wood. The exhibition draft says the woman must have had the highest income in the district. Look more closely. The camera has cut off the door where the seating instructions used to hang. To understand this chair we need some definitions and a wider frame.\n\nIncome means money someone receives over a period of time. A weekly wage would count. A photograph of a seat gives us no weekly wage. Consumption means acquiring or using goods and services. A receipt for an expensive chair could tell us something about a purchase. Even then we would need to know who paid. In this case the hall ledger says the neighborhood association bought the brass chair secondhand. Nobody took it home after meetings."
+        },
+        {
+          "title": "Whose turn is it?",
+          "text": "Status means the standing a person has within a group. Notice the last words: within a group. In the assembly, the person in the brass chair got the first opportunity to speak. That opportunity gave the seat a particular status. The missing door notice explained how people qualified. Anyone who finished an evening shift cleaning the shared kitchen could put their name on a list. At each meeting the next person on that list took the chair. Attaining the place depended on service and a turn, at least according to the written rule.\n\nHierarchies are arrangements of higher and lower positions. The assembly had a small hierarchy of speaking turns. The person in brass spoke first. Other members followed in the order they raised their hands. We found no rule giving the first speaker an extra vote. Here is a useful question to write beside any photograph of a hierarchy: higher for which purpose? Speaking order and voting power can give different answers."
+        },
+        {
+          "title": "The chair changes rooms",
+          "text": "Symbols are objects or signs that stand for an idea in a particular setting. For members entering the hall, the brass chair could stand for kitchen service. Later, the association lent the very same chair to a shop window. The shop advertised polishing cloths. Its assistant placed a dusty wooden stool beside the shining brass. A new customer might reasonably take brightness as the point of the display. The chair had not acquired a new owner or a new price. The surrounding objects and words had changed.\n\nOnce the photograph enters a global picture collection, even local knowledge of the kitchen can disappear. Put the door notice beside the photograph in the Atlas. We can now tell a visitor how the place was assigned. We still cannot tell them how rich the unidentified sitter was, or whether every volunteer found it equally easy to give an evening. Those are different questions, and the hall ledger has no answers for them."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "match",
+      "title": "Rebuild the caption index",
+      "instructions": "Match each slip to the term it illustrates.",
+      "columns": [
+        {
+          "id": "income",
+          "label": "Income"
+        },
+        {
+          "id": "consumption",
+          "label": "Consumption"
+        },
+        {
+          "id": "hierarchy",
+          "label": "Hierarchy"
+        },
+        {
+          "id": "symbol",
+          "label": "Symbol"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "A weekly wage recorded in a ledger.",
+          "answer": "income",
+          "feedback": "A wage is money received over time."
+        },
+        {
+          "id": "i2",
+          "text": "The association buys a used chair.",
+          "answer": "consumption",
+          "feedback": "The purchase is an example of acquiring goods."
+        },
+        {
+          "id": "i3",
+          "text": "One member speaks before the raised hands.",
+          "answer": "hierarchy",
+          "feedback": "Speaking order ranks opportunities."
+        },
+        {
+          "id": "i4",
+          "text": "The seat represents an evening of service.",
+          "answer": "symbol",
+          "feedback": "The object stands for a shared idea."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "Who paid for the chair?",
+        "options": [
+          "The sitter",
+          "The polishing shop",
+          "The association"
+        ],
+        "answer": 2,
+        "explanation": "The hall ledger identifies the buyer."
+      },
+      {
+        "question": "What did taking the chair give a member?",
+        "options": [
+          "The first speaking turn",
+          "A second vote",
+          "A weekly wage"
+        ],
+        "answer": 0,
+        "explanation": "The rule concerned speaking order."
+      },
+      {
+        "question": "How did a name enter the list?",
+        "options": [
+          "Through an auction",
+          "After a kitchen shift",
+          "By buying a cloth"
+        ],
+        "answer": 1,
+        "explanation": "Kitchen volunteers could enter their names."
+      },
+      {
+        "question": "Why was the wooden stool in the shop window?",
+        "options": [
+          "To show a lower speaking rank",
+          "To mark a cleaning shift",
+          "To set off the shine of the brass"
+        ],
+        "answer": 2,
+        "explanation": "The shop sold polishing cloths."
+      },
+      {
+        "question": "What evidence would answer the draft’s income claim most directly?",
+        "options": [
+          "Records of earnings for the sitter and district residents",
+          "Another photograph of polished brass",
+          "The list of meeting dates"
+        ],
+        "answer": 0,
+        "explanation": "Highest income requires comparable earnings for the relevant people."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Invite a colleague’s reading of the shop display.",
+        "options": [
+          "Did you buy the chair?",
+          "What might a customer infer from the stool beside the brass?",
+          "Where is the voter list?"
+        ],
+        "answer": 1,
+        "explanation": "The question invites interpretation of the shop setting."
+      },
+      {
+        "prompt": "Paraphrase the seating rule.",
+        "options": [
+          "A volunteer takes a turn after serving in the kitchen.",
+          "The highest bidder speaks first.",
+          "A cleaner receives two votes."
+        ],
+        "answer": 0,
+        "explanation": "Both service and turn-taking matter."
+      },
+      {
+        "prompt": "The group begins debating fashionable furniture. Bring it back.",
+        "options": [
+          "Which style sells best?",
+          "Should we polish everything?",
+          "Which document tells us what the chair meant at this meeting?"
+        ],
+        "answer": 2,
+        "explanation": "The door notice anchors discussion in the case."
+      }
+    ],
+    "reflection": {
+      "prompt": "Describe the chair from the doorway of the hall and then from outside the shop.",
+      "model": "In the hall the chair represented a volunteer’s speaking turn. In the shop its shine demonstrated a polishing cloth."
+    },
+    "debrief": {
+      "finding": "The door notice restores the rule behind the photograph. The sitter’s earnings remain unknown.",
+      "transfer": "When identifying status symbols, ask which audience recognized them and what privilege they actually carried."
+    }
+  },
+  {
+    "id": 4,
+    "title": "The Arrow on Platform Nine",
+    "textbookTitle": "The Art of Marketing in a Global Culture",
+    "discipline": "Business",
+    "skill": "Symbols and abbreviations",
+    "location": "Transit print room",
+    "synopsis": "Two campaign proofs use the same arrow. Recover the brief before the Atlas prints an invitation that sends visitors to the wrong door.",
+    "stakes": "Only one proof has room for a direction and a reason to visit.",
+    "briefing": "Keep a small key for your shorthand. Distinguish the team’s goal, the action visitors took and the revision.",
+    "skillGuide": {
+      "rule": "Choose marks you can read back aloud. Record what a mark means each time its meaning could change.",
+      "example": "Use “obs.” for observation and “rev.” for revision. “Obs. → gate” records a walk to the gate."
+    },
+    "vocabulary": [
+      {
+        "word": "enables",
+        "meaning": "makes something possible",
+        "example": "The extra panel enables the team to show a map."
+      },
+      {
+        "word": "guaranteed",
+        "meaning": "certain or promised",
+        "example": "Delivery was guaranteed by noon."
+      },
+      {
+        "word": "ideological",
+        "meaning": "related to a set of beliefs or values",
+        "example": "The debate had an ideological side about who owns public space."
+      },
+      {
+        "word": "media",
+        "meaning": "channels used to communicate",
+        "example": "The team compared printed and recorded media."
+      },
+      {
+        "word": "promote",
+        "meaning": "encourage support for or interest in",
+        "example": "A station poster can promote an exhibition."
+      }
+    ],
+    "lecture": {
+      "speaker": "Farah Linn",
+      "role": "Exhibition campaign editor",
+      "sections": [
+        {
+          "title": "Two jobs for one arrow",
+          "text": "I have two proofs on the print table. Both contain a blue arrow beside the words “Come further.” One was meant for the wall inside our fictional station. The other was meant for a page that people could read anywhere. The printing team has lost the brief, so our job is to recover the purpose of each version. Write a little key before we start. I use G for goal, O for observation and R for revision. Choose your own marks if mine slow you down.\n\nThe goal was to promote the exhibition and help people find its entrance. Those sound like a single job until you imagine a visitor actually stepping off a train. The entrance was down the left passage. The first arrow pointed right because the designer wanted a picture of moving forward. On a magazine page, turning the paper enables you to view the arrow from almost any angle. On a station wall the arrow sits beside real passages."
+        },
+        {
+          "title": "Walk the route",
+          "text": "In our invented rehearsal an editor invited two visitors to describe what they thought the wall proof meant. Neither received directions beforehand. One walked right toward the ticket gate. The other stayed at the poster and said the arrow suggested an exciting journey. Put both responses under observation. A wrong turn is an action we saw. An exciting journey is an idea someone reported. If your shorthand just says “arrow works,” you have thrown away that difference.\n\nThe media team also read the slogan aloud for a short announcement. Without the arrow, a listener heard “Come further” as an invitation to travel beyond the station. Translation was not the only issue here. The listener already spoke the language of the slogan. What was missing was the name of the destination. No wording is guaranteed to work in every setting. This rehearsal did not establish how common any of these readings would be across a global audience."
+        },
+        {
+          "title": "Read back the brief",
+          "text": "Here is the revision for the station. Turn the arrow left and place the gallery name beside it. Keep the invitation on a second line. For the page version, keep the drawing of movement but add a small map with a named station exit. For the announcement, say the destination and the left passage aloud. If your notebook uses the same arrow to mean “causes,” “turn left” and “next step,” read the line back now. A symbol saves time only when you can restore its meaning.\n\nOne colleague asked whether the campaign was ideological. By that she meant whether it expressed a belief about public space. She noticed that the original invitation pictured only confident, fast-moving visitors. That is a question about whom the invitation imagines, distinct from which way the sign points. Keep it on the next rehearsal sheet. Today the printer needs three things from us: the name on the wall, the direction of the passage and the purpose of the page map. With those recovered, the Atlas can invite its public through the correct door."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Decode the print-room notes",
+      "instructions": "Read these short notes back to yourself. File each under its role in the brief.",
+      "columns": [
+        {
+          "id": "goal",
+          "label": "G · goal"
+        },
+        {
+          "id": "obs",
+          "label": "O · observation"
+        },
+        {
+          "id": "rev",
+          "label": "R · revision"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "Reach gallery + find door",
+          "answer": "goal",
+          "feedback": "The team named promotion and navigation as goals."
+        },
+        {
+          "id": "i2",
+          "text": "Visitor → right gate",
+          "answer": "obs",
+          "feedback": "This records the observed wrong turn."
+        },
+        {
+          "id": "i3",
+          "text": "Wall: ← + gallery name",
+          "answer": "rev",
+          "feedback": "The revised wall sign pairs direction and destination."
+        },
+        {
+          "id": "i4",
+          "text": "Voice: “beyond station”?",
+          "answer": "obs",
+          "feedback": "A listener described this reading."
+        },
+        {
+          "id": "i5",
+          "text": "Page: map + named exit",
+          "answer": "rev",
+          "feedback": "The revision supplies a route for readers away from the station."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "Where is the gallery entrance?",
+        "options": [
+          "Left passage",
+          "Right gate",
+          "Beyond the next station"
+        ],
+        "answer": 0,
+        "explanation": "The entrance is down the left passage."
+      },
+      {
+        "question": "Why did the designer originally point right?",
+        "options": [
+          "The platform had moved",
+          "The arrow suggested forward movement",
+          "The gallery asked for it"
+        ],
+        "answer": 1,
+        "explanation": "The designer intended a picture of movement."
+      },
+      {
+        "question": "Which note captures an action someone actually took?",
+        "options": [
+          "Audience likes speed",
+          "All visitors prefer blue",
+          "Visitor walked right to gate"
+        ],
+        "answer": 2,
+        "explanation": "The team saw one visitor walk right."
+      },
+      {
+        "question": "What was missing from the spoken invitation?",
+        "options": [
+          "A ticket price",
+          "A destination name",
+          "A second speaker"
+        ],
+        "answer": 1,
+        "explanation": "The listener could not identify where to go."
+      },
+      {
+        "question": "Why keep separate revisions for wall and page?",
+        "options": [
+          "One sits beside actual passages while the other can be read elsewhere",
+          "All readers know the exit",
+          "Wall signs require more global language"
+        ],
+        "answer": 0,
+        "explanation": "Location changes the practical meaning of the arrow."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Give an opinion the printer can act on.",
+        "options": [
+          "Blue always fails.",
+          "Everyone misread it.",
+          "I would put the gallery name beside the left arrow."
+        ],
+        "answer": 2,
+        "explanation": "The proposed change addresses direction and destination."
+      },
+      {
+        "prompt": "A colleague blames translation alone. Disagree with evidence.",
+        "options": [
+          "The listener spoke the language and still lacked a destination.",
+          "No visitors read signs.",
+          "The poster had no words."
+        ],
+        "answer": 0,
+        "explanation": "A fluent listener also misread the invitation."
+      },
+      {
+        "prompt": "Offer an example of two readings of one design.",
+        "options": [
+          "Two people bought tickets.",
+          "One walked right and another imagined a journey.",
+          "Every visitor turned left."
+        ],
+        "answer": 1,
+        "explanation": "Both interpretations came from the wall rehearsal."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write one shorthand note that another editor could reliably read back.",
+      "model": "R wall: ← left passage + gallery name. The revision joins a direction to a named destination."
+    },
+    "debrief": {
+      "finding": "The restored brief gives the station, page and spoken invitation a distinct treatment. The rehearsal documents possible readings.",
+      "transfer": "Test your shorthand by reading it aloud as a complete instruction."
+    }
+  },
+  {
+    "id": 5,
+    "title": "The Bell That Nobody Heard",
+    "textbookTitle": "Memory",
+    "discipline": "Cognitive Psychology",
+    "skill": "Cause and effect",
+    "location": "Reconstruction studio",
+    "synopsis": "Two witnesses remember a bell in a silent film. Rebuild the rehearsal before a sound editor adds it to the archive.",
+    "stakes": "Visitors would hear an invented sound as if it belonged to the original recording.",
+    "briefing": "Use arrows for changes the team deliberately made. Put a question mark beside explanations the rehearsal cannot settle.",
+    "skillGuide": {
+      "rule": "Record the proposed cause and the measured result. Add a question mark when another explanation remains.",
+      "example": "“After lunch, fewer cards came back.” Note lunch time → fewer cards? An order in time alone leaves the cause open."
+    },
+    "vocabulary": [
+      {
+        "word": "chemicals",
+        "meaning": "substances with a particular composition",
+        "example": "The team kept cleaning chemicals away from the film."
+      },
+      {
+        "word": "decade",
+        "meaning": "a period of ten years",
+        "example": "The film stayed in storage for a decade."
+      },
+      {
+        "word": "implicit",
+        "meaning": "suggested without being stated directly",
+        "example": "The question carried an implicit claim that a bell rang."
+      },
+      {
+        "word": "logical",
+        "meaning": "following clear reasoning",
+        "example": "Checking the sound file was a logical first step."
+      },
+      {
+        "word": "manipulate",
+        "meaning": "deliberately change or control",
+        "example": "The editor could manipulate the wording of a prompt."
+      },
+      {
+        "word": "psychologists",
+        "meaning": "people who study mind and behavior",
+        "example": "Two psychologists helped plan the rehearsal."
+      },
+      {
+        "word": "release",
+        "meaning": "make something publicly available or let it out",
+        "example": "The archivist delayed the release of the soundtrack."
+      },
+      {
+        "word": "retain",
+        "meaning": "keep over time",
+        "example": "A notebook can retain the wording of a question."
+      },
+      {
+        "word": "temporarily",
+        "meaning": "for a limited time",
+        "example": "The gallery temporarily closed the listening booth."
+      }
+    ],
+    "lecture": {
+      "speaker": "Nico Moss",
+      "role": "Archive rehearsal coordinator",
+      "sections": [
+        {
+          "title": "A silent crossing",
+          "text": "Our imaginary street film spent a decade in storage. It shows a cyclist approaching a crossing and a pedestrian stepping back. The digital copy used in our rehearsal contains pictures alone. There is no sound track in that copy. That fact matters because a sound editor wants to add a bell before the public release. Two visitors have said they remember one. We asked two psychologists to help us design a small rehearsal about the wording of questions. Nothing in this account is a report of a real experiment.\n\nFirst we showed every participant the same silent copy on the same screen. Then each person drew a folded question card from a mixed box. Half the cards asked, “What did you notice as the cyclist reached the crossing?” The others asked, “What happened just after the bell?” People wrote privately and returned their cards before talking. The team could manipulate the wording without changing what the viewers had seen."
+        },
+        {
+          "title": "What the cards can tell us",
+          "text": "The bell question contained an implicit claim. It treated a bell as something that had already happened. In this invented rehearsal, more of the bell-card writers mentioned a sound in their answers than the open-card writers did. Draw an arrow from question wording to number of written sound reports. Beside it write “possible influence.” Mixing the cards and keeping the film constant make this a more informative comparison than asking just one group. We have given you no counts, and this little exercise does not establish how large or reliable the difference would be elsewhere.\n\nNow draw a second box labeled “private experience.” Leave its arrow dotted. Some writers may have pictured a bell. Others may have repeated the word because the question seemed to require an answer about it. A written answer cannot tell us which route a particular person took. The result concerns what people reported. We cannot open the cards again tomorrow and discover exactly what each viewer managed to retain."
+        },
+        {
+          "title": "One more tempting arrow",
+          "text": "A volunteer noticed that the afternoon table returned its cards more slowly. Sunlight had been falling across that table. It seemed logical to suggest glare as an explanation. But the afternoon group also had a different volunteer collecting cards, and nobody measured how bright the room was. We temporarily moved the table into shade for the next event. That was a practical choice. It did not turn the observation into a test of glare.\n\nThe sound editor asked whether chemicals in the brain caused these replies. Our participants supplied writing, and the rehearsal included no biological measurements. We cannot answer that question from these cards. What we can do is preserve the silent copy, put the two actual prompts beside it, and let visitors consider how a question frames a reply. If somebody later produces an original sound recording, we will listen. Until then a bicycle bell belongs in the exhibition discussion, with its source identified as a word on a card."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Repair the arrows",
+      "instructions": "Classify each note by its role in the rehearsal.",
+      "columns": [
+        {
+          "id": "change",
+          "label": "Deliberate change"
+        },
+        {
+          "id": "result",
+          "label": "Recorded outcome"
+        },
+        {
+          "id": "open",
+          "label": "Untested explanation"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "Open prompt or bell prompt",
+          "answer": "change",
+          "feedback": "The cards intentionally varied the wording."
+        },
+        {
+          "id": "i2",
+          "text": "Bell-card writers mentioned sound more often.",
+          "answer": "result",
+          "feedback": "The team compared written answers."
+        },
+        {
+          "id": "i3",
+          "text": "Glare slowed the afternoon table.",
+          "answer": "open",
+          "feedback": "Collection also differed and brightness was unmeasured."
+        },
+        {
+          "id": "i4",
+          "text": "Some writers privately heard an imagined bell.",
+          "answer": "open",
+          "feedback": "Written answers do not reveal the private experience."
+        },
+        {
+          "id": "i5",
+          "text": "Afternoon cards arrived more slowly.",
+          "answer": "result",
+          "feedback": "The slower return was observed, although its cause was uncertain."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What did everyone view?",
+        "options": [
+          "Two films with different bells",
+          "The same silent copy",
+          "A crossing with a live cyclist"
+        ],
+        "answer": 1,
+        "explanation": "All participants saw the same pictures without sound."
+      },
+      {
+        "question": "Which feature did the team manipulate?",
+        "options": [
+          "Screen size",
+          "Sunlight",
+          "Question wording"
+        ],
+        "answer": 2,
+        "explanation": "The folded cards posed different questions."
+      },
+      {
+        "question": "Why did the bell question carry an implicit claim?",
+        "options": [
+          "It treated the bell as already having happened",
+          "It invited any observation",
+          "It described the weather"
+        ],
+        "answer": 0,
+        "explanation": "“After the bell” assumes a bell event."
+      },
+      {
+        "question": "What outcome did the team compare?",
+        "options": [
+          "Brain chemicals",
+          "Written mentions of sound",
+          "Long-term recall after a decade"
+        ],
+        "answer": 1,
+        "explanation": "The evidence consists of the returned answers."
+      },
+      {
+        "question": "Why is the glare explanation uncertain?",
+        "options": [
+          "The film contained sound",
+          "Everyone moved at noon",
+          "The collector also differed and light was unmeasured"
+        ],
+        "answer": 2,
+        "explanation": "Several features varied together."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Give your opinion on the proposed soundtrack.",
+        "options": [
+          "Keep the silent copy and identify the bell prompt beside it.",
+          "Add two bells for balance.",
+          "Remove the film entirely."
+        ],
+        "answer": 0,
+        "explanation": "This preserves the film and shows where the bell language appeared."
+      },
+      {
+        "prompt": "Offer an example of a question that leaves the sound open.",
+        "options": [
+          "When did the bell stop?",
+          "What happened after the ringing?",
+          "What did you notice at the crossing?"
+        ],
+        "answer": 2,
+        "explanation": "The open prompt introduces no sound event."
+      },
+      {
+        "prompt": "A colleague starts guessing brain chemistry. Refocus the discussion.",
+        "options": [
+          "Which chemical sounds loudest?",
+          "What outcome did the returned cards actually record?",
+          "Which person imagined most vividly?"
+        ],
+        "answer": 1,
+        "explanation": "The cards record words people wrote."
+      }
+    ],
+    "reflection": {
+      "prompt": "Describe one possible cause and one observation that falls short of showing a cause.",
+      "model": "Changing a prompt may have affected written reports. Slower afternoon returns coincided with sunlight, but the collector changed too."
+    },
+    "debrief": {
+      "finding": "The archive preserves the silent copy. Its companion display reveals the wording that introduced the bell.",
+      "transfer": "When comparing accounts, collect the questions that produced them as well as the answers."
+    }
+  },
+  {
+    "id": 6,
+    "title": "The Two-Cup Photograph",
+    "textbookTitle": "The Science of Love",
+    "discipline": "Anthropology / Biology",
+    "skill": "Lists",
+    "location": "Personal histories room",
+    "synopsis": "A photograph shows two cups set out each morning. Decide what the Atlas can say about the relationship behind them.",
+    "stakes": "The exhibition draft claims the owners were prospective spouses. The donors remember the mornings differently.",
+    "briefing": "Make two headings before listening. Record what visitors could observe and what would require an explanation from the people involved.",
+    "skillGuide": {
+      "rule": "Write a list heading first. Indent its members and start again when the speaker changes the question.",
+      "example": "“To document the meeting, note time and place.” Write meeting details: time, place."
+    },
+    "vocabulary": [
+      {
+        "word": "attachment",
+        "meaning": "a lasting emotional connection",
+        "example": "The donor described a strong attachment to the neighbor."
+      },
+      {
+        "word": "enhance",
+        "meaning": "improve or strengthen",
+        "example": "A diary entry can enhance our understanding of the picture."
+      },
+      {
+        "word": "invoke",
+        "meaning": "bring an idea or feeling to mind",
+        "example": "The two cups invoke a memory of the old kitchen."
+      },
+      {
+        "word": "mutual",
+        "meaning": "felt or done by both sides",
+        "example": "Their arrangement depended on mutual agreement."
+      },
+      {
+        "word": "prospective",
+        "meaning": "possible or expected in the future",
+        "example": "A prospective visitor asked about the opening time."
+      }
+    ],
+    "lecture": {
+      "speaker": "Tess Orin",
+      "role": "Personal histories interviewer",
+      "sections": [
+        {
+          "title": "Before you name the bond",
+          "text": "Two enamel cups stand on a windowsill. One has a blue rim and the other has a green one. A penciled caption calls this a photograph of prospective spouses sharing a morning ritual. There are no people in the photograph. A museum worker wrote the caption many years after the picture entered our fictional collection. This morning the two donors sent separate voice messages. We have permission in our story to play their accounts. Our task is to decide what those accounts add.\n\nThe photograph may invoke a familiar story for you. Two cups, warm light and an empty kitchen can suggest attachment. But attachment means a lasting emotional connection, and people experience different kinds of connection. A photograph of objects gives us an invitation to ask a question. It does not by itself give us the words that either person would choose. Let's organize the evidence under two list headings. The first is “patterns in the records.” The second is “meanings in the interviews.”"
+        },
+        {
+          "title": "Three patterns, two voices",
+          "text": "Under patterns put three things. First, repetition. A dated contact sheet shows two cups on six different mornings. Second, practical help. A delivery book records that one neighbor carried water upstairs while the lift was broken. Third, exchange. A kitchen diary records that the other neighbor later brought breakfast downstairs. These records make the picture richer. A single morning becomes a series, and each neighbor appears doing something for the other. The records do not tell us that every exchange was equal or that either person expected a return.\n\nNow change headings. Under meanings in the interviews put two things. First, one neighbor described the morning visit as a chance to hear a familiar voice after moving away from family. Second, the other described a mutual arrangement that made an early shift easier. Notice the grammar: one person spoke about comfort, the other about a practical arrangement. Both descriptions can be true. One person can find comfort in an action that another values mainly because it saves time."
+        },
+        {
+          "title": "One question left open",
+          "text": "The exhibition designer wants to enhance the display by playing a heartbeat whenever a visitor approaches the cups. What would that sound add? It might encourage visitors to imagine excitement, but nobody measured either neighbor's heartbeat on those mornings. An invented sound effect cannot supply biological data that the archive never collected. The donors describe themselves as neighbors. Neither interview identifies a plan to marry. A caption about prospective spouses would take a cultural assumption about two cups and give it the donors' authority.\n\nKeep a final question outside both lists: how did the visits feel when the lift began working again? The records stop before that point. Calling it an open question protects the difference between something missing and something that never happened. My proposed display lets visitors see the contact sheet, hear each neighbor in turn, and write down one assumption they brought to the first photograph. At the next Atlas station, try the same discipline with an entirely different kind of evidence. Name the question before deciding what belongs on your list."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Build the paired listening lists",
+      "instructions": "Place each note under the heading the speaker gave it.",
+      "columns": [
+        {
+          "id": "pattern",
+          "label": "Patterns in records"
+        },
+        {
+          "id": "meaning",
+          "label": "Meanings in interviews"
+        },
+        {
+          "id": "open",
+          "label": "Open question"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "Six dated mornings with two cups",
+          "answer": "pattern",
+          "feedback": "The contact sheet documents repetition."
+        },
+        {
+          "id": "i2",
+          "text": "Hearing a familiar voice after a move",
+          "answer": "meaning",
+          "feedback": "One neighbor describes comfort."
+        },
+        {
+          "id": "i3",
+          "text": "Breakfast carried downstairs",
+          "answer": "pattern",
+          "feedback": "The kitchen diary records the action."
+        },
+        {
+          "id": "i4",
+          "text": "An arrangement that eased an early shift",
+          "answer": "meaning",
+          "feedback": "The second neighbor supplies this interpretation."
+        },
+        {
+          "id": "i5",
+          "text": "Feelings after the lift was repaired",
+          "answer": "open",
+          "feedback": "The account stops before this point."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "Who wrote the prospective-spouses caption?",
+        "options": [
+          "One of the neighbors",
+          "A museum worker years later",
+          "The photographer on the morning"
+        ],
+        "answer": 1,
+        "explanation": "The draft draws on a later penciled caption."
+      },
+      {
+        "question": "Which record establishes repetition?",
+        "options": [
+          "A heartbeat recording",
+          "A single diary entry",
+          "A dated contact sheet"
+        ],
+        "answer": 2,
+        "explanation": "The sheet shows both cups on six mornings."
+      },
+      {
+        "question": "What made an early shift easier for one person?",
+        "options": [
+          "The mutual arrangement",
+          "The gallery lighting",
+          "A repaired camera"
+        ],
+        "answer": 0,
+        "explanation": "This is the second neighbor’s own explanation."
+      },
+      {
+        "question": "Why can the interviews both be accurate?",
+        "options": [
+          "Both describe plans to marry",
+          "People can value the same visit for different reasons",
+          "The visits happened in separate years"
+        ],
+        "answer": 1,
+        "explanation": "Comfort and practical help can coexist."
+      },
+      {
+        "question": "Which later claim remains open?",
+        "options": [
+          "The lift was broken during water deliveries",
+          "One person mentioned family",
+          "The visits felt the same after the repair"
+        ],
+        "answer": 2,
+        "explanation": "The records stop before the repair’s aftermath."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Invite an interpretation without speaking for the donors.",
+        "options": [
+          "Which neighbor was secretly in love?",
+          "Why did they hide their plans?",
+          "What did you infer from the cups before hearing the interviews?"
+        ],
+        "answer": 2,
+        "explanation": "This locates the inference in the listener."
+      },
+      {
+        "prompt": "Disagree with the heartbeat proposal using evidence.",
+        "options": [
+          "We have no heartbeat recording from either neighbor.",
+          "The cups were never photographed.",
+          "The neighbors disliked all sound."
+        ],
+        "answer": 0,
+        "explanation": "A designed effect cannot document their physical responses."
+      },
+      {
+        "prompt": "Help the label team reach consensus.",
+        "options": [
+          "Print whichever account sounds more moving.",
+          "Can we identify them as neighbors and include both reasons they gave?",
+          "Use the old caption because it is short."
+        ],
+        "answer": 1,
+        "explanation": "Both donors’ descriptions remain visible."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a two-sentence caption that respects both speakers.",
+      "model": "Two neighbors set out cups on six documented mornings. One remembered a familiar voice after a move, and the other valued an arrangement that eased an early shift."
+    },
+    "debrief": {
+      "finding": "The cups now sit beside two accounts of the same ritual. The exhibition credits each explanation to its speaker.",
+      "transfer": "When several people describe a relationship, list observed actions separately from the meanings each person gives them."
+    }
+  }
+]

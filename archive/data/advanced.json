@@ -1,0 +1,1850 @@
+[
+  {
+    "id": 1,
+    "words": [
+      {
+        "word": "attested",
+        "meaning": "recorded in a source that shows a word was in use",
+        "example": "The earliest attested use of “We’re lantern” in the archive comes from a repair crew.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "coinage",
+        "meaning": "the act of inventing a word or expression",
+        "example": "The speaker recalls a lamp above the workbench, but the coinage of the phrase remains a mystery.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "diffusion",
+        "meaning": "the spread of an idea or practice from one group to another",
+        "example": "The soup counter played a part in the diffusion of the crew’s slang.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "polysemy",
+        "meaning": "the use of one word or expression with several related meanings",
+        "example": "The overlap between “ready to let go” and “ready to serve” illustrates polysemy.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "slang",
+        "meaning": "very informal language associated with a group or generation",
+        "example": "The guide asked a mechanic to explain the slang on the workshop wall.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "dialect",
+        "meaning": "a regional or social variety of a language with its own grammar and vocabulary",
+        "example": "In my grandparents’ dialect, the same word describes a lane and a passage.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "register",
+        "meaning": "the degree of formality or style of language suited to a situation",
+        "example": "The archivist shifted to a more formal register when she wrote the catalog entry.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "etymology",
+        "meaning": "the history of a word and how its form or meaning developed",
+        "example": "A dated list of spellings helped the editor piece together the word’s etymology.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "informal",
+        "meaning": "suitable for relaxed exchanges among people who know each other",
+        "example": "The curator kept the caption informal so it sounded like the crew.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "figurative",
+        "meaning": "using a word to suggest something beyond its ordinary literal sense",
+        "example": "Calling the market a melting pot is a figurative use of kitchen language.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "obsolete",
+        "meaning": "no longer in use",
+        "example": "The old name for the stall became obsolete after the market moved.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "pejorative",
+        "meaning": "expressing a low opinion of the person or thing described",
+        "example": "Some vendors objected to the nickname because it sounded pejorative.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "adopt",
+        "meaning": "to start using a word or practice that already exists elsewhere",
+        "example": "Why did the cooks adopt a phrase from the repair shop?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "shorten",
+        "meaning": "to make a word or phrase briefer by removing part of it",
+        "example": "A busy crew might shorten a long instruction to a single word.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "paraphrase",
+        "meaning": "to express the same idea in different words",
+        "example": "Can you paraphrase the signal for a visitor who has never heard it?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "anglicize",
+        "meaning": "to change a word or name to give it an English form",
+        "example": "The printer chose to anglicize the street name on the English map.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "pick up a phrase",
+        "meaning": "to learn an expression casually by hearing people use it",
+        "example": "You can pick up a phrase while waiting in line for soup.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "fall out of use",
+        "meaning": "to disappear gradually from everyday language",
+        "example": "The signal could fall out of use once the crew switches to radios.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "spread like wildfire",
+        "meaning": "to become widely known at extraordinary speed",
+        "example": "One joke at the counter can spread like wildfire through the market.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "take on a life of its own",
+        "meaning": "to develop in ways the original creators no longer control",
+        "example": "Once printed on a poster, the workshop greeting began to take on a life of its own.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "trace a semantic shift",
+      "enter common usage",
+      "document the earliest known use"
+    ],
+    "idiom": "To catch on means to become popular. The expression began to catch on at the stalls while the crew kept its older meaning.",
+    "writing": "Write a three-sentence archive caption. Trace a semantic shift from workshop to poster, then say whose name you would leave off the label and why.",
+    "model": "At first, “We’re lantern” told a worker it was safe to let go. Later, the vendor used it to announce a handover, and eventually the poster used it to welcome visitors. I would leave the inventor unnamed because even the earliest attested use gives us no witness to the coinage.",
+    "tip": "Number the speakers in your notes. Add a verb beside each one to show what the phrase helped them do."
+  },
+  {
+    "id": 2,
+    "words": [
+      {
+        "word": "precocious",
+        "meaning": "showing a skill unusually early in life",
+        "example": "To call Emi precocious, we would need to know what other children her age can draw.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "aptitude",
+        "meaning": "a natural ability to learn or do something well",
+        "example": "The observer took a neat arch as a sign of aptitude for engineering.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "methodical",
+        "meaning": "following a careful and orderly plan",
+        "example": "Bo was methodical about keeping the gap and the train the same.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "equivocal",
+        "meaning": "open to more than one interpretation",
+        "example": "The evidence about Rai’s motivation is equivocal because the story and the company arrived together.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "potential",
+        "meaning": "the ability to develop or achieve more in the future",
+        "example": "A single drawing can tell us little about a child’s potential.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "persistence",
+        "meaning": "continued effort despite difficulty",
+        "example": "Rebuilding the bridge after three collapses took persistence.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "prodigy",
+        "meaning": "a child who shows exceptional skill in a particular field",
+        "example": "The newspaper called Emi a prodigy after seeing one sketch.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "ingenuity",
+        "meaning": "skill in finding clever new ways to solve problems",
+        "example": "Turning a scrap of card into a hinge showed real ingenuity.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "gifted",
+        "meaning": "having unusually strong abilities",
+        "example": "The club offers extra puzzles for gifted young mathematicians.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "self-taught",
+        "meaning": "having learned a skill without formal instruction",
+        "example": "The self-taught artist learned to draw arches by watching builders.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "innate",
+        "meaning": "present from birth",
+        "example": "The observer wondered how much of Bo’s skill was innate.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "indefatigable",
+        "meaning": "showing remarkable energy even after prolonged effort",
+        "example": "Our indefatigable young designer was still sketching at closing time.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "encourage",
+        "meaning": "to give someone confidence to attempt something",
+        "example": "A friendly question might encourage Rai to try again.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "imitate",
+        "meaning": "to copy an action someone else performs",
+        "example": "Some children watched Bo and tried to imitate the way Bo moved the support.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "nurture",
+        "meaning": "to help a talent develop through care and attention",
+        "example": "How could the club nurture Emi’s interest in design?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "overgeneralize",
+        "meaning": "to apply a conclusion too broadly on the basis of limited evidence",
+        "example": "It is easy to overgeneralize from one successful attempt.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "get the hang of",
+        "meaning": "to learn how to do something through practice",
+        "example": "It took me a week to get the hang of drawing arches.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "show promise",
+        "meaning": "to give early signs of likely success",
+        "example": "Emi began to show promise as a designer during the workshop.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "think outside the box",
+        "meaning": "to approach a problem in an unconventional way",
+        "example": "A shortage of blocks forced the group to think outside the box.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "put a finger on",
+        "meaning": "to identify precisely what is hard to explain",
+        "example": "The judges struggled to put a finger on what made Emi’s sketch so striking.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "illustrate a strategy",
+      "infer an underlying ability",
+      "qualify a claim"
+    ],
+    "idiom": "To be a natural means to show an easy talent for something. The prize card makes a child sound like a natural, but whose work did the writer see?",
+    "writing": "Write a note to the workshop organizer. Use one of Bo’s actions to illustrate a strategy, qualify a claim about talent and suggest a follow-up question for Bo.",
+    "model": "Bo moved the support towards the middle and tried the same train over the same gap. This methodical comparison tells us how Bo tested an idea, though one attempt gives us little basis for judging innate aptitude. I would ask Bo, “What did you expect to happen when you moved the support?”",
+    "tip": "Circle the action in your example. Check whether a visitor could have seen it happen, then put your interpretation in a separate sentence."
+  },
+  {
+    "id": 3,
+    "words": [
+      {
+        "word": "prestige",
+        "meaning": "the respect or admiration a person or position attracts",
+        "example": "The prestige of the brass seat may have come from the service it recognized.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "prerogative",
+        "meaning": "a special right attached to a role or position",
+        "example": "Speaking first was the prerogative of the person in the brass chair.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "ostentatious",
+        "meaning": "deliberately showy in a way that draws attention to wealth or importance",
+        "example": "A visitor might mistake the polished chair for an ostentatious display of wealth.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "stratification",
+        "meaning": "the division of a society into groups at different levels of power or standing",
+        "example": "One seating rule gives us little evidence about social stratification across the district.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "influence",
+        "meaning": "the ability to shape other people’s decisions",
+        "example": "How much influence did the first speaker have over the vote?",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "reputation",
+        "meaning": "the general opinion others hold about someone",
+        "example": "Years of service earned the cook a reputation for fairness.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "privilege",
+        "meaning": "an advantage available only to certain people",
+        "example": "Opening the meeting was a privilege that rotated among volunteers.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "affluence",
+        "meaning": "the condition of having considerable wealth",
+        "example": "The photographer saw the gleaming chair as a symbol of affluence.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "wealthy",
+        "meaning": "owning a great deal of money or property",
+        "example": "The visitor assumed the person in the chair was wealthy.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "prominent",
+        "meaning": "widely known and important within a group",
+        "example": "A prominent shopkeeper sat in the back row.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "exclusive",
+        "meaning": "restricted to a select group of people",
+        "example": "A visitor mistook the public hall for an exclusive club.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "egalitarian",
+        "meaning": "favoring equal rights and opportunities for everyone",
+        "example": "One vote per member reflected the club’s egalitarian ideals.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "admire",
+        "meaning": "to regard someone with approval and respect",
+        "example": "I admire the volunteers who work the early shift.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "recognize",
+        "meaning": "to give someone public credit for an achievement",
+        "example": "The association wanted to recognize years of kitchen service.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "flaunt",
+        "meaning": "to show off something in order to impress others",
+        "example": "Some guests wore expensive watches to flaunt their wealth.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "defer to",
+        "meaning": "to accept another person’s judgment out of respect",
+        "example": "Even the chairperson would defer to the cook on kitchen matters.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "earn respect",
+        "meaning": "to win admiration through one’s actions",
+        "example": "A new member could earn respect by taking a difficult shift.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "rise through the ranks",
+        "meaning": "to move from a junior position to a senior one",
+        "example": "A kitchen volunteer could rise through the ranks to become president.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "pull rank",
+        "meaning": "to use one’s higher position to get one’s way",
+        "example": "The secretary tried to pull rank and speak ahead of the volunteers.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "keep up appearances",
+        "meaning": "to hide difficulties by maintaining an outward image of success",
+        "example": "The family rented a fine suit for the dinner to keep up appearances.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "confer status",
+      "establish a hierarchy",
+      "signal social standing"
+    ],
+    "idiom": "To take pride of place means to occupy the most prominent spot. The brass chair took pride of place in both the meeting hall and the shop window.",
+    "writing": "Define status in your own words for a visitor. Explain how kitchen service could confer status in the hall and why the photo tells us so little about income.",
+    "model": "Status is the standing someone holds within a group. In this hall, a kitchen shift earned a place on a rotating list. When your turn came, you had the prerogative of speaking first. The association owned the chair, so its gleam tells us little about the sitter’s wages.",
+    "tip": "Finish the phrase “higher in rank for…” before drafting. Try substituting “voting” for “speaking” and check the rule again."
+  },
+  {
+    "id": 4,
+    "words": [
+      {
+        "word": "connotation",
+        "meaning": "an idea or feeling a sign or word suggests beyond its direct meaning",
+        "example": "For one visitor, the arrow had a connotation of adventure.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "incongruous",
+        "meaning": "out of place because it clashes with its surroundings",
+        "example": "A rightward arrow seems incongruous beside an entrance down the left passage.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "disambiguate",
+        "meaning": "to make clear which of several possible meanings is intended",
+        "example": "Naming the gallery could disambiguate the invitation to “Come further.”",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "localization",
+        "meaning": "adapting a message to fit a particular place or audience",
+        "example": "For the page campaign, localization could include a map naming the nearest station exit.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "brand identity",
+        "meaning": "the features that make a brand recognizable",
+        "example": "The gallery kept its red arrow on every poster to reinforce its brand identity.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "target audience",
+        "meaning": "the particular group a message is intended to reach",
+        "example": "The target audience for the station poster was first-time visitors.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "tagline",
+        "meaning": "a short memorable phrase associated with a brand or campaign",
+        "example": "The designer tried a shorter tagline beneath the arrow.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "nuance",
+        "meaning": "a subtle difference in meaning or tone",
+        "example": "The translator caught a playful nuance in the invitation.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "misleading",
+        "meaning": "likely to give someone a false impression",
+        "example": "The arrow was misleading because it pointed toward the ticket gate.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "persuasive",
+        "meaning": "effective at convincing someone to act or agree",
+        "example": "The team found the visitor interviews persuasive.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "distinctive",
+        "meaning": "easy to recognize because of an unusual quality",
+        "example": "The campaign used a distinctive shade of red.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "evocative",
+        "meaning": "bringing strong images, memories or feelings to mind",
+        "example": "The old station clock made an evocative backdrop for the campaign.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "promote",
+        "meaning": "to attract attention to something in order to increase interest",
+        "example": "Local cafés offered to promote the exhibition.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "adapt",
+        "meaning": "to change something to suit new conditions",
+        "example": "How would you adapt this poster for a phone screen?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "tailor",
+        "meaning": "to design something specifically for a particular audience",
+        "example": "We can tailor the invitation to families traveling with children.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "resonate",
+        "meaning": "to connect with someone’s feelings or experience",
+        "example": "Will a joke about rush hour resonate with tourists?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "catch the eye",
+        "meaning": "to attract visual attention",
+        "example": "A bright arrow can catch the eye even on a crowded platform.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "test the waters",
+        "meaning": "to gauge reactions before committing to a plan",
+        "example": "We could test the waters with a small print run.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "miss the mark",
+        "meaning": "to fail to achieve the intended effect",
+        "example": "A campaign designed for commuters may miss the mark with tourists.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "strike a chord",
+        "meaning": "to produce a strong emotional response in an audience",
+        "example": "A photograph of a familiar journey might strike a chord with local visitors.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "convey a sense of movement",
+      "assess audience response",
+      "revise a campaign brief"
+    ],
+    "idiom": "To get your wires crossed means to misunderstand each other. The designer and printer could easily get their wires crossed over whether the arrow meant progress or direction.",
+    "writing": "Use G, O and R for goal, observation and revision. Expand your notes into three sentences for the printer, including one change for the wall and one for the page.",
+    "model": "We want visitors to feel curious and find the gallery. The rightward arrow had a connotation of adventure for one viewer, while another followed it to the ticket gate. Point left and name the gallery on the wall, then let the page illustration convey a sense of movement alongside a map with a named exit.",
+    "tip": "Reserve arrows for actual turns on your sketch. Use “then” to mark the next step so another reader can reconstruct the route."
+  },
+  {
+    "id": 5,
+    "words": [
+      {
+        "word": "presupposition",
+        "meaning": "an idea that a speaker takes for granted in the way a sentence is worded",
+        "example": "The question about what happened after the bell carries the presupposition that a bell rang.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "suggestibility",
+        "meaning": "the tendency to let other people’s hints shape what one believes or remembers",
+        "example": "The editor wondered whether suggestibility could explain the sound reports.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "recollection",
+        "meaning": "a memory of an earlier event",
+        "example": "A written answer gives us only indirect access to a viewer’s private recollection.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "spurious",
+        "meaning": "appearing genuine or well founded when it is actually false",
+        "example": "The team questioned whether the apparent link between glare and slow replies might be spurious.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "distraction",
+        "meaning": "something that draws attention away from a task",
+        "example": "Glare on the screen was a distraction during the film.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "impression",
+        "meaning": "a feeling or idea formed from limited details",
+        "example": "My first impression was that the room was crowded.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "memory cue",
+        "meaning": "a prompt that helps someone bring a memory to mind",
+        "example": "The picture of a bicycle served as a memory cue.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "misattribution",
+        "meaning": "the mistake of linking a memory to the wrong source",
+        "example": "Confusing a detail from the card with one from the film would be a case of misattribution.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "vivid",
+        "meaning": "so clear and detailed that it feels almost real",
+        "example": "One viewer described a vivid image of a silver bell.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "unreliable",
+        "meaning": "likely to be inaccurate or inconsistent",
+        "example": "A confident account can still be unreliable.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "distorted",
+        "meaning": "changed in a way that misrepresents what happened",
+        "example": "A suggestive caption could leave viewers with a distorted memory.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "verbatim",
+        "meaning": "using exactly the words originally spoken or written",
+        "example": "The editor kept a verbatim record of each reply.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "recall",
+        "meaning": "to bring a past experience back to mind",
+        "example": "Can you recall the last thing that moved on screen?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "overlook",
+        "meaning": "to fail to notice something",
+        "example": "A viewer focused on the door might overlook the bicycle.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "retrieve",
+        "meaning": "to bring stored information back into conscious awareness",
+        "example": "The interviewer gave viewers time to retrieve the details.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "conflate",
+        "meaning": "to treat distinct things as if they were one",
+        "example": "Viewers may conflate the two screenings in their accounts.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "bring back memories",
+        "meaning": "to make someone remember earlier experiences",
+        "example": "A bicycle bell can bring back memories of school mornings.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "jog your memory",
+        "meaning": "to help you remember a particular detail",
+        "example": "Would a still from the film jog your memory?",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "draw a blank",
+        "meaning": "to find oneself unable to remember anything relevant",
+        "example": "Even a careful observer can draw a blank under pressure.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "play tricks on you",
+        "meaning": "to cause you to perceive or remember something incorrectly",
+        "example": "After several screenings, your memory can play tricks on you.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "pose a leading question",
+      "influence reported recall",
+      "establish a causal link"
+    ],
+    "idiom": "To put words in someone’s mouth means to suggest an answer and then treat it as that person’s own. Mentioning the bell first risks putting words in the viewer’s mouth.",
+    "writing": "Write a recommendation to the sound editor. Identify the presupposition on one card, describe the difference in replies and offer two possible explanations for a sound report.",
+    "model": "The words “after the bell” assume a bell rang, and more viewers who read that prompt mentioned sound. Wording may influence reported recall because a reader might picture a bell or simply repeat the cue. I would preserve the silent copy until we find independent evidence of a soundtrack.",
+    "tip": "Draw one arrow to the written replies. Use a dotted arrow for any claim about what the viewers privately remembered."
+  },
+  {
+    "id": 6,
+    "words": [
+      {
+        "word": "reciprocity",
+        "meaning": "a pattern in which people give help or benefits to each other",
+        "example": "Carrying water upstairs and bringing breakfast downstairs suggest reciprocity between the neighbors.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "companionship",
+        "meaning": "the pleasure or comfort of spending time with another person",
+        "example": "One donor’s account of hearing a familiar voice suggests a wish for companionship.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "impute",
+        "meaning": "to say that someone has a particular motive or quality, often with little proof",
+        "example": "A caption about future spouses would impute romantic intentions to the neighbors.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "conjecture",
+        "meaning": "an explanation or belief based on incomplete information",
+        "example": "What happened to the visits once the lift worked again remains a matter of conjecture.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "affection",
+        "meaning": "a feeling of warmth or fondness toward someone",
+        "example": "One neighbor expressed affection by making breakfast.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "commitment",
+        "meaning": "a firm decision to devote time and effort to someone or something",
+        "example": "Regular visits suggest a commitment to helping each other.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "attachment",
+        "meaning": "an emotional bond that connects one person to another",
+        "example": "A child may develop a strong attachment to a regular caregiver.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "rapport",
+        "meaning": "a comfortable relationship in which people communicate easily",
+        "example": "The neighbors’ easy jokes suggested a good rapport.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "mutual",
+        "meaning": "felt or shared by both people",
+        "example": "The donors spoke of their mutual respect.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "supportive",
+        "meaning": "ready to give help or encouragement",
+        "example": "A supportive neighbor made the early shift easier.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "platonic",
+        "meaning": "describing a close friendship without romantic or sexual involvement",
+        "example": "The two friends described their bond as strictly platonic.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "unrequited",
+        "meaning": "describing love that the other person does not return",
+        "example": "A visitor imagined a story of unrequited love behind the photograph.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "comfort",
+        "meaning": "to help someone feel less upset or lonely",
+        "example": "A familiar voice can comfort someone who lives alone.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "rely on",
+        "meaning": "to depend on someone for support",
+        "example": "Could each neighbor rely on the other during the repairs?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "sustain",
+        "meaning": "to keep something going over time",
+        "example": "Shared routines helped sustain the friendship.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "reciprocate",
+        "meaning": "to respond to an action or feeling with a similar one",
+        "example": "The upstairs neighbor decided to reciprocate by bringing breakfast.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "grow closer",
+        "meaning": "to develop a stronger personal connection",
+        "example": "The neighbors began to grow closer during the repairs.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "confide in someone",
+        "meaning": "to trust another person with private information",
+        "example": "Over tea, the donor finally felt able to confide in someone.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "hit it off",
+        "meaning": "to get along well as soon as you meet",
+        "example": "Two strangers can hit it off while waiting for the lift.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "carry a torch for",
+        "meaning": "to remain in love with someone who is unavailable or does not share the feeling",
+        "example": "In the visitor’s story, the cook continued to carry a torch for an old friend.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "foster a sense of belonging",
+      "fulfill a practical need",
+      "distinguish between competing interpretations"
+    ],
+    "idiom": "To read too much into something means to give a detail more meaning than it supports. A visitor who sees wedding plans in two cups may be reading too much into the photograph.",
+    "writing": "Make separate lists for recorded actions and personal meanings. Write a caption that uses an example of reciprocity, gives each neighbor a voice and leaves one question open.",
+    "model": "One neighbor carried water upstairs, and the other later brought breakfast down. This reciprocity offered one neighbor the comfort of a familiar voice and helped the other manage an early shift. Did the visits continue once the lift was working again?",
+    "tip": "Count the entries before drafting. You should have three patterns in the records and two explanations from the interviews."
+  },
+  {
+    "id": 7,
+    "words": [
+      {
+        "word": "contingency",
+        "meaning": "a possible future event that calls for advance planning",
+        "example": "A breakdown on the return road is the contingency that explains the empty seat.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "preclude",
+        "meaning": "to make something impossible",
+        "example": "An hour of work to remove the frame would preclude an immediate pickup.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "replicable",
+        "meaning": "able to be repeated by others using the same method",
+        "example": "Marking where to place the meter makes the temperature comparison more replicable.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "turnaround",
+        "meaning": "the time or work needed to get something ready for its next use",
+        "example": "The afternoon turnaround includes charging the batteries and checking the wheels.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "orbit",
+        "meaning": "the curved path of one body around another in space",
+        "example": "The probe entered orbit around Mars before the crew arrived.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "gravity",
+        "meaning": "the force of attraction between masses",
+        "example": "We practiced moving equipment under simulated Martian gravity.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "payload",
+        "meaning": "the cargo or instruments a vehicle carries to perform its mission",
+        "example": "Adding a camera would increase the rover’s payload.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "trajectory",
+        "meaning": "the path followed by an object moving through space",
+        "example": "A small adjustment changed the spacecraft’s trajectory.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "remote",
+        "meaning": "far from a base or populated area",
+        "example": "The rover carried two researchers to a remote site.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "unmanned",
+        "meaning": "operating without people on board",
+        "example": "An unmanned probe mapped the plain before the landing.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "habitable",
+        "meaning": "able to support life or provide suitable living conditions",
+        "example": "Would the shelter remain habitable through the storm?",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "autonomous",
+        "meaning": "able to operate without direct human control",
+        "example": "An autonomous rover could choose a route around the rocks.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "launch",
+        "meaning": "to send a spacecraft into flight",
+        "example": "The team plans to launch a probe before the crewed mission.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "monitor",
+        "meaning": "to check something regularly for changes",
+        "example": "A sensor will monitor the temperature inside the rover.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "deploy",
+        "meaning": "to put equipment into position for use",
+        "example": "The crew will deploy a weather station near the ridge.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "recalibrate",
+        "meaning": "to adjust a measuring device again against a known standard",
+        "example": "The technician used a reference thermometer to recalibrate the sensor.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "run low on",
+        "meaning": "to have very little of a supply left",
+        "example": "We could run low on power before the final stop.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "abort the mission",
+        "meaning": "to end an operation early because continuing is too risky",
+        "example": "A serious fault could force the crew to abort the mission.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "cut it fine",
+        "meaning": "to leave barely enough time for a task",
+        "example": "One more sampling stop would make us cut it fine on the return trip.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "hedge our bets",
+        "meaning": "to reduce the risk of failure by keeping several options open",
+        "example": "We can hedge our bets by preparing two landing sites.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "assess operational feasibility",
+      "allocate limited resources",
+      "meet a time constraint"
+    ],
+    "idiom": "To leave room for maneuver means to keep options open. The team can leave room for maneuver by moving the last sampling stop closer to base.",
+    "writing": "Organize a reply to the sponsor under three headings in your notes. Write one sentence each about the science, the return journey and the next shift. State a condition for accepting the camera.",
+    "model": "Our science team needs to compare temperatures at the same two marked sites on each trip. We could accept the camera if its mounting left the spare seat immediately available in the event of a breakdown. A shorter route also gives us an afternoon for turnaround before the next shift.",
+    "tip": "Place each detail under the question it answers. The site marks belong under science when used for readings and under maintenance when checked for the next crew."
+  },
+  {
+    "id": 8,
+    "words": [
+      {
+        "word": "denominator",
+        "meaning": "the total number of cases used as the base of a fraction or percentage",
+        "example": "With all thirty returned cards as the denominator, eighteen supportive cards represent sixty percent.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "nonresponse",
+        "meaning": "failure to return a survey or answer a particular question",
+        "example": "The ten missing cards are one form of nonresponse in the station survey.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "self-selection",
+        "meaning": "a process in which people decide for themselves whether to participate",
+        "example": "Self-selection may have shaped whose views reached the comment box.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "unwarranted",
+        "meaning": "lacking enough evidence or justification",
+        "example": "A claim about the views of all passengers would be unwarranted.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "privacy",
+        "meaning": "the ability to keep one’s personal life away from public attention",
+        "example": "Passengers raised concerns about privacy at the ticket gate.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "consent",
+        "meaning": "permission given for something to happen",
+        "example": "The survey asked for consent before recording interviews.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "surveillance",
+        "meaning": "close observation of people or places to gather information",
+        "example": "The trial extended camera surveillance to the east gate.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "oversight",
+        "meaning": "supervision intended to ensure people follow rules",
+        "example": "Who provides independent oversight of the camera program?",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "anonymous",
+        "meaning": "keeping a person’s identity unknown",
+        "example": "The station accepted anonymous comments in a locked box.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "biased",
+        "meaning": "favoring one side in a way that makes a judgment unfair",
+        "example": "A question that praises the cameras before asking for opinions sounds biased.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "intrusive",
+        "meaning": "interfering too much in someone’s private life",
+        "example": "Some commuters found the close-up recordings intrusive.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "disproportionate",
+        "meaning": "excessive in relation to the size or importance of the problem",
+        "example": "Filming every passenger seemed disproportionate to the problem of lost tickets.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "track",
+        "meaning": "to follow the movements of someone or something over time",
+        "example": "Could the system track a passenger across several stations?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "restrict",
+        "meaning": "to place limits on access or activity",
+        "example": "The station plans to restrict access to the recordings.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "disclose",
+        "meaning": "to make previously private information known",
+        "example": "The report should disclose who can view the footage.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "scrutinize",
+        "meaning": "to examine something closely and critically",
+        "example": "The committee will scrutinize the figures behind the headline.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "collect personal data",
+        "meaning": "to gather information about identifiable individuals",
+        "example": "Does the ticket survey collect personal data?",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "infringe on privacy",
+        "meaning": "to interfere with a person’s right to a private life",
+        "example": "Filming inside a waiting room could infringe on privacy.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "keep tabs on",
+        "meaning": "to follow what someone is doing over a period of time",
+        "example": "Some commuters feared the cameras would keep tabs on them.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "draw the line at",
+        "meaning": "to identify the point beyond which something becomes unacceptable",
+        "example": "I accept passenger counts but draw the line at storing faces.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "specify the denominator",
+      "calculate a response rate",
+      "draw a representative sample"
+    ],
+    "idiom": "To take a figure with a grain of salt means to treat it with some doubt. I would take the headline figure with a grain of salt until I knew who was counted.",
+    "writing": "Correct the headline in two sentences. Give the place and period, explain both 60% and 45% using the same number of supportive cards, and limit the conclusion to the evidence.",
+    "model": "During five March morning shifts at the east gate of Ash Steps station, 18 cards favored continuing the camera trial, representing 60% of the 30 returned or 45% of the 40 distributed. Self-selection makes it unwarranted to claim that most passengers favored the trial.",
+    "tip": "Write the counting unit beside each figure. The 200 gate passages include possible repeat entries, so keep them out of both card fractions."
+  },
+  {
+    "id": 9,
+    "words": [
+      {
+        "word": "discernible",
+        "meaning": "possible to notice by listening or looking carefully",
+        "example": "To Dav, there was no discernible difference in the rhythm of the two calls.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "repertoire",
+        "meaning": "the full range of sounds or actions an individual or group can produce",
+        "example": "The paired taps may form just one part of each bird’s repertoire.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "elicit",
+        "meaning": "to bring about a particular response",
+        "example": "Could the taps elicit an approach even if the parent carried no food?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "speculative",
+        "meaning": "based on a possible explanation that still lacks firm evidence",
+        "example": "The proposed translation of the taps as “come closer” remains speculative.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "pitch",
+        "meaning": "how high or low a sound seems",
+        "example": "The second whistle rose in pitch.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "rhythm",
+        "meaning": "a pattern of beats and pauses",
+        "example": "Dav tapped out the rhythm on the desk.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "vocalization",
+        "meaning": "a sound made using the voice",
+        "example": "The observer logged each vocalization separately from the tapping.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "mimicry",
+        "meaning": "the imitation of another organism’s sounds, appearance or behavior",
+        "example": "The bird’s copy of a neighboring species’ call was a striking example of mimicry.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "audible",
+        "meaning": "loud or clear enough to hear",
+        "example": "Only the first tap was audible above the wind.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "repeated",
+        "meaning": "occurring more than once",
+        "example": "The young bird turned toward the repeated call.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "territorial",
+        "meaning": "related to defending an area against others",
+        "example": "The observers wondered whether the display was territorial.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "inadvertent",
+        "meaning": "happening without deliberate intent",
+        "example": "A listener might mistake an inadvertent knock against a branch for a signal.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "signal",
+        "meaning": "to communicate information through a sound or movement",
+        "example": "Could two taps signal the arrival of food?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "detect",
+        "meaning": "to notice or discover something that may be hard to perceive",
+        "example": "The recorder could detect faint sounds beyond the reeds.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "distinguish",
+        "meaning": "to recognize a difference between two things",
+        "example": "Can the young bird distinguish its parent’s call from a stranger’s?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "anthropomorphize",
+        "meaning": "to interpret a nonhuman animal or object in terms of human feelings or motives",
+        "example": "It is tempting to anthropomorphize the bird when it seems to nod in agreement.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "respond to a call",
+        "meaning": "to react after hearing a sound made by another animal",
+        "example": "A chick may respond to a call by moving closer.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "rule out",
+        "meaning": "to eliminate a possible explanation",
+        "example": "We need another observation to rule out the sight of food as a cue.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "get the message across",
+        "meaning": "to make an intended meaning understood",
+        "example": "Can a bird get the message across with a single tap?",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "bark up the wrong tree",
+        "meaning": "to follow a mistaken line of inquiry",
+        "example": "If we study only the rhythm, we could easily bark up the wrong tree.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "compare like with like",
+      "record a behavioral response",
+      "advance an alternative hypothesis"
+    ],
+    "idiom": "To be on the same wavelength means to understand something in the same way. Lea and Dav may be on the same wavelength about the rhythm while disagreeing over its meaning.",
+    "writing": "Compare the two calls and then the two responses. End your gallery note with an alternative hypothesis and one missing observation that could help assess it.",
+    "model": "Dav heard no discernible difference between the paired rhythms. At Alder the young bird approached, whereas at Reed the adult stayed put and turned its head. Perhaps food helped elicit the approach at Alder. What would the young bird do after the same taps from an empty-beaked parent?",
+    "tip": "Read across one row at a time. Pair rhythm with rhythm, then compare what each listener did immediately after the taps."
+  },
+  {
+    "id": 10,
+    "words": [
+      {
+        "word": "redeemable",
+        "meaning": "able to be exchanged for something of value under stated conditions",
+        "example": "In June, a disc was still redeemable for a trip at the office.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "fungible",
+        "meaning": "interchangeable with another unit of the same kind and value",
+        "example": "The blue discs were fungible because any one of them bought the same crossing.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "phaseout",
+        "meaning": "a gradual end to the use of something",
+        "example": "The phaseout of the discs gave passengers two deadlines to remember.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "stipulate",
+        "meaning": "to state a condition clearly as part of an agreement or rule",
+        "example": "The ferry company could stipulate where to exchange an old disc.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "currency",
+        "meaning": "the system of money used in a country or region",
+        "example": "Visitors had to buy ferry tokens with local currency.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "refund",
+        "meaning": "money returned to someone who has paid for something",
+        "example": "Mel asked for a refund for the unused disc.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "barter",
+        "meaning": "the exchange of goods or services directly without money",
+        "example": "Trading two loaves for a ferry ride is an example of barter.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "denomination",
+        "meaning": "the value marked on a particular coin or banknote",
+        "example": "The ticket machine accepted notes of only one denomination.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "valid",
+        "meaning": "officially acceptable under the current rules",
+        "example": "The old ticket remained valid until midnight.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "cashless",
+        "meaning": "using electronic payments instead of notes or coins",
+        "example": "The new gate supports cashless travel.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "transferable",
+        "meaning": "able to pass from one holder to another",
+        "example": "A transferable pass could be shared by two commuters on different days.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "counterfeit",
+        "meaning": "made to look genuine in order to deceive",
+        "example": "The clerk checked the oddly light disc for signs that it was counterfeit.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "issue",
+        "meaning": "to provide something officially",
+        "example": "The ferry office will issue a new card to each passenger.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "expire",
+        "meaning": "to reach the end of a period of validity",
+        "example": "When does the offer to exchange discs expire?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "circulate",
+        "meaning": "to pass from person to person through everyday transactions",
+        "example": "The tokens could circulate among regular passengers.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "depreciate",
+        "meaning": "to lose value over time",
+        "example": "A currency can depreciate against another currency.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "pay in advance",
+        "meaning": "to give payment before receiving a product or service",
+        "example": "A monthly pass lets commuters pay in advance.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "withdraw from circulation",
+        "meaning": "to remove something from general use as a means of payment",
+        "example": "Which coins will the bank withdraw from circulation first?",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "foot the bill",
+        "meaning": "to cover the cost of something, often for other people",
+        "example": "Who will foot the bill for the new machines?",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "be left out of pocket",
+        "meaning": "to lose money because an expense goes unpaid or unrecovered",
+        "example": "Without a refund, commuters could be left out of pocket.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "serve as a medium of exchange",
+      "retain exchange value",
+      "impose a deadline"
+    ],
+    "idiom": "To be worth its weight in gold means to be extremely useful. For Mel, a clear map of the two counters would have been worth its weight in gold.",
+    "writing": "Mark your notes with a star for a claim, an E for an example and a question mark for a gap. Turn the three marks into a museum label about Mel’s disc and the Saturday table.",
+    "model": "A token can retain exchange value after it stops buying a ride directly. On June 10, Mel’s disc would still have been redeemable at the office even though the gate had switched to cards. Did the Saturday table reach passengers who missed the notice?",
+    "tip": "Read just the starred sentence. It should make sense even to someone who has never heard of Latchwater."
+  },
+  {
+    "id": 11,
+    "words": [
+      {
+        "word": "operationalize",
+        "meaning": "to turn an idea into something you can observe or measure",
+        "example": "The team chose to operationalize function by timing how long a leaf held a bead.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "confound",
+        "meaning": "to make two possible causes difficult to tell apart",
+        "example": "Using thicker paper only for folded leaves would confound the effects of thickness and folding.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "deterioration",
+        "meaning": "a gradual decline in condition or quality",
+        "example": "A sketch could record visible deterioration even when the leaf still held the bead.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "extrapolate",
+        "meaning": "to extend a conclusion beyond the cases you have studied",
+        "example": "The poster invites readers to extrapolate from paper leaves to human ageing.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "lifespan",
+        "meaning": "the length of time an individual organism lives",
+        "example": "How could a paper model tell us anything about a person’s lifespan?",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "aging",
+        "meaning": "the process of growing older and changing over time",
+        "example": "The exhibit used paper leaves to introduce the topic of aging.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "longevity",
+        "meaning": "the ability to live for a long time",
+        "example": "The headline promised visitors the secret of longevity.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "resilience",
+        "meaning": "the ability to recover after stress or damage",
+        "example": "The class measured the paper’s resilience by checking how quickly it sprang back.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "gradual",
+        "meaning": "happening slowly in small stages",
+        "example": "The sketch showed a gradual change in the leaf’s shape.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "long-term",
+        "meaning": "continuing or observed over an extended period",
+        "example": "A short trial cannot show the long-term effects of repeated bending.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "irreversible",
+        "meaning": "impossible to return to an earlier state",
+        "example": "The deep crease caused an irreversible change in the paper.",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "negligible",
+        "meaning": "too small to be worth considering",
+        "example": "The difference in holding time was negligible.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "weaken",
+        "meaning": "to make something less strong",
+        "example": "Repeated folding may weaken the paper along the crease.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "recover",
+        "meaning": "to return to a previous condition after strain",
+        "example": "How quickly can the leaf recover its original shape?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "prolong",
+        "meaning": "to make something last longer",
+        "example": "Could a fold prolong the time a leaf supports a bead?",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "rejuvenate",
+        "meaning": "to restore a more youthful condition or renewed vigor",
+        "example": "Would a claim that a cream can rejuvenate aging skin convince you?",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "wear out",
+        "meaning": "to become unusable through repeated use",
+        "example": "How many rounds will it take for the leaves to wear out?",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "hold constant",
+        "meaning": "to keep a factor unchanged throughout an experiment",
+        "example": "Which features of the paper should we hold constant?",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "turn back the clock",
+        "meaning": "to restore the conditions of an earlier time",
+        "example": "Could a single discovery really turn back the clock on aging?",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "stand the test of time",
+        "meaning": "to remain effective or valuable over a long period",
+        "example": "Only years of follow-up could show whether the initial finding would stand the test of time.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "define a measurable outcome",
+      "isolate the effect of a variable",
+      "draw a tentative conclusion"
+    ],
+    "idiom": "To jump the gun means to act too soon. The printer’s client jumped the gun by announcing a result before the second test began.",
+    "writing": "Replace the poster with a short invitation. Explain the problem with the first comparison, propose a fairer test and set a limit on what visitors could conclude.",
+    "model": "Was it the fold or the thicker paper that kept the bead in place? Help us isolate the effect of the fold by cutting every leaf from one sheet and folding half of them. Even if folded leaves hold a bead for ten seconds through more rounds, we cannot extrapolate from paper to human lifespans.",
+    "tip": "Underline every verb in your proposed solution. Use “could” or “would” where the new test has yet to produce a result."
+  },
+  {
+    "id": 12,
+    "words": [
+      {
+        "word": "deference",
+        "meaning": "respect shown by giving someone’s wishes or position special weight",
+        "example": "Ari’s family usually gives older relatives the front row out of deference to them.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "ostracism",
+        "meaning": "deliberately shutting someone out of a group",
+        "example": "Ari feared the chair was a sign of ostracism.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "corroborate",
+        "meaning": "to support an account with evidence from another source",
+        "example": "Jo could corroborate Ren’s request to move the chair.",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "presumption",
+        "meaning": "a belief accepted as true before there is enough evidence",
+        "example": "Ren’s account challenged the presumption that a seat by the door was unwanted.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "spouse",
+        "meaning": "the person someone is married to",
+        "example": "Each guest could bring a spouse to the reception.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "reception",
+        "meaning": "a gathering held to celebrate an event such as a wedding",
+        "example": "The family served tea at the wedding reception.",
+        "band": "B2",
+        "kind": "noun"
+      },
+      {
+        "word": "vows",
+        "meaning": "solemn promises made during a marriage ceremony",
+        "example": "The couple wrote their own vows.",
+        "band": "C1",
+        "kind": "noun"
+      },
+      {
+        "word": "kinship",
+        "meaning": "the ties connecting members of a family or social group",
+        "example": "The seating chart reflected ties of kinship across three generations.",
+        "band": "C2",
+        "kind": "noun"
+      },
+      {
+        "word": "engaged",
+        "meaning": "having agreed to marry",
+        "example": "The couple had been engaged for a year.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "considerate",
+        "meaning": "showing care for other people’s needs or feelings",
+        "example": "Ren thought a seat near the exit was a considerate choice.",
+        "band": "B2",
+        "kind": "adjective"
+      },
+      {
+        "word": "customary",
+        "meaning": "usual within a particular community or tradition",
+        "example": "Is it customary for the oldest relative to speak first?",
+        "band": "C1",
+        "kind": "adjective"
+      },
+      {
+        "word": "estranged",
+        "meaning": "no longer close to a relative or partner after a breakdown in the relationship",
+        "example": "The invitation brought two estranged cousins together again.",
+        "band": "C2",
+        "kind": "adjective"
+      },
+      {
+        "word": "accompany",
+        "meaning": "to go somewhere with another person",
+        "example": "Jo offered to accompany the cousin to the ceremony.",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "assume",
+        "meaning": "to accept an idea as true without checking it first",
+        "example": "Why did Ari assume the cousin wanted a front seat?",
+        "band": "B2",
+        "kind": "verb"
+      },
+      {
+        "word": "accommodate",
+        "meaning": "to adjust an arrangement to meet someone’s needs",
+        "example": "Moving the chair could accommodate the cousin’s request for an easy exit.",
+        "band": "C1",
+        "kind": "verb"
+      },
+      {
+        "word": "reconcile",
+        "meaning": "to find a way for apparently conflicting wishes or ideas to fit together",
+        "example": "Can we reconcile family tradition with the guest’s preference?",
+        "band": "C2",
+        "kind": "verb"
+      },
+      {
+        "word": "get married",
+        "meaning": "to enter into marriage",
+        "example": "The couple decided to get married in the village hall.",
+        "band": "B2",
+        "kind": "expression"
+      },
+      {
+        "word": "make allowances for",
+        "meaning": "to take special circumstances into account when judging something",
+        "example": "The host asked us to make allowances for the limited space.",
+        "band": "C1",
+        "kind": "expression"
+      },
+      {
+        "word": "meet halfway",
+        "meaning": "to reach agreement through concessions on both sides",
+        "example": "The families agreed to meet halfway and shorten both speeches.",
+        "band": "C1",
+        "kind": "idiom"
+      },
+      {
+        "word": "bury the hatchet",
+        "meaning": "to end a long disagreement and make peace",
+        "example": "The wedding gave the cousins a chance to bury the hatchet.",
+        "band": "C2",
+        "kind": "idiom"
+      }
+    ],
+    "collocations": [
+      "observe a family custom",
+      "attribute a motive",
+      "revise an initial impression"
+    ],
+    "idiom": "To read between the lines means to look for a meaning that someone has left unstated. I tried to read between the lines of Jo’s account, but the cousin’s own view was still missing.",
+    "writing": "Write a first-person reflection on the wedding. Name the detail that shaped your first reaction, explain how Ren’s account affected it and identify one question Jo cannot answer.",
+    "model": "I felt uneasy about the distant chair because I shared Ari’s presumption that a place up front meant respect. Ren’s account of the cousin wanting an easy exit led me to revise my initial impression. Jo can corroborate the request to move the chair, but how did the cousin herself feel about the arrangement?",
+    "tip": "Use two columns headed “I heard” and “I felt.” Check that each statement in the first column names its source."
+  }
+]

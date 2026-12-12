@@ -1,0 +1,1263 @@
+[
+  {
+    "id": 7,
+    "title": "The Spare Seat",
+    "textbookTitle": "Mission to Mars",
+    "discipline": "Astronomy",
+    "skill": "Organization",
+    "location": "Mars rehearsal hall",
+    "synopsis": "A model rover has one empty seat. Restore the missing lines of its mission plan.",
+    "stakes": "A sponsor wants to fill the seat with a camera before the school tour arrives.",
+    "briefing": "Follow the director’s three headings. Listen for the reason an empty seat earns its place.",
+    "skillGuide": {
+      "rule": "Write each big question as a heading. Indent what the speaker says in answer, even when the same object appears twice.",
+      "example": "Can we observe? → repeat the reading. Can we return? → reserve a seat."
+    },
+    "vocabulary": [
+      {
+        "word": "detecting",
+        "meaning": "noticing that something is present",
+        "example": "The meter is detecting a change in the air."
+      },
+      {
+        "word": "facilities",
+        "meaning": "places and equipment provided for an activity",
+        "example": "The rehearsal facilities include a sand pit."
+      },
+      {
+        "word": "maintain",
+        "meaning": "keep in working condition",
+        "example": "Two students maintain the model vehicle."
+      },
+      {
+        "word": "resources",
+        "meaning": "supplies or abilities available for use",
+        "example": "Staff time counts among our resources."
+      },
+      {
+        "word": "sustainable",
+        "meaning": "possible to keep doing over time",
+        "example": "A schedule with a rest day feels sustainable."
+      },
+      {
+        "word": "unreliable",
+        "meaning": "unable to be depended on",
+        "example": "A loose wire makes the reading unreliable."
+      },
+      {
+        "word": "vehicle",
+        "meaning": "a machine for carrying people or things",
+        "example": "The vehicle brought the crew back."
+      }
+    ],
+    "lecture": {
+      "speaker": "Nira Bell",
+      "role": "Rehearsal director",
+      "sections": [
+        {
+          "title": "What can we learn?",
+          "text": "Someone has taped a label saying “wasted space” across the back seat of our vehicle. Before you peel that label off, walk through our rehearsal with me. These facilities are a classroom model of a Mars base. The red dust is painted sand. The smaller of our two vehicles has room for a driver and one passenger. Our plan hangs on three questions. First, what can we learn? Second, can everyone get back? Third, can the next shift do it again?\n\nUnder the first heading, put the hollow beside the ridge. Our imaginary scientist wants to know whether the hollow stays cooler than the ridge. Detecting a difference once is interesting. Detecting it at the same two marked places on a second trip gives us something to compare. On Monday one student held a meter in the shade of her coat. That reading was unreliable. Our answer was to mark where the meter should stand, not to buy another vehicle."
+        },
+        {
+          "title": "Who gets home?",
+          "text": "Now close the science heading and open the return heading. Imagine that the larger vehicle stops on the return road. Its driver can walk to the smaller vehicle, but where can that driver sit? The seat in the small vehicle must travel out empty if it is going to carry a person home. The space looks different depending on when you look at it. At departure you see air. On the way home you may see a colleague.\n\nA camera would fit in the seat. The sponsor has offered a beautiful one, with a frame that takes an hour to remove. A student suggested sending it on the first trip and making room if something goes wrong. Imagine undoing that frame while both drivers wait outside. In our rehearsal the driver of the small vehicle must be able to offer the other driver a seat immediately. A camera on the seat defeats that part of the plan."
+        },
+        {
+          "title": "Can another shift repeat it?",
+          "text": "My third question concerns the next shift. A single successful trip can use up all the resources on the shelf. We have one afternoon to maintain the wheels, charge the batteries and check the marks beside the ridge. If that work regularly takes until midnight, our timetable is hardly sustainable. We tried moving the final sample closer to the base. That shortened the day's work enough to leave the afternoon free.\n\nNotice that the marked places appear twice in my talk. Recording temperatures there supports the science question. Checking that the marks are still there is a job for the next shift. An outline follows the job a detail does. Give the empty seat a label that names its job, and put the offer of the camera in your discussion notes. The sponsor deserves an answer that explains what would have to change before we could accept it."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Rebuild the mission outline",
+      "instructions": "File each note under the question it answers.",
+      "columns": [
+        {
+          "id": "learn",
+          "label": "What can we learn?"
+        },
+        {
+          "id": "return",
+          "label": "Can everyone return?"
+        },
+        {
+          "id": "repeat",
+          "label": "Can the next shift repeat it?"
+        }
+      ],
+      "items": [
+        {
+          "id": "meter",
+          "text": "Measure at two marked places.",
+          "answer": "learn",
+          "feedback": "Repeated locations make the readings comparable."
+        },
+        {
+          "id": "charge",
+          "text": "Charge batteries in the afternoon.",
+          "answer": "repeat",
+          "feedback": "This prepares equipment for the next shift."
+        },
+        {
+          "id": "seat",
+          "text": "Keep a passenger place immediately available.",
+          "answer": "return",
+          "feedback": "The second driver may need a ride."
+        },
+        {
+          "id": "shade",
+          "text": "Record how shade affected Monday’s reading.",
+          "answer": "learn",
+          "feedback": "The coat changed the observation."
+        },
+        {
+          "id": "marks",
+          "text": "Inspect the position marks after the trip.",
+          "answer": "repeat",
+          "feedback": "Future observers depend on usable marks."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What did the coat affect?",
+        "options": [
+          "The travel time",
+          "The temperature reading",
+          "The available seats"
+        ],
+        "answer": 1,
+        "explanation": "It shaded the meter."
+      },
+      {
+        "question": "Why must the seat leave empty?",
+        "options": [
+          "A second driver may need it on return.",
+          "Sand would damage a passenger.",
+          "The science team uses it to mark distances."
+        ],
+        "answer": 0,
+        "explanation": "A vehicle failure could leave a driver needing a ride."
+      },
+      {
+        "question": "Why was the camera frame a problem?",
+        "options": [
+          "It changed the meter reading.",
+          "It needed a larger battery.",
+          "Removing it would delay the rescue."
+        ],
+        "answer": 2,
+        "explanation": "The frame takes an hour to remove."
+      },
+      {
+        "question": "What does moving the final sample achieve?",
+        "options": [
+          "More seats",
+          "Time for routine maintenance",
+          "A second comparison site on the ridge"
+        ],
+        "answer": 1,
+        "explanation": "The shorter trip leaves the afternoon available."
+      },
+      {
+        "question": "Why do the marks appear under two headings?",
+        "options": [
+          "Their purpose changes with the task.",
+          "Each vehicle has its own marks.",
+          "The first marks were incorrect."
+        ],
+        "answer": 0,
+        "explanation": "Using a mark to measure and checking it for tomorrow serve different priorities."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "The sponsor asks for your view. Which reply gives a reasoned opinion?",
+        "options": [
+          "I’d keep the seat free because a driver might need it immediately.",
+          "Everyone thinks the camera is poor.",
+          "Which coat was it?"
+        ],
+        "answer": 0,
+        "explanation": "Your opinion identifies the operational constraint."
+      },
+      {
+        "prompt": "A colleague says the frame can be removed in time. Respond.",
+        "options": [
+          "That is your choice.",
+          "I disagree because removing it takes an hour and the seat must be ready immediately.",
+          "Let’s discuss the budget."
+        ],
+        "answer": 1,
+        "explanation": "The timing directly addresses the proposal."
+      },
+      {
+        "prompt": "The meeting drifts to camera brands. Bring it back.",
+        "options": [
+          "Which brand is easiest to advertise?",
+          "Should the walls be red?",
+          "Could we first check whether any mount leaves the rescue seat usable?"
+        ],
+        "answer": 2,
+        "explanation": "This returns the team to the decision."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a two-line seat label with a heading and one supporting detail.",
+      "model": "Return plan. Leave the seat clear so the other vehicle’s driver can ride home immediately."
+    },
+    "debrief": {
+      "finding": "The spare seat is a return plan. The sponsor can now see the consequence of occupying it.",
+      "transfer": "When outlining a briefing, test each detail by asking which decision it helps someone make."
+    }
+  },
+  {
+    "id": 8,
+    "title": "The Missing Denominator",
+    "textbookTitle": "Big Brother and the Surveillance Society",
+    "discipline": "Political Science",
+    "skill": "Numbers and statistics",
+    "location": "Station report desk",
+    "synopsis": "A display claims most passengers support a camera trial.",
+    "stakes": "The printer needs an accurate public caption before the station opens.",
+    "briefing": "Collect each number with the thing counted, the group it came from and the time it covers.",
+    "skillGuide": {
+      "rule": "Write who or what was counted next to every number. For a fraction, identify the whole group.",
+      "example": "18 of 30 returned cards ≠ 18 of 30 passengers."
+    },
+    "vocabulary": [
+      {
+        "word": "civil",
+        "meaning": "relating to people’s rights or public life",
+        "example": "The panel asked about civil rights at the station."
+      },
+      {
+        "word": "controversial",
+        "meaning": "causing strong disagreement",
+        "example": "Saving every image was controversial."
+      },
+      {
+        "word": "security",
+        "meaning": "protection from harm or loss",
+        "example": "The station team reviewed its security plan."
+      },
+      {
+        "word": "techniques",
+        "meaning": "methods of doing something",
+        "example": "Two counting techniques gave different totals."
+      },
+      {
+        "word": "via",
+        "meaning": "by way of",
+        "example": "Visitors sent comments via a box at the exit."
+      }
+    ],
+    "lecture": {
+      "speaker": "Oren Lake",
+      "role": "Public report editor",
+      "sections": [
+        {
+          "title": "Count passes",
+          "text": "Our exhibition printer has set a headline in very large type. It reads “Most passengers welcome the cameras.” Small type underneath says “station study.” I have the study here. It describes a fictional March trial at Ash Steps station, with numbers invented for this exhibition. Let's see whether the large type can stand up by itself.\n\nBeginning on the first Monday in March, for five weekdays, staff counted passages through the east gate during the morning shift. There were two hundred passages. Listen to the noun after the number. If I leave to fetch my scarf and enter again, I make two passages. There may be two marks beside my route on the sheet, though only one of me is wearing the scarf. The sheet has no names. It cannot tell us the number of different people who entered. Nor does it describe the west gate or the evening crowd."
+        },
+        {
+          "title": "Count cards",
+          "text": "During those same shifts, a volunteer offered comment cards at a table near the east gate. Forty cards were handed out. Thirty came back via a closed box. Eighteen of those thirty supported continuing the trial. Nine opposed it. Three came back with the opinion question blank. If we include all returned cards, the share supporting continuation is eighteen out of thirty, or sixty percent. Include all forty cards handed out and eighteen out of forty is forty-five percent. That second figure describes cards handed out that came back with support marked. We have learned nothing about the opinions on the ten cards that never came back.\n\nDifferent techniques for counting answer different questions. Our volunteer stayed at the table. People rushing for a train could walk past. Imagine someone who avoids a table near a camera because they worry about civil rights. Imagine someone who trusts the security team and is in too much of a hurry to stop. Both stories fit the records equally well. We cannot repair the missing opinions by choosing the story we like."
+        },
+        {
+          "title": "Print a claim",
+          "text": "A station manager points to the eighteen and asks whether the trial made anyone safer. That is a new question. A mark of support is an opinion about continuing the trial. We asked for no account of an incident, made no comparison with an earlier March and did no follow-up at the west gate. Even a box full of enthusiastic replies would leave the safety question open.\n\nHere is the line I would send to the printer. During five March morning shifts at the east gate, eighteen of thirty returned cards supported continuing the camera trial. A second line can report the forty cards handed out. Whether cameras belong in a public place remains controversial. Someone can accept every figure on our sheet and still disagree about the right decision. Leave room next to the caption for that discussion."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "match",
+      "title": "Restore the figures",
+      "instructions": "Match each figure to its full description in the March trial.",
+      "columns": [
+        {
+          "id": "passes",
+          "label": "East-gate passages in five morning shifts"
+        },
+        {
+          "id": "sent",
+          "label": "Cards handed out"
+        },
+        {
+          "id": "back",
+          "label": "Cards returned"
+        },
+        {
+          "id": "support",
+          "label": "Returned cards supporting continuation"
+        },
+        {
+          "id": "blank",
+          "label": "Returned cards with opinion blank"
+        }
+      ],
+      "items": [
+        {
+          "id": "eighteen",
+          "text": "18",
+          "answer": "support",
+          "feedback": "Eighteen returned cards supported continuation."
+        },
+        {
+          "id": "twohundred",
+          "text": "200",
+          "answer": "passes",
+          "feedback": "Repeat entries could be counted."
+        },
+        {
+          "id": "three",
+          "text": "3",
+          "answer": "blank",
+          "feedback": "Three returned cards left the opinion blank."
+        },
+        {
+          "id": "forty",
+          "text": "40",
+          "answer": "sent",
+          "feedback": "Forty cards went out."
+        },
+        {
+          "id": "thirty",
+          "text": "30",
+          "answer": "back",
+          "feedback": "Thirty cards came back."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "Which place and time did the count cover?",
+        "options": [
+          "Both gates throughout March",
+          "East gate on five March mornings",
+          "West gate on weekdays"
+        ],
+        "answer": 1,
+        "explanation": "Only the east-gate morning shifts were observed."
+      },
+      {
+        "question": "What does 200 describe?",
+        "options": [
+          "Different passengers",
+          "Returned cards",
+          "Passages through a gate"
+        ],
+        "answer": 2,
+        "explanation": "One person could enter more than once."
+      },
+      {
+        "question": "Which fraction gives support among all returned cards?",
+        "options": [
+          "18/30",
+          "18/40",
+          "30/200"
+        ],
+        "answer": 0,
+        "explanation": "Thirty cards came back, of which eighteen supported continuation."
+      },
+      {
+        "question": "What can we infer about the ten missing cards?",
+        "options": [
+          "All opposed the trial.",
+          "Their opinions are unknown.",
+          "They came from repeat visitors."
+        ],
+        "answer": 1,
+        "explanation": "The report contains no responses from them."
+      },
+      {
+        "question": "What additional evidence would answer a different question?",
+        "options": [
+          "Card color for visitor count",
+          "Support totals for passenger identity",
+          "Comparable incident records to investigate safety"
+        ],
+        "answer": 2,
+        "explanation": "The current figures record opinions and passages, leaving safety unmeasured."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Your colleague says the headline overstates the finding. Agree precisely.",
+        "options": [
+          "Yes, returned cards represent a narrower group than all passengers.",
+          "Yes, all passengers avoided the table.",
+          "Yes, the cameras failed."
+        ],
+        "answer": 0,
+        "explanation": "Your agreement identifies the difference in scope."
+      },
+      {
+        "prompt": "Someone quotes forty-five percent. Clarify.",
+        "options": [
+          "Why does nobody trust the station?",
+          "Do you mean eighteen supporting cards out of all forty handed out?",
+          "Are thirty passengers upset?"
+        ],
+        "answer": 1,
+        "explanation": "This checks both parts of the fraction."
+      },
+      {
+        "prompt": "Two editors disagree about the cameras. Find common ground.",
+        "options": [
+          "Vote on whose beliefs are true.",
+          "Remove the survey dates.",
+          "Can we agree to report eighteen of thirty returned cards and leave the policy decision open?"
+        ],
+        "answer": 2,
+        "explanation": "Both editors can accept a descriptive claim without endorsing a policy."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a caption containing one fraction, its setting and one limit.",
+      "model": "At the east gate on five March mornings, 18 of 30 returned cards supported continuation. People who passed the table may have felt differently."
+    },
+    "debrief": {
+      "finding": "The revised caption reports the returned cards and lets passengers distinguish a measured opinion from a public mandate.",
+      "transfer": "Whenever a percentage appears, ask what earned a place in its denominator."
+    }
+  },
+  {
+    "id": 9,
+    "title": "Two Taps at Dusk",
+    "textbookTitle": "Animal Communication",
+    "discipline": "Linguistics",
+    "skill": "Comparisons and contrasts",
+    "location": "Listening hide",
+    "synopsis": "Two field recordings sound alike in the darkened gallery.",
+    "stakes": "A shared subtitle could give both calls a meaning the observers never established.",
+    "briefing": "Compare the reports along the same three dimensions: sound, setting and response.",
+    "skillGuide": {
+      "rule": "Choose one comparison point per row and leave an empty space wherever a report supplies no evidence.",
+      "example": "Sound: Alder, two taps; Reed, two taps. Response: look again before writing “same.”"
+    },
+    "vocabulary": [
+      {
+        "word": "discrete",
+        "meaning": "separate and countable",
+        "example": "On the slowed recording I hear two discrete taps."
+      },
+      {
+        "word": "distinct",
+        "meaning": "clearly different or recognizable",
+        "example": "The second ending has a distinct rise."
+      },
+      {
+        "word": "flexible",
+        "meaning": "able to change with the situation",
+        "example": "A flexible response can include staying still."
+      },
+      {
+        "word": "generation",
+        "meaning": "a group born around the same time relative to parents or offspring",
+        "example": "The next generation of birds occupied a different hide."
+      },
+      {
+        "word": "precise",
+        "meaning": "exact and clearly specified",
+        "example": "Give a precise time for the recording."
+      },
+      {
+        "word": "random",
+        "meaning": "chosen by chance or without a pattern",
+        "example": "A random draw decided which file played first."
+      },
+      {
+        "word": "ultimately",
+        "meaning": "in the end",
+        "example": "The two observers ultimately agreed on a cautious subtitle."
+      }
+    ],
+    "lecture": {
+      "speaker": "Tavi Sen",
+      "role": "Field-recording tutor",
+      "sections": [
+        {
+          "title": "Alder hide",
+          "text": "Someone has written “come closer” below two recordings in our gallery. To test that subtitle, we will listen to two invented field reports about imagined marsh birds. You do not need to know their names or imitate their voices. Think of two columns on paper, one for Alder hide and one for Reed hide. Down the edge, leave room for sound, setting and response. These three words will keep our comparisons fair.\n\nAt Alder hide, Lea heard two discrete taps. Discrete means you can count the sounds separately. She could put the end of her pencil down after the first tap and lift it before the second. A parent bird was standing on the edge of a nest with food. After the taps, a young bird moved toward the parent. Lea saw this sequence on three evenings. She never saw the parent at that spot without food during her short watch. We have no empty-beak comparison from Alder."
+        },
+        {
+          "title": "Reed hide",
+          "text": "Across the water, at Reed hide, Dav also heard two taps with a short space between them. To his ear the calls on the two recordings had no distinct difference in rhythm. His report, however, has a different setting. An adult was standing at an opening in the reeds. Another adult was already close by. Following the taps, the second bird stayed where it was and turned its head toward the opening. It did this twice. Dav could not see what lay beyond the reeds.\n\nPut the responses on a single row. One listener moved closer. The other turned its head while remaining in place. If you describe the first bird as moving and describe the second bird as being an adult, each statement is accurate. Together they make a poor comparison because the first describes a response and the second describes the animal's age. A precise comparison keeps the question steady while the answer changes."
+        },
+        {
+          "title": "A test for the subtitle",
+          "text": "Now imagine I play the files to you in a random order, with the screens dark. You might hear the shared rhythm. You could never hear the piece of food in the parent's beak. That fact came from a person's observation. When the screens light up, sound and sight can be placed alongside one another, each with its own source.\n\nPerhaps the taps draw attention and allow a flexible response. Perhaps the two adult callers use the same rhythm for different purposes. Neither report supplies an experiment that settles the issue. We have no recording of how a new generation acquires the call, either. Ultimately the gallery can keep both files and give them a careful subtitle: similar paired taps, followed by different responses. Under it, ask visitors what else they would need to observe before translating those taps into a sentence."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "match",
+      "title": "Align the field reports",
+      "instructions": "Choose the row that captures the comparison each note makes.",
+      "columns": [
+        {
+          "id": "sound",
+          "label": "Sound pattern"
+        },
+        {
+          "id": "setting",
+          "label": "Observed setting"
+        },
+        {
+          "id": "response",
+          "label": "Receiver’s response"
+        },
+        {
+          "id": "gap",
+          "label": "Missing evidence"
+        }
+      ],
+      "items": [
+        {
+          "id": "turn",
+          "text": "Approached at Alder; stayed and turned at Reed.",
+          "answer": "response",
+          "feedback": "Both sides describe the receiving bird's action."
+        },
+        {
+          "id": "space",
+          "text": "Two separated taps at both hides.",
+          "answer": "sound",
+          "feedback": "Both observers describe the same rhythm."
+        },
+        {
+          "id": "food",
+          "text": "Food at nest edge; adult at reed opening.",
+          "answer": "setting",
+          "feedback": "These are circumstances surrounding the calls."
+        },
+        {
+          "id": "control",
+          "text": "No empty-beak watch at Alder.",
+          "answer": "gap",
+          "feedback": "The observation needed for that comparison is missing."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What did both observers hear?",
+        "options": [
+          "A continuous whistle",
+          "Two separated taps",
+          "A parent calling three times"
+        ],
+        "answer": 1,
+        "explanation": "Both reports describe paired taps."
+      },
+      {
+        "question": "What followed the taps at Reed?",
+        "options": [
+          "An adult stayed and turned its head.",
+          "A young bird approached food.",
+          "The caller left the opening."
+        ],
+        "answer": 0,
+        "explanation": "Dav observed turning without approach."
+      },
+      {
+        "question": "Why compare movement with movement?",
+        "options": [
+          "It makes both calls identical.",
+          "It identifies the caller's age.",
+          "It keeps the comparison question steady."
+        ],
+        "answer": 2,
+        "explanation": "Comparisons work when each side answers the same question."
+      },
+      {
+        "question": "Which fact could a listener learn from the audio alone?",
+        "options": [
+          "Food was present.",
+          "The sounds had a shared rhythm.",
+          "The birds had learned from adults."
+        ],
+        "answer": 1,
+        "explanation": "Food and age require other sources of evidence."
+      },
+      {
+        "question": "Which subtitle fits both reports?",
+        "options": [
+          "Similar paired taps preceded different responses.",
+          "Both callers requested food.",
+          "Two rhythms form two words."
+        ],
+        "answer": 0,
+        "explanation": "It describes sound and response without assigning an untested meaning."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "A curator asks your opinion of “come closer.”",
+        "options": [
+          "I'd revise it because the Reed bird stayed in place.",
+          "I know all birds use that phrase.",
+          "The dark gallery is attractive."
+        ],
+        "answer": 0,
+        "explanation": "Your opinion points to a specific conflicting observation."
+      },
+      {
+        "prompt": "A colleague calls the calls similar. Ask for clarification.",
+        "options": [
+          "Why did Dav go home?",
+          "Do you mean similar in rhythm or similar in meaning?",
+          "Can we replace both clips?"
+        ],
+        "answer": 1,
+        "explanation": "This distinguishes the supported comparison from the hypothesis."
+      },
+      {
+        "prompt": "A visitor says the food is visible only in the field notes. Agree.",
+        "options": [
+          "Agreed, the taps contain no pauses.",
+          "Agreed, the listener always moves.",
+          "Agreed, Lea supplied the food detail by watching the parent."
+        ],
+        "answer": 2,
+        "explanation": "This identifies where the evidence came from."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a paired comparison and a question neither observer answered.",
+      "model": "Both reports describe two taps. Only the Alder listener approached. Would it approach if the parent had no food?"
+    },
+    "debrief": {
+      "finding": "The gallery preserves a shared rhythm and two distinct responses. Its subtitle now gives visitors room to investigate meaning.",
+      "transfer": "Before drawing a contrast, check whether both halves of your sentence answer the same question."
+    }
+  },
+  {
+    "id": 10,
+    "title": "The Token That Stayed",
+    "textbookTitle": "The Evolution of Money",
+    "discipline": "Economics",
+    "skill": "Marking your notes",
+    "location": "Ferry exchange counter",
+    "synopsis": "A chipped blue token turns up beside a sign calling it worthless.",
+    "stakes": "A former passenger wants the Atlas to explain why an object lost one use and kept another.",
+    "briefing": "Mark a star beside a claim, an E beside a story that illustrates it and a question mark beside an unresolved issue.",
+    "skillGuide": {
+      "rule": "Add a short mark while listening. On replay, check whether the speaker asserted, illustrated or asked.",
+      "example": "★ Acceptance depends on an agreement. E A driver took a blue disc. ? Who missed the last exchange?"
+    },
+    "vocabulary": [
+      {
+        "word": "abandoned",
+        "meaning": "stopped using or left behind",
+        "example": "The ferry office abandoned paper slips."
+      },
+      {
+        "word": "abstract",
+        "meaning": "expressing a general idea beyond a particular object",
+        "example": "Value sounds abstract until someone accepts a token."
+      },
+      {
+        "word": "currency",
+        "meaning": "something people accept as payment within a system",
+        "example": "Blue discs served as a local currency."
+      },
+      {
+        "word": "enormous",
+        "meaning": "very large",
+        "example": "The exchange ledger occupied an enormous desk."
+      },
+      {
+        "word": "initiative",
+        "meaning": "a new effort to solve a problem or improve something",
+        "example": "A passenger initiative opened a swap table."
+      },
+      {
+        "word": "undergone",
+        "meaning": "experienced a change or process",
+        "example": "The small counter has undergone several changes."
+      }
+    ],
+    "lecture": {
+      "speaker": "Ivo Moss",
+      "role": "Collection historian",
+      "sections": [
+        {
+          "title": "A place to spend it",
+          "text": "Feel the rim of the blue disc in your hand. It has a little cut that you can find with your thumb. This is a replica from our invented port of Latchwater. Our story follows an imaginary ferry company through a change in payment. A visitor can take the disc home. Our question is what you should write on the bag it comes in.\n\nMy first claim is about acceptance. An object serves as payment where people have agreed to accept it. That idea sounds abstract. Here is a particular crossing you can put beside it. In our story, a passenger called Mel handed one blue disc to the ferry driver. The driver opened the gate. That afternoon Mel offered an identical disc to the baker, who asked for coins instead. The disc was a little local currency for crossings. The baker had never joined the ferry agreement. Mel's two encounters belong together because the object was the same in both hands."
+        },
+        {
+          "title": "Two different clocks",
+          "text": "Years later the ticket desk had undergone a change. The company abandoned the discs at the gate and issued cards that stored trips. Its notice gave two dates. From the first of June the driver would accept only a card. Until the last day of July the office would still exchange each old disc for a trip on a card. My second claim is that ending one use need not end every use on the same day.\n\nImagine Mel finding a disc in a coat on the tenth of June. At the gate the driver would turn it down. At the office Mel could still exchange it. No one had made a mistake. Each worker was doing a different job. A label that says “worthless after May” hides that difference. The enormous clock above the gate tells you the time at one counter. It tells you nothing about what agreement applies at the other."
+        },
+        {
+          "title": "The missing ledger",
+          "text": "A passenger initiative set up a Saturday table outside the office to explain the exchange. Its volunteers drew a card with a picture of each counter. One surviving sheet records how many picture cards they gave out. Here is my open question. Did the table reach the people who were least likely to hear the announcement? A total number of cards cannot tell us who took them. We would need another source, perhaps accounts from passengers who visited and from passengers who missed it.\n\nCheck your marks now. A star beside the two dates alone would turn a detail into the whole argument. Put your star beside the idea that different uses can end at different times. Give the June journey an example mark. Give the question about the Saturday table a question mark. The bag can tell a small true story within our fictional port: once good for a crossing, later exchangeable at the office. Someone reading it should be able to say where each part of that story happened."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Mark the historian’s notes",
+      "instructions": "Mark each line by its role in the lecture.",
+      "columns": [
+        {
+          "id": "claim",
+          "label": "★ Main claim"
+        },
+        {
+          "id": "example",
+          "label": "E Illustrating example"
+        },
+        {
+          "id": "open",
+          "label": "? Open question"
+        }
+      ],
+      "items": [
+        {
+          "id": "office",
+          "text": "On June 10 Mel could exchange a disc at the office.",
+          "answer": "example",
+          "feedback": "The imagined journey illustrates different deadlines."
+        },
+        {
+          "id": "reach",
+          "text": "Did the table reach people likely to miss the announcement?",
+          "answer": "open",
+          "feedback": "The sheet counts cards but cannot identify recipients."
+        },
+        {
+          "id": "accept",
+          "text": "Payment depends on an agreement to accept it.",
+          "answer": "claim",
+          "feedback": "This generalizes beyond Mel's journey."
+        },
+        {
+          "id": "bread",
+          "text": "The baker asked Mel for coins.",
+          "answer": "example",
+          "feedback": "The baker illustrates a limit on acceptance."
+        },
+        {
+          "id": "uses",
+          "text": "Different uses of one object can end at different times.",
+          "answer": "claim",
+          "feedback": "The speaker calls this the second claim."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "Who accepted the disc in the first story?",
+        "options": [
+          "The baker",
+          "The Saturday volunteer",
+          "The ferry driver"
+        ],
+        "answer": 2,
+        "explanation": "The driver opened the gate for a disc."
+      },
+      {
+        "question": "What changed on June 1?",
+        "options": [
+          "The gate required a card.",
+          "The exchange office closed.",
+          "The baker joined the agreement."
+        ],
+        "answer": 0,
+        "explanation": "The gate stopped accepting discs on that date."
+      },
+      {
+        "question": "Why could a June disc still be useful?",
+        "options": [
+          "Every shop accepted it.",
+          "The office still exchanged it for a trip.",
+          "It paid for a picture card."
+        ],
+        "answer": 1,
+        "explanation": "The exchange deadline fell at the end of July."
+      },
+      {
+        "question": "Which note deserves a question mark?",
+        "options": [
+          "The driver opened the gate.",
+          "Mel offered a disc at the bakery.",
+          "Did the table reach people likely to miss the news?"
+        ],
+        "answer": 2,
+        "explanation": "The records leave that question unresolved."
+      },
+      {
+        "question": "What makes the bag caption accurate?",
+        "options": [
+          "It identifies both the use and the place.",
+          "It calls every token currency forever.",
+          "It emphasizes the color."
+        ],
+        "answer": 0,
+        "explanation": "Acceptance varied by counter and time."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "The designer wants a one-word caption: “worthless.” Offer an opinion.",
+        "options": [
+          "I prefer it because it is short.",
+          "I'd give the exchange period, because the office still honored the token.",
+          "I'd say all discs are rare."
+        ],
+        "answer": 1,
+        "explanation": "Your opinion preserves the use lost by the short caption."
+      },
+      {
+        "prompt": "A visitor asks for an example of a payment agreement.",
+        "options": [
+          "Mel's disc opened the ferry gate but did not buy bread.",
+          "The office had a large clock.",
+          "The disc had a blue rim."
+        ],
+        "answer": 0,
+        "explanation": "The different outcomes show the scope of the agreement."
+      },
+      {
+        "prompt": "The archivist says a count leaves reach uncertain. Agree.",
+        "options": [
+          "Yes, a count tells us everyone's name.",
+          "Yes, all passengers heard the news.",
+          "Yes, the sheet counts cards and leaves the recipients unidentified."
+        ],
+        "answer": 2,
+        "explanation": "This states exactly what the evidence supports."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a marked note for a future change in payment. Label any prediction.",
+      "model": "★ Acceptance depends on agreement. E Mel could spend the disc on a crossing. ? Would a future card work at the bakery?"
+    },
+    "debrief": {
+      "finding": "The token survived a change of purpose. The label now names the gate and the exchange counter, each with its own deadline.",
+      "transfer": "In an economics briefing, mark the general claim separately from its example and any question the figures leave open."
+    }
+  },
+  {
+    "id": 11,
+    "title": "A Clock Made of Paper",
+    "textbookTitle": "The Fountain of Youth",
+    "discipline": "Biology",
+    "skill": "Problem-solution relationships",
+    "location": "Paper garden laboratory",
+    "synopsis": "An exhibit promises to explain longer life using a wall of paper leaves.",
+    "stakes": "A classroom model has acquired a much bigger claim on the way to the exhibition.",
+    "briefing": "Pair each problem with the change designed to address it. Record the question that still remains.",
+    "skillGuide": {
+      "rule": "Listen for what went wrong, what was changed and how far that change can support a conclusion.",
+      "example": "Problem → lighter leaves are easier to see. Change → use the same paper. Gap → a paper leaf is a model."
+    },
+    "vocabulary": [
+      {
+        "word": "accumulate",
+        "meaning": "build up over time",
+        "example": "Tiny tears accumulate along the paper fold."
+      },
+      {
+        "word": "benefit",
+        "meaning": "an advantage or helpful result",
+        "example": "A benefit of the stencil is consistent placement."
+      },
+      {
+        "word": "function",
+        "meaning": "perform a particular job",
+        "example": "A model leaf must function as a small shelf."
+      },
+      {
+        "word": "plus",
+        "meaning": "added to or together with",
+        "example": "Each card lists the weight plus the time."
+      },
+      {
+        "word": "supplement",
+        "meaning": "add something extra to what is already there",
+        "example": "We supplement the count with a description of each fold."
+      }
+    ],
+    "lecture": {
+      "speaker": "Ada Venn",
+      "role": "Biology exhibit educator",
+      "sections": [
+        {
+          "title": "What counts as working?",
+          "text": "The sign outside our paper garden asks, “Can we make life longer?” Inside, there are no living samples. Everything on these hooks is made of folded paper. We built this classroom model so visitors could think about how to investigate a claim about ageing. A model lets us slow a question down and see its parts. It also sets a limit on the answer. Follow three problems through our workshop and you will see where that limit lies.\n\nFirst problem: what do we mean when we say a leaf still works? One volunteer called a paper leaf finished when its surface looked worn. Another waited until it fell off the hook. Their two notebooks described the same leaf very differently. Our proposed solution was to give the leaf a job. Its job was to hold a small wooden bead for ten seconds. Now we could ask whether it could still function as a shelf. A faded leaf that held the bead would pass our test. A bright leaf that dropped it would fail."
+        },
+        {
+          "title": "What changed together?",
+          "text": "Second problem: in our first practice run we changed two things together. Leaves with an extra folded edge were cut from thick paper. Leaves with a plain edge were cut from thin paper. The reinforced leaves held beads through more rounds of bending. Was the benefit due to the fold or to the paper? Both explanations fitted. Our solution was to cut both kinds of leaves from one sheet, then give half the leaves the extra fold. Everything else in the test, including the bead and the time, would stay the same.\n\nTiny tears can accumulate as the paper is bent. We asked volunteers to supplement the final pass or fail mark with a sketch of the tears. The sketch plus the mark might tell us more about how the shelf failed. A sketch alone could not show whether a particular leaf still held its bead. The job and the visible damage were two observations worth keeping apart."
+        },
+        {
+          "title": "How far does it travel?",
+          "text": "Here is the third problem. Before our revised test had even started, someone sent a poster to the printer saying our folds teach people how to live longer. Look back through the notebook. We have one comparison in which two features changed together. We have a plan for a fairer comparison. We do not yet have results from that new comparison. And every leaf on our hooks is paper.\n\nFor this problem the solution is a change to the poster. Invite visitors to design a fair test of how long a paper shelf keeps doing its job. A successful test could answer that small question about paper under our workshop conditions. The question about living things would still need evidence from living systems. On your way out, listen for a child asking why an old-looking leaf can still pass. That child has noticed the difference between the appearance we see and the function we chose to measure."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "match",
+      "title": "Repair the workshop notebook",
+      "instructions": "Match each problem to the response that directly addresses it.",
+      "columns": [
+        {
+          "id": "job",
+          "label": "Define a ten-second bead task"
+        },
+        {
+          "id": "sheet",
+          "label": "Cut both designs from one sheet"
+        },
+        {
+          "id": "poster",
+          "label": "Narrow the poster claim to the model"
+        },
+        {
+          "id": "sketch",
+          "label": "Add a sketch beside the pass/fail mark"
+        }
+      ],
+      "items": [
+        {
+          "id": "mix",
+          "text": "Fold and paper thickness varied together.",
+          "answer": "sheet",
+          "feedback": "Common paper leaves the fold as the planned difference."
+        },
+        {
+          "id": "age",
+          "text": "The headline promises longer human life.",
+          "answer": "poster",
+          "feedback": "The classroom evidence concerns paper."
+        },
+        {
+          "id": "worn",
+          "text": "Volunteers disagree on what counts as finished.",
+          "answer": "job",
+          "feedback": "A shared task gives a common definition."
+        },
+        {
+          "id": "damage",
+          "text": "A pass/fail mark leaves the damage undescribed.",
+          "answer": "sketch",
+          "feedback": "Sketches record the visible tears."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "How does a leaf pass the agreed task?",
+        "options": [
+          "It holds a bead for ten seconds.",
+          "It keeps its original color.",
+          "It stays on the hook overnight."
+        ],
+        "answer": 0,
+        "explanation": "The job definition specifies an object and duration."
+      },
+      {
+        "question": "Why was the first comparison hard to interpret?",
+        "options": [
+          "The volunteers had sketches.",
+          "Thickness and fold changed together.",
+          "All leaves had identical folds."
+        ],
+        "answer": 1,
+        "explanation": "Either change could explain the observed difference."
+      },
+      {
+        "question": "Why keep the sketch beside the result?",
+        "options": [
+          "Tears always mean failure.",
+          "Sketches replace the timed task.",
+          "Damage and remaining function can differ."
+        ],
+        "answer": 2,
+        "explanation": "A worn leaf could still hold its bead."
+      },
+      {
+        "question": "What had the revised test shown when the poster was sent?",
+        "options": [
+          "A lifelong effect",
+          "Nothing yet, because it had not started",
+          "An advantage for thicker paper"
+        ],
+        "answer": 1,
+        "explanation": "Only an earlier, confounded practice run had results."
+      },
+      {
+        "question": "Which question fits the revised model?",
+        "options": [
+          "Does an extra fold help a paper shelf keep holding a bead under these conditions?",
+          "Which paper makes a person live longer?",
+          "Do all living leaves age alike?"
+        ],
+        "answer": 0,
+        "explanation": "This asks about the material, task and changed feature actually studied."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Invite ideas about a leaf that looks old and still passes.",
+        "options": [
+          "Could its faded surface and its ability to hold a bead tell us different things?",
+          "Should we discard its score?",
+          "Who chose that color?"
+        ],
+        "answer": 0,
+        "explanation": "The question invites interpretations linked to the learning goal."
+      },
+      {
+        "prompt": "A teammate says the fold already won the revised test. Disagree.",
+        "options": [
+          "Maybe all tests are pointless.",
+          "I read it differently: the revised test was planned, and its results are still open.",
+          "I prefer the poster font."
+        ],
+        "answer": 1,
+        "explanation": "You distinguish the original run from the unstarted revision."
+      },
+      {
+        "prompt": "The printer asks what “longer” means. Clarify.",
+        "options": [
+          "Everyone knows.",
+          "It means a longer human life.",
+          "Do you mean more bending rounds before a paper leaf fails the bead task?"
+        ],
+        "answer": 2,
+        "explanation": "This makes the outcome measurable and names the model."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write a problem, its proposed solution and one unanswered question.",
+      "model": "Thickness varied with the fold. Use one sheet for both designs. Will an extra fold increase the number of rounds a shelf holds its bead?"
+    },
+    "debrief": {
+      "finding": "The exhibit can open with a question visitors can actually investigate. Its poster now describes the job, material and test.",
+      "transfer": "When someone offers a solution, write the problem beside it and check which evidence would show that it worked."
+    }
+  },
+  {
+    "id": 12,
+    "title": "The Chair at the Door",
+    "textbookTitle": "Marriage",
+    "discipline": "Sociology",
+    "skill": "Personal reactions to topics",
+    "location": "Exhibition assembly room",
+    "synopsis": "The final object is a chair from a wedding, with three accounts of why it stood by the door.",
+    "stakes": "The opening caption will shape how visitors understand a family's choice and the Atlas itself.",
+    "briefing": "Keep one column for a speaker's words and another for your own response. The final caption must make room for both.",
+    "skillGuide": {
+      "rule": "Name the source of a claim. Use first-person wording for your response, then ask what the available evidence can settle.",
+      "example": "Witness: the chair stood at the door. My reaction: I assumed someone had been excluded. Question: who put it there?"
+    },
+    "vocabulary": [
+      {
+        "word": "adulthood",
+        "meaning": "the period of life when someone is an adult",
+        "example": "Caring for relatives shaped Ari’s sense of adulthood."
+      },
+      {
+        "word": "confirmed",
+        "meaning": "checked and found to be true",
+        "example": "The steward confirmed the seating arrangement."
+      },
+      {
+        "word": "couples",
+        "meaning": "pairs of people in romantic partnerships",
+        "example": "The display invites couples to describe their own ceremonies."
+      },
+      {
+        "word": "matured",
+        "meaning": "grown or developed over time",
+        "example": "My view of family traditions has matured."
+      },
+      {
+        "word": "norm",
+        "meaning": "an expectation that a group treats as usual",
+        "example": "A family norm may be unfamiliar to a guest."
+      }
+    ],
+    "lecture": {
+      "speaker": "Lina Mere",
+      "role": "Oral-history editor",
+      "sections": [
+        {
+          "title": "The arrival",
+          "text": "The exhibition opens tonight. Before you set this last chair in place, listen to three voices from one imagined wedding. I'll read each account aloud and name the speaker. One account tells us what happened. Another tells us how a moment felt. Sometimes a single sentence does both jobs. Keep a little space on your page for how you respond as well.\n\nFirst, the guest, Ari. “When I arrived, there was a chair beside the door, a long way from the front row. My cousin was standing next to it. In our house the front row usually goes to the oldest relatives. I thought someone had asked my cousin to sit apart, and I felt angry. I kept that thought to myself.” Listen to the change in that account. The position of the chair was something Ari could see. The idea that a person had been sent away was Ari's interpretation. The anger was real even if the interpretation needed checking."
+        },
+        {
+          "title": "Two accounts of the choice",
+          "text": "Next, Ren, one of the partners getting married. “My cousin had told us that she might want to step outside during the music. She chose a place near the door so she could come and go quietly. We asked the steward to put a chair there. Waiting to hear what she wanted felt important. Growing into adulthood for me has included learning to ask before deciding for another person.”\n\nFinally, the steward, Jo. “I carried the chair to the door at Ren's request. I did not hear the conversation with the cousin. When someone asked me later, I confirmed where the chair had been placed and who had asked me to move it.” Jo's account supports a part of Ren's story. It does not independently confirm the cousin's reason. The cousin has given no interview for this exhibit. Leave her voice out of quotation marks until she chooses to supply it."
+        },
+        {
+          "title": "Opening the Atlas",
+          "text": "When I first saw the chair alone, I felt sad. After hearing Ren, my reaction changed. Your reaction may differ from mine. What matters for our label is that each of us can point to the source of the detail that changed our reading. A family norm about front rows informed Ari's first thought. It would be a mistake to treat that norm as a rule for all weddings or all couples. Ari later wrote that listening to Ren had matured their understanding of what a place by the door could mean.\n\nBring the other objects into view. An empty seat in a model vehicle held space for a return journey. A blue disc changed its use between two counters. Here a chair by a door could look like exclusion to a guest and sound like consideration in a partner's account. A strong Atlas caption names what visitors can observe, attributes the explanation to the person who gave it and leaves an honest space for another voice. Set your own reaction beside that caption. Then open the doors."
+        }
+      ]
+    },
+    "challenge": {
+      "mode": "sort",
+      "title": "Edit the opening panel",
+      "instructions": "Sort each note by whose perspective or evidence it records.",
+      "columns": [
+        {
+          "id": "ari",
+          "label": "Ari, guest"
+        },
+        {
+          "id": "ren",
+          "label": "Ren, partner"
+        },
+        {
+          "id": "jo",
+          "label": "Jo, steward"
+        },
+        {
+          "id": "editor",
+          "label": "Lina, editor"
+        }
+      ],
+      "items": [
+        {
+          "id": "sad",
+          "text": "I felt sad when I saw the chair alone.",
+          "answer": "editor",
+          "feedback": "Lina identifies her initial reaction in the closing section."
+        },
+        {
+          "id": "quiet",
+          "text": "My cousin chose a place to come and go quietly.",
+          "answer": "ren",
+          "feedback": "Ren reports the prior conversation."
+        },
+        {
+          "id": "angry",
+          "text": "I feared someone had been sent away.",
+          "answer": "ari",
+          "feedback": "Ari interprets the seating before hearing Ren."
+        },
+        {
+          "id": "carried",
+          "text": "I moved the chair at a partner's request.",
+          "answer": "jo",
+          "feedback": "Jo can confirm the physical action and request."
+        },
+        {
+          "id": "ask",
+          "text": "Adulthood has meant learning to ask first.",
+          "answer": "ren",
+          "feedback": "Ren offers this personal reflection."
+        }
+      ]
+    },
+    "checks": [
+      {
+        "question": "What did Ari see on arrival?",
+        "options": [
+          "A cousin beside a chair near the door",
+          "The cousin requesting a seat",
+          "Jo asking Ren to leave"
+        ],
+        "answer": 0,
+        "explanation": "Ari saw the position and the cousin, then inferred a reason."
+      },
+      {
+        "question": "Who reports speaking with the cousin about her choice?",
+        "options": [
+          "Jo",
+          "Ren",
+          "Lina"
+        ],
+        "answer": 1,
+        "explanation": "Ren recounts the cousin's preference."
+      },
+      {
+        "question": "What does Jo independently confirm?",
+        "options": [
+          "How the cousin felt",
+          "What her words were",
+          "Where Jo moved the chair and who asked"
+        ],
+        "answer": 2,
+        "explanation": "Jo did not hear the earlier conversation."
+      },
+      {
+        "question": "How should an editor record a visitor's sadness?",
+        "options": [
+          "As a reaction attributed to that visitor",
+          "As proof of exclusion",
+          "As the cousin's own account"
+        ],
+        "answer": 0,
+        "explanation": "An emotional response belongs to its speaker."
+      },
+      {
+        "question": "What connects the chair, the rover seat and the disc?",
+        "options": [
+          "All three are gifts.",
+          "Their meaning depends on use, circumstances and sources.",
+          "Every observer agreed on their meaning."
+        ],
+        "answer": 1,
+        "explanation": "Purpose, place or perspective changes how the evidence is read."
+      },
+      {
+        "question": "Which addition would directly supply the missing perspective?",
+        "options": [
+          "A second photograph of the doorway",
+          "A vote by the audience",
+          "The cousin’s own account if she chooses to give it"
+        ],
+        "answer": 2,
+        "explanation": "The exhibit currently contains only other people's accounts of her choice."
+      }
+    ],
+    "discussion": [
+      {
+        "prompt": "Give a reasoned opinion about the final caption.",
+        "options": [
+          "I’d name Ren as the source for the reason because Jo heard only the request.",
+          "I’d write that the cousin felt lonely.",
+          "I’d declare all weddings follow this norm."
+        ],
+        "answer": 0,
+        "explanation": "Your opinion preserves the limit on Jo's knowledge."
+      },
+      {
+        "prompt": "A visitor asks for another Atlas example of context. Respond.",
+        "options": [
+          "The station had a gate.",
+          "The blue disc failed at the ferry gate in June but still bought credit at the office.",
+          "The rover was red."
+        ],
+        "answer": 1,
+        "explanation": "The example identifies a context change and its consequence."
+      },
+      {
+        "prompt": "Paraphrase Ari without speaking for the cousin.",
+        "options": [
+          "The cousin wanted to leave the family.",
+          "Ari proved the couple had excluded a relative.",
+          "Seeing the chair apart, Ari feared exclusion and felt angry."
+        ],
+        "answer": 2,
+        "explanation": "This preserves both the speaker and the status of the interpretation."
+      }
+    ],
+    "reflection": {
+      "prompt": "Write your opening caption and a separate first-person reaction. Connect the chair to an earlier case and name one missing voice.",
+      "model": "Jo placed this chair near the door at Ren’s request. Ren says the cousin wanted easy access outside. Like the rover seat, its position served a purpose I could not see. I first read the distance as isolation. I would welcome the cousin’s own account if she wished to share it."
+    },
+    "debrief": {
+      "finding": "The Atlas opens with an attributed account, an acknowledged reaction and room for the cousin's perspective. Visitors can follow the same distinction through every case.",
+      "transfer": "In your next discussion, identify what was observed, who explained it and how your own first reaction influenced the question you asked."
+    }
+  }
+]
