@@ -131,7 +131,7 @@
         "explanation": "It shaded the meter."
       },
       {
-        "question": "Why must the seat leave empty?",
+        "question": "Why must the passenger seat be empty at departure?",
         "options": [
           "A second driver may need it on return.",
           "Sand would damage a passenger.",
@@ -440,13 +440,13 @@
     "vocabulary": [
       {
         "word": "discrete",
-        "meaning": "separate and countable",
+        "meaning": "separate from one another",
         "example": "On the slowed recording I hear two discrete taps."
       },
       {
         "word": "distinct",
-        "meaning": "clearly different or recognizable",
-        "example": "The second ending has a distinct rise."
+        "meaning": "clearly noticeable or different",
+        "example": "The second call had a distinct rise in pitch."
       },
       {
         "word": "flexible",
@@ -455,8 +455,8 @@
       },
       {
         "word": "generation",
-        "meaning": "a group born around the same time relative to parents or offspring",
-        "example": "The next generation of birds occupied a different hide."
+        "meaning": "a group born at about the same time",
+        "example": "How does a new generation of birds learn the calls?"
       },
       {
         "word": "precise",
@@ -605,7 +605,7 @@
         "explanation": "Your opinion points to a specific conflicting observation."
       },
       {
-        "prompt": "A colleague calls the calls similar. Ask for clarification.",
+        "prompt": "A colleague says the two calls sound alike. Ask for clarification.",
         "options": [
           "Why did Dav go home?",
           "Do you mean similar in rhythm or similar in meaning?",
@@ -615,7 +615,7 @@
         "explanation": "This distinguishes the supported comparison from the hypothesis."
       },
       {
-        "prompt": "A visitor says the food is visible only in the field notes. Agree.",
+        "prompt": "A visitor says the food detail came from observation. Agree.",
         "options": [
           "Agreed, the taps contain no pauses.",
           "Agreed, the listener always moves.",
@@ -656,8 +656,8 @@
       },
       {
         "word": "abstract",
-        "meaning": "expressing a general idea beyond a particular object",
-        "example": "Value sounds abstract until someone accepts a token."
+        "meaning": "relating to ideas rather than physical things",
+        "example": "Value is an abstract idea, but a token is something you can hold."
       },
       {
         "word": "currency",
@@ -771,7 +771,7 @@
         "explanation": "The gate stopped accepting discs on that date."
       },
       {
-        "question": "Why could a June disc still be useful?",
+        "question": "Why could an old disc still be useful in June?",
         "options": [
           "Every shop accepted it.",
           "The office still exchanged it for a trip.",
@@ -854,7 +854,7 @@
     "briefing": "Pair each problem with the change designed to address it. Record the question that still remains.",
     "skillGuide": {
       "rule": "Listen for what went wrong, what was changed and how far that change can support a conclusion.",
-      "example": "Problem → lighter leaves are easier to see. Change → use the same paper. Gap → a paper leaf is a model."
+      "example": "Problem → two kinds of paper. Change → cut all leaves from one sheet. Limit → the test only tells us about paper."
     },
     "vocabulary": [
       {
@@ -1065,8 +1065,8 @@
       },
       {
         "word": "confirmed",
-        "meaning": "checked and found to be true",
-        "example": "The steward confirmed the seating arrangement."
+        "meaning": "verified or stated to be true",
+        "example": "Jo confirmed that Ren had asked for the chair to be moved."
       },
       {
         "word": "couples",
@@ -1080,7 +1080,7 @@
       },
       {
         "word": "norm",
-        "meaning": "an expectation that a group treats as usual",
+        "meaning": "a usual or expected way of behaving in a group",
         "example": "A family norm may be unfamiliar to a guest."
       }
     ],
@@ -1206,7 +1206,7 @@
           "Every observer agreed on their meaning."
         ],
         "answer": 1,
-        "explanation": "Purpose, place or perspective changes how the evidence is read."
+        "explanation": "Purpose, place and perspective affect how we interpret the evidence."
       },
       {
         "question": "Which addition would directly supply the missing perspective?",

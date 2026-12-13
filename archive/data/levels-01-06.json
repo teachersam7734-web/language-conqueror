@@ -21,7 +21,7 @@
       },
       {
         "word": "constantly",
-        "meaning": "again and again",
+        "meaning": "all the time or very often",
         "example": "The tide line was constantly moving."
       },
       {
@@ -31,7 +31,7 @@
       },
       {
         "word": "evolving",
-        "meaning": "changing over time",
+        "meaning": "developing or changing gradually",
         "example": "The evolving greeting gained another meaning."
       },
       {
@@ -51,7 +51,7 @@
       },
       {
         "word": "phenomenon",
-        "meaning": "something that can be observed",
+        "meaning": "a fact or event that can be observed",
         "example": "The researcher recorded the same phenomenon at two markets."
       },
       {
@@ -108,7 +108,7 @@
         },
         {
           "id": "i4",
-          "text": "A vendor hears the crew at dinner.",
+          "text": "A vendor hears the crew at the soup counter.",
           "answer": 2,
           "feedback": "Next, off duty, workers use the signal at the counter."
         }
@@ -133,7 +133,7 @@
           "The launch of the campaign"
         ],
         "answer": 0,
-        "explanation": "Volunteers named the files when they copied them."
+        "explanation": "The file names show when a volunteer copied the recordings."
       },
       {
         "question": "What stayed the same at the counter?",
@@ -149,7 +149,7 @@
         "question": "What does “meanwhile” tell you?",
         "options": [
           "The older use continued alongside the newer one",
-          "The poster appeared before the dinner",
+          "The poster appeared before the visit to the counter",
           "The visitor worked in the shop"
         ],
         "answer": 0,
@@ -224,13 +224,13 @@
     "vocabulary": [
       {
         "word": "devoted",
-        "meaning": "gave time or effort to something",
-        "example": "Min devoted a morning to the hinge."
+        "meaning": "gave time or effort to a purpose",
+        "example": "Emi devoted the first few minutes to drawing the arch."
       },
       {
         "word": "exhibit",
-        "meaning": "show",
-        "example": "Different tasks can exhibit different skills."
+        "meaning": "show a quality or ability",
+        "example": "Children can exhibit different skills in different tasks."
       },
       {
         "word": "inconsistencies",
@@ -240,7 +240,7 @@
       {
         "word": "motivation",
         "meaning": "a reason or desire to act",
-        "example": "Having a real passenger gave the team motivation."
+        "example": "The story of a stranded passenger gave Rai motivation to try again."
       },
       {
         "word": "predominant",
@@ -254,7 +254,7 @@
       },
       {
         "word": "underlying",
-        "meaning": "beneath the surface or helping explain something",
+        "meaning": "less obvious but helping to explain something",
         "example": "The question revealed an underlying interest in balance."
       }
     ],
@@ -311,7 +311,7 @@
           "id": "i3",
           "text": "Returns when a passenger needs transport.",
           "answer": "purpose",
-          "feedback": "Rai returns after a purpose and company appear."
+          "feedback": "Rai returned when the assistant introduced a story and sat down nearby."
         }
       ]
     },
@@ -344,7 +344,7 @@
           "Emi took the passenger"
         ],
         "answer": 0,
-        "explanation": "Company arrived together with the story."
+        "explanation": "The assistant introduced the passenger story and sat beside Rai at the same time."
       },
       {
         "question": "Which inference about Bo is justified?",
@@ -426,7 +426,7 @@
       {
         "word": "attaining",
         "meaning": "reaching or achieving",
-        "example": "Attaining a place on the rota took an evening of service."
+        "example": "Attaining a place on the speaking list required an evening of service."
       },
       {
         "word": "consumption",
@@ -446,7 +446,7 @@
       {
         "word": "income",
         "meaning": "money received over a period of time",
-        "example": "The interview asked about weekly income."
+        "example": "The interviewer asked about weekly income."
       },
       {
         "word": "status",
@@ -514,9 +514,9 @@
         },
         {
           "id": "i3",
-          "text": "One member speaks before the raised hands.",
+          "text": "The member in the brass chair has the right to speak first.",
           "answer": "hierarchy",
-          "feedback": "Speaking order ranks opportunities."
+          "feedback": "The seating rule gives one member priority over the others."
         },
         {
           "id": "i4",
@@ -612,7 +612,7 @@
     ],
     "reflection": {
       "prompt": "Describe the chair from the doorway of the hall and then from outside the shop.",
-      "model": "In the hall the chair represented a volunteer’s speaking turn. In the shop its shine demonstrated a polishing cloth."
+      "model": "In the hall the chair represented a volunteer’s speaking turn. In the shop its shine showed what a polishing cloth could do."
     },
     "debrief": {
       "finding": "The door notice restores the rule behind the photograph. The sitter’s earnings remain unknown.",
@@ -641,13 +641,13 @@
       },
       {
         "word": "guaranteed",
-        "meaning": "certain or promised",
-        "example": "Delivery was guaranteed by noon."
+        "meaning": "promised or certain to happen",
+        "example": "Even a clear slogan is not guaranteed to attract visitors."
       },
       {
         "word": "ideological",
-        "meaning": "related to a set of beliefs or values",
-        "example": "The debate had an ideological side about who owns public space."
+        "meaning": "relating to a system of ideas or beliefs",
+        "example": "The designers had an ideological disagreement about who should control public space."
       },
       {
         "word": "media",
@@ -699,7 +699,7 @@
       "items": [
         {
           "id": "i1",
-          "text": "Reach gallery + find door",
+          "text": "Promote exhibition + help visitors find door",
           "answer": "goal",
           "feedback": "The team named promotion and navigation as goals."
         },
@@ -864,18 +864,18 @@
       },
       {
         "word": "psychologists",
-        "meaning": "people who study mind and behavior",
+        "meaning": "people who study the mind and behavior",
         "example": "Two psychologists helped plan the rehearsal."
       },
       {
         "word": "release",
-        "meaning": "make something publicly available or let it out",
-        "example": "The archivist delayed the release of the soundtrack."
+        "meaning": "the act of making something available to the public",
+        "example": "The archivist delayed the public release of the film."
       },
       {
         "word": "retain",
-        "meaning": "keep over time",
-        "example": "A notebook can retain the wording of a question."
+        "meaning": "keep or remember over time",
+        "example": "How much of the film will viewers retain after a week?"
       },
       {
         "word": "temporarily",
@@ -981,7 +981,7 @@
           "It described the weather"
         ],
         "answer": 0,
-        "explanation": "“After the bell” assumes a bell event."
+        "explanation": "The words “after the bell” assume that a bell rang."
       },
       {
         "question": "What outcome did the team compare?",
@@ -1072,8 +1072,8 @@
       },
       {
         "word": "invoke",
-        "meaning": "bring an idea or feeling to mind",
-        "example": "The two cups invoke a memory of the old kitchen."
+        "meaning": "call a feeling or image to mind",
+        "example": "A writer might invoke a sense of home by describing the smell of warm bread."
       },
       {
         "word": "mutual",
@@ -1082,8 +1082,8 @@
       },
       {
         "word": "prospective",
-        "meaning": "possible or expected in the future",
-        "example": "A prospective visitor asked about the opening time."
+        "meaning": "likely or expected in the future",
+        "example": "A prospective buyer asked to see the photograph."
       }
     ],
     "lecture": {
@@ -1164,7 +1164,7 @@
           "The photographer on the morning"
         ],
         "answer": 1,
-        "explanation": "The draft draws on a later penciled caption."
+        "explanation": "A museum worker added the caption years after the photograph entered the collection."
       },
       {
         "question": "Which record establishes repetition?",
@@ -1241,7 +1241,7 @@
     ],
     "reflection": {
       "prompt": "Write a two-sentence caption that respects both speakers.",
-      "model": "Two neighbors set out cups on six documented mornings. One remembered a familiar voice after a move, and the other valued an arrangement that eased an early shift."
+      "model": "The contact sheet shows two cups on six mornings. One neighbor remembered a familiar voice after a move, and the other valued an arrangement that eased an early shift."
     },
     "debrief": {
       "finding": "The cups now sit beside two accounts of the same ritual. The exhibition credits each explanation to its speaker.",

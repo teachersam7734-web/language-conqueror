@@ -17,6 +17,19 @@ if(packedGame&&window!==parent)document.addEventListener("click",event=>{
  event.preventDefault();
  atlasGo(a.hash)
 });
+let lexData
+window.getDictionary=async function(){
+  if(!lexData){
+    const raw=packedGame?.dictionary || await fetch('./data/dictionary.json').then(r=>{if(!r.ok)throw Error('Dictionary unavailable');return r.json()})
+    lexData=raw.map(entry=>({...entry,audio:entry.audio?assetUrl(entry.audio):undefined}))
+  }
+  return lexData
+}
+document.querySelector('#lex-open').onclick=()=>{
+  audio?.pause()
+  window.speechSynthesis?.cancel()
+  window.openDictionary(level?.id||0)
+}
 const assetUrl = path => packedGame?.assets[path.replace(/^\.\//, "")] || path;
 const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 const pad=value=>String(value).padStart(2,"0");

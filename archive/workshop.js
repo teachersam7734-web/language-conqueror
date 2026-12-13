@@ -12,7 +12,8 @@ function workshopOptions(set, index, unit) {
    }
    return items
  }
- const other = set.map((_, i) => i).filter(i => i !== index)
+ const closePairs=[['prerogative','privilege'],['aptitude','potential'],['recollection','recall'],['affluence','wealthy'],['strike a chord','resonate'],['distinguish','detect']]
+ const other = set.map((_, i) => i).filter(i => i !== index && !closePairs.some(pair=>pair.includes(set[i].word)&&pair.includes(set[index].word)))
  const peers = shuffle(other.filter(i => group(set[i]) === group(set[index])))
  const options = new Set(index === 0 ? [0, 1] : [index])
  for (const i of [...peers, ...other]) {

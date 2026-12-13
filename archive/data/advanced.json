@@ -26,7 +26,7 @@
       {
         "word": "polysemy",
         "meaning": "the use of one word or expression with several related meanings",
-        "example": "The overlap between “ready to let go” and “ready to serve” illustrates polysemy.",
+        "example": "The crew’s signal and the vendor’s invitation illustrate polysemy because one expression has two related meanings.",
         "band": "C2",
         "kind": "noun"
       },
@@ -123,7 +123,7 @@
       },
       {
         "word": "fall out of use",
-        "meaning": "to disappear gradually from everyday language",
+        "meaning": "to stop being used",
         "example": "The signal could fall out of use once the crew switches to radios.",
         "band": "C1",
         "kind": "expression"
@@ -180,7 +180,7 @@
       {
         "word": "equivocal",
         "meaning": "open to more than one interpretation",
-        "example": "The evidence about Rai’s motivation is equivocal because the story and the company arrived together.",
+        "example": "The evidence about Rai’s motivation is equivocal because the assistant introduced a story and sat beside Rai at the same time.",
         "band": "C2",
         "kind": "adjective"
       },
@@ -319,7 +319,7 @@
       },
       {
         "word": "prerogative",
-        "meaning": "a special right attached to a role or position",
+        "meaning": "a right reserved for the holder of a particular role",
         "example": "Speaking first was the prerogative of the person in the brass chair.",
         "band": "C2",
         "kind": "noun"
@@ -390,7 +390,7 @@
       {
         "word": "egalitarian",
         "meaning": "favoring equal rights and opportunities for everyone",
-        "example": "One vote per member reflected the club’s egalitarian ideals.",
+        "example": "An egalitarian club might give every member an equal vote.",
         "band": "C2",
         "kind": "adjective"
       },
@@ -403,7 +403,7 @@
       },
       {
         "word": "recognize",
-        "meaning": "to give someone public credit for an achievement",
+        "meaning": "to give public credit for an achievement or contribution",
         "example": "The association wanted to recognize years of kitchen service.",
         "band": "B2",
         "kind": "verb"
@@ -488,14 +488,14 @@
       {
         "word": "localization",
         "meaning": "adapting a message to fit a particular place or audience",
-        "example": "For the page campaign, localization could include a map naming the nearest station exit.",
+        "example": "For the magazine ad, localization could include a map naming the nearest station exit.",
         "band": "C1",
         "kind": "noun"
       },
       {
         "word": "brand identity",
         "meaning": "the features that make a brand recognizable",
-        "example": "The gallery kept its red arrow on every poster to reinforce its brand identity.",
+        "example": "The gallery kept its blue arrow on every poster to reinforce its brand identity.",
         "band": "B2",
         "kind": "noun"
       },
@@ -537,7 +537,7 @@
       {
         "word": "distinctive",
         "meaning": "easy to recognize because of an unusual quality",
-        "example": "The campaign used a distinctive shade of red.",
+        "example": "The campaign used a distinctive shade of blue.",
         "band": "C1",
         "kind": "adjective"
       },
@@ -649,7 +649,7 @@
       {
         "word": "distraction",
         "meaning": "something that draws attention away from a task",
-        "example": "Glare on the screen was a distraction during the film.",
+        "example": "Glare on the screen could have been a distraction during the film.",
         "band": "B2",
         "kind": "noun"
       },
@@ -803,7 +803,7 @@
       {
         "word": "affection",
         "meaning": "a feeling of warmth or fondness toward someone",
-        "example": "One neighbor expressed affection by making breakfast.",
+        "example": "Making breakfast for a neighbor can be a sign of affection.",
         "band": "B2",
         "kind": "noun"
       },
@@ -824,14 +824,14 @@
       {
         "word": "rapport",
         "meaning": "a comfortable relationship in which people communicate easily",
-        "example": "The neighbors’ easy jokes suggested a good rapport.",
+        "example": "If the neighbors often joked together, that might suggest a good rapport.",
         "band": "C2",
         "kind": "noun"
       },
       {
         "word": "mutual",
         "meaning": "felt or shared by both people",
-        "example": "The donors spoke of their mutual respect.",
+        "example": "The neighbors’ exchange of help was mutual.",
         "band": "B2",
         "kind": "adjective"
       },
@@ -873,7 +873,7 @@
       {
         "word": "sustain",
         "meaning": "to keep something going over time",
-        "example": "Shared routines helped sustain the friendship.",
+        "example": "Can shared routines sustain a friendship over many years?",
         "band": "C1",
         "kind": "verb"
       },
@@ -1047,7 +1047,7 @@
       },
       {
         "word": "abort the mission",
-        "meaning": "to end an operation early because continuing is too risky",
+        "meaning": "to end an operation before it is complete",
         "example": "A serious fault could force the crew to abort the mission.",
         "band": "C1",
         "kind": "expression"
@@ -1118,7 +1118,7 @@
       {
         "word": "consent",
         "meaning": "permission given for something to happen",
-        "example": "The survey asked for consent before recording interviews.",
+        "example": "Interviewers asked each passenger for consent before recording a reply.",
         "band": "B2",
         "kind": "noun"
       },
@@ -1138,7 +1138,7 @@
       },
       {
         "word": "anonymous",
-        "meaning": "keeping a person’s identity unknown",
+        "meaning": "giving no information that identifies the author",
         "example": "The station accepted anonymous comments in a locked box.",
         "band": "B2",
         "kind": "adjective"
@@ -1293,7 +1293,7 @@
       {
         "word": "audible",
         "meaning": "loud or clear enough to hear",
-        "example": "Only the first tap was audible above the wind.",
+        "example": "On a windy day, a soft tap may be barely audible.",
         "band": "B2",
         "kind": "adjective"
       },
@@ -1391,7 +1391,7 @@
       {
         "word": "redeemable",
         "meaning": "able to be exchanged for something of value under stated conditions",
-        "example": "In June, a disc was still redeemable for a trip at the office.",
+        "example": "In June, a disc was still redeemable at the office for one trip on a card.",
         "band": "C1",
         "kind": "adjective"
       },
@@ -1426,7 +1426,7 @@
       {
         "word": "refund",
         "meaning": "money returned to someone who has paid for something",
-        "example": "Mel asked for a refund for the unused disc.",
+        "example": "Could Mel ask for a refund for an unused disc?",
         "band": "B2",
         "kind": "noun"
       },
@@ -1545,7 +1545,7 @@
       {
         "word": "operationalize",
         "meaning": "to turn an idea into something you can observe or measure",
-        "example": "The team chose to operationalize function by timing how long a leaf held a bead.",
+        "example": "The team chose to operationalize the idea of a working leaf by testing whether it held a bead for ten seconds.",
         "band": "C2",
         "kind": "verb"
       },
@@ -1566,7 +1566,7 @@
       {
         "word": "extrapolate",
         "meaning": "to extend a conclusion beyond the cases you have studied",
-        "example": "The poster invites readers to extrapolate from paper leaves to human ageing.",
+        "example": "The poster invites readers to extrapolate from paper leaves to human aging.",
         "band": "C2",
         "kind": "verb"
       },
@@ -1594,7 +1594,7 @@
       {
         "word": "resilience",
         "meaning": "the ability to recover after stress or damage",
-        "example": "The class measured the paper’s resilience by checking how quickly it sprang back.",
+        "example": "The class could test the paper’s resilience by checking how quickly it sprang back.",
         "band": "C2",
         "kind": "noun"
       },
@@ -1635,7 +1635,7 @@
       },
       {
         "word": "recover",
-        "meaning": "to return to a previous condition after strain",
+        "meaning": "to regain something lost after a change or setback",
         "example": "How quickly can the leaf recover its original shape?",
         "band": "B2",
         "kind": "verb"
@@ -1713,7 +1713,7 @@
       {
         "word": "corroborate",
         "meaning": "to support an account with evidence from another source",
-        "example": "Jo could corroborate Ren’s request to move the chair.",
+        "example": "Jo could corroborate Ren’s account of the request to move the chair.",
         "band": "C2",
         "kind": "verb"
       },
@@ -1747,7 +1747,7 @@
       },
       {
         "word": "kinship",
-        "meaning": "the ties connecting members of a family or social group",
+        "meaning": "a family relationship or a feeling of close connection",
         "example": "The seating chart reflected ties of kinship across three generations.",
         "band": "C2",
         "kind": "noun"

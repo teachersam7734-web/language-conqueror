@@ -380,3 +380,6 @@ select,.board-select { max-width: 100%; padding: 8px 10px; border: 1px solid #65
   .playback-pulse.running i { animation: none; transform: scaleY(.75); }
   .card:hover .artbox img,.button:hover span[aria-hidden],.card:hover .cardfoot span:last-child { transform: none }
 }
+
+.mast #lex-open {color:#b6fff1;background:linear-gradient(130deg,#145563,#122742);border-color:#72ddd7a1;box-shadow:inset 0 1px #fff3,0 0 20px #58dbff17}
+@media(max-width:850px){.mast-inner{flex-wrap:wrap;padding:10px 0}.mast nav{flex:1 1 270px;gap:7px}.mast .support{justify-content:center;flex:1;min-width:0}.mast nav .atlas-link{display:none}}

@@ -1,0 +1,121 @@
+html:has(.lex[open]) { overflow:hidden }
+.lex {
+  width:min(1220px,95vw); max-width:none; height:min(920px,94dvh); max-height:none;
+  margin:auto; padding:0; border:1px solid #aacaff52; border-radius:24px;
+  --ice:#78ffb1; --amber:#d1fa9b; --ink:#f2fff8; --muted:#aac9bb; --lilac:#71f8c5;
+  --line:#68ffa333; --glass:linear-gradient(105deg,#0d271eda,#03170dc9);
+  position:fixed; isolation:isolate; color:var(--ink); background:#010906;
+  border-color:#81ffc45c; border-radius:18px;
+  box-shadow:0 40px 130px #000d,inset 0 1px 0 #b0ffd132,0 0 60px #0e8e491a;
+  overflow:hidden; font:1rem/1.55 var(--sans)
+}
+.lex::backdrop { background:#010b08eb; backdrop-filter:blur(10px) }
+.lex[open] { display:grid; grid-template-rows:auto minmax(0,1fr); animation:lex-arrive .36s var(--ease) }
+.lex :focus-visible { outline-offset: -3px }
+.lex button,.lex select,.lex label {
+  display:flex; align-items:center; justify-content:center; gap:9px; color:inherit;
+  min-height:42px; min-width:0; padding:7px 13px; font-size:.9rem; font-weight:550;
+  border-radius:12px; background:#58ff9410; border:1px solid var(--line);
+  transition:background .18s,color .18s
+}
+.lex button[hidden] { display:none }
+.lex svg { flex:none }
+.lex button:hover:enabled,.lex select:hover { background:#67ff9b22; color:var(--ice) }
+.lex-top,.lex-nav,.lex-related,.lex-sources { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.lex-top { padding:13px 22px; border-bottom:1px solid var(--line); background:var(--glass); flex-wrap:nowrap }
+.lex-top h2 { display:flex; align-items:center; gap:12px; margin:0 auto 0 0; font-size:clamp(20px,2.1vw,27px) }
+.lex-top svg { color:var(--ice) }
+.lex-top h2 svg { width:27px; height:27px }
+.lex [data-go=close] { border-radius:50%; width:42px; padding:0 }
+.lex [data-go=random] svg { color:var(--amber) }
+.lex-body { display:grid; min-height:0; grid-template-columns:clamp(300px,31%,370px) minmax(0,1fr); grid-template-rows:minmax(0,1fr) }
+.lex-index { display:flex; flex-direction:column; border-right:1px solid var(--line); min-height:0 }
+.lex-controls { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:18px 18px 8px; align-items:center }
+.lex-controls label { grid-column:1/-1; color:var(--ice); background:#000b07cd; min-height:48px }
+.lex-controls label:focus-within { border-color:var(--ice) }
+.lex-controls input { width:100%; min-width:0; padding:0; border:none; outline:none; color:var(--ink); background:none; font-size:1rem }
+.lex-controls input::placeholder { color:var(--muted); font-size:.91rem }
+.lex-controls select { width:100%; text-overflow:ellipsis }
+.lex option { background:#06261b; color:var(--ink) }
+.lex-label,.lex h4 { font:400 .74rem/1.5 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--ice) }
+.lex-controls .lex-label { padding-block:8px; color:var(--muted) }
+.lex [data-go=clear] { justify-self:end; padding:0 4px; background:none; border:none; color:var(--ice); font-size:.82rem; min-height:34px }
+.lex-list,.lex-page { overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#6fe19761 transparent }
+.lex-list { padding:0 10px 12px }
+.lex-list button { width:100%; min-height:50px; border:1px solid transparent; background:none; text-align:left; font-size:1rem }
+.lex-list strong { margin-right:auto; font-weight:550 }
+.lex-list small { font-size:.76rem; color:var(--muted) }
+.lex-list svg { width:16px; opacity:.35 }
+.lex-list [aria-current] { color:var(--ice); background:linear-gradient(100deg,#155836cf,#0f34299c); border-color:#70ffaf68;box-shadow:inset 3px 0 0 #72ffab }
+.lex-list [aria-current] svg { opacity:1 }
+.lex-page {
+  padding:clamp(20px,3vw,44px); padding-top:18px;
+  background:radial-gradient(ellipse at 85% 20%,#14704838,transparent 50%),linear-gradient(94deg,#01130ddb 5%,#01130da8 43%,#00100822 100%)
+}
+.lex-nav button { padding:5px 0; border:0; background:none; color:var(--muted) }
+.lex [data-go=list] { display:none }
+.lex-entry { animation:lex-arrive .32s var(--ease) }
+.lex-hero { position:relative; isolation:isolate; display:grid; align-content:center; justify-items:start; min-height:180px; padding:18px 25% 16px 0 }
+.lex-rain { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; opacity:.53; z-index:0 }
+.lex-top,.lex-body { position:relative; z-index:1 }
+.lex-index { background:linear-gradient(#04120de6,#020e0cba) }
+.lex-book { position:absolute; width:clamp(152px,33%,256px); top:50%; right:-1.6%; transform:translateY(-50%); pointer-events:none; filter:drop-shadow(0 5px 16px #2aff8661); z-index:-1 }
+.lex-top h2 { font-family:var(--display); letter-spacing:-.03em }
+.lex-top h2:after { content:''; background:#6bffab; width:7px; height:.85em; box-shadow:0 0 16px #4aff9f91 }
+.lex-top [data-go=motion] { width:42px; padding:0; border-radius:50% }
+.lex-top button,.lex-controls select,.lex-controls label { border-radius:9px }
+.lex button:focus-visible,.lex select:focus-visible { outline:2px solid #afff93 }
+.lex-hero .lex-label { font-weight:550; color:#adffc5 }
+.lex h3,.lex-meaning { overflow-wrap:anywhere; text-wrap:pretty }
+.lex-entry { text-shadow:0 2px 6px #000 }
+.lex-entry button { text-shadow:none }
+.lex-voice { font-family:var(--mono); letter-spacing:.01em }
+.lex-sources a { color:var(--ink) }
+.lex button[data-go=listen] { background:linear-gradient(110deg,#8bffc6,#57f69a); color:#002614; box-shadow:0 0 24px #28ff8f29,inset 0 1px 1px #ebfff5 }
+.lex button[data-go=listen]:hover:enabled { color:#032915; background:#c5ffcf }
+.lex h3 { margin:10px 0 20px; font:735 clamp(38px,5.1vw,76px)/1 var(--display); letter-spacing:-.035em; outline:none; max-width:100%; text-shadow:0 3px 20px #000a03 }
+.lex [data-go=listen] { border-radius:26px; padding-inline:17px }
+.lex-voice { color:var(--muted); font-size:.85rem }
+.lex-meaning { font:540 clamp(21px,2.05vw,30px)/1.34 var(--display); margin:18px 0 22px; max-width:43ch }
+.lex h4 { margin:0 0 6px }
+.lex-example { background:linear-gradient(100deg,#145d3b61,#09271bd4); border-left:2px solid var(--lilac); padding:15px 20px; border-radius:0 14px 14px 0 }
+.lex-example h4 { color:var(--lilac) }
+.lex-example p:last-child,.lex-contrast p { margin:0 }
+.lex-contrast { margin:22px 0; color:#dbf7e9 }
+.lex-contrast h4 { color:var(--amber) }
+.lex-related { gap:7px; margin-top:14px }
+.lex-related h4 { width:95px; margin:0 }
+.lex-related button,.lex-related span { padding:5px 10px; font-size:.91rem }
+.lex-related span { color:var(--muted) }
+.lex-related svg,.lex-sources svg { width:15px; color:var(--ice) }
+.lex-sources { margin-top:24px; padding-top:14px; border-top:1px solid var(--line); gap:4px 18px }
+.lex-sources h4 { margin:0; color:var(--muted) }
+.lex-sources a { display:inline-flex; align-items:center; min-height:40px; gap:4px; font-size:.88rem; text-underline-offset:4px }
+.lex-sources a:hover { color:var(--ice) }
+@keyframes lex-arrive { from { opacity:0; transform:translateY(8px) } }
+@media (min-width:721px) and (max-width:940px) { .lex-book { width:130px; right:-5%; top:34% } .lex h3 { font-size:clamp(30px,4vw,40px) } }
+@media(max-width:720px) {
+  .lex { width:100%; height:100dvh; border:none; border-radius:0 }
+  .lex-top { padding:calc(10px + env(safe-area-inset-top)) 14px 10px }
+  .lex-body { grid-template-columns:minmax(0,1fr); padding-bottom:env(safe-area-inset-bottom) }
+  .lex-index { border:0 }
+  .lex:not(.lex-reading) .lex-page,.lex-reading .lex-index { display:none }
+  .lex [data-go=list] { display:flex }
+  .lex-nav { justify-content:space-between }
+  .lex-page { padding-top:8px }
+  .lex-hero { padding-right:0; min-height:154px }
+  .lex h3 { max-width:80%; font-size:clamp(35px,10vw,56px) }
+  .lex-book { width:32%; right:-4%; top:33% }
+  .lex h3 { max-width:74% }
+  .lex-rain { opacity:.4 }
+  .lex-top {gap:6px}
+  .lex-related h4 { width:100% }
+}
+@media(max-width:506px) { .lex-top button span { display:none } .lex-top [data-go=random] {width:42px;padding:0} .lex-top h2{gap:7px} }
+@media(max-height:460px) {
+  .lex-top { padding-block:4px }
+  .lex-index { overflow:auto }
+  .lex-controls { padding-block:8px; gap:5px }
+  .lex-list { min-height:95px }
+}
+@media(prefers-reduced-motion:reduce) { .lex[open],.lex * { animation:none; transition:none } }
