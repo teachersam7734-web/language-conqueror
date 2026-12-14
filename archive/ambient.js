@@ -83,7 +83,7 @@
 
   function syncMotion() {
     cancelAnimationFrame(frame);
-    if (!document.hidden && !motion.matches) frame = requestAnimationFrame(animate);
+    if (!document.hidden && !document.documentElement.classList.contains("writing-open") && !motion.matches) frame = requestAnimationFrame(animate);
     else if (motion.matches) draw(0);
   }
 
@@ -100,6 +100,7 @@
 
   window.addEventListener("resize", resize, { passive: true });
   document.addEventListener("visibilitychange", syncMotion);
+  document.addEventListener("atlas-visibility", syncMotion);
   motion.addEventListener("change", syncMotion);
   resize();
   syncMotion();

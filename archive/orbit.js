@@ -201,7 +201,7 @@
 
     function syncMotion() {
       window.cancelAnimationFrame(frame);
-      if (!document.hidden && visible && !reducedMotion.matches) frame = window.requestAnimationFrame(animate);
+      if (!document.hidden && !document.documentElement.classList.contains("writing-open") && visible && !reducedMotion.matches) frame = window.requestAnimationFrame(animate);
     }
 
     function resize() {
@@ -260,12 +260,14 @@
     });
     sight.observe(root);
     document.addEventListener("visibilitychange", syncMotion);
+    document.addEventListener("atlas-visibility", syncMotion);
     reducedMotion.addEventListener("change", syncMotion);
     release = () => {
       window.cancelAnimationFrame(frame);
       size.disconnect();
       sight.disconnect();
       document.removeEventListener("visibilitychange", syncMotion);
+      document.removeEventListener("atlas-visibility", syncMotion);
       reducedMotion.removeEventListener("change", syncMotion);
     };
     select(nodes[0]);

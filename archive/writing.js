@@ -197,10 +197,10 @@ function render(keep=false){
  if(state.clock)tick()
 }
 function go(t){tab=t;render()}
-function stop(){dispose?.();dispose=null;clearInterval(interval);document.documentElement.classList.remove('writing-open')}
+function stop(){dispose?.();dispose=null;clearInterval(interval);document.documentElement.classList.remove('writing-open');document.dispatchEvent(new Event('atlas-visibility'))}
 box.addEventListener('close',stop)
 document.getElementById('ielts-open').addEventListener('click',()=>{
- document.documentElement.classList.add('writing-open');box.showModal();render();interval=setInterval(tick,500);tone(1)
+ document.documentElement.classList.add('writing-open');document.dispatchEvent(new Event('atlas-visibility'));box.showModal();render();interval=setInterval(tick,500);tone(1)
 })
 box.addEventListener('input',ev=>{
  const t=ev.target
