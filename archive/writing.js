@@ -196,7 +196,7 @@ function reference(text){
 }
 function kit(){
  const files=['Essay-Rater-ChatGPT.zip','Essay-Rater-Claude.zip','Essay-Rater.SKILL','Essay-Rater-Skill.zip','Essay-Rater.md']
- return head('05 &nbsp; / &nbsp; Feedback','Essay Rater','Get a practice band estimate, evidence for each criterion, plain-English corrections and a full model revision in your own AI account. No API key or automatic submission.')+
+ return head('05 &nbsp; / &nbsp; Feedback','Essay Rater','Get a practice band estimate, evidence for each criterion, plain-English corrections and a full model revision in your own AI account. You choose when to share your draft.')+
  `<div class="duo"><div class="sheet"><h2>Review kit</h2><p>Choose the package your account supports.</p>
  <div class="actions">${files.map((n,i)=>btn('file:'+n,['ChatGPT plugin ↓','Claude plugin ↓','Essay-Rater.SKILL ↓','Skill ZIP ↓','Full instructions ↓'][i],i<2?'primary':'')).join('')}</div>
  <details><summary>Installation & compatibility</summary><p><b>ChatGPT</b> · If plugin uploads are enabled, import the ChatGPT ZIP through your plugin settings. It contains three skills for rating, revising and comparing drafts.</p>

@@ -362,7 +362,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  dlg.innerHTML=`<canvas aria-hidden="true" class="wc-space"></canvas><div class="wc-glow"></div>
  <div class="wc-shell">
  <div class="wc-mast">
-  <div class="wc-title"><span class="wc-mark">${icon('book')}</span><div><div class="wc-meta">IELTS Writing &nbsp; / &nbsp; Longman</div><h1>Writing <em>Companion</em></h1></div></div>
+  <div class="wc-title"><span class="wc-mark">${icon('book')}</span><div><div class="wc-meta">IELTS Writing</div><h1>Writing <em>Companion</em></h1></div></div>
   <div class="wc-signal">${art()}<i>✦</i><i>✦</i><div id="wc-orbit"></div></div>
   <div class="wc-act">${b('shelf',icon('save')+'<span>Saved</span> <b id="wc-saved"></b>','wc-ghost','aria-label="Saved words and recall"')+b('theme','','wc-ghost')+b('exit',icon('close'),'wc-x','aria-label="Close writing companion"')}</div>
  </div>
@@ -389,7 +389,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
     <div id="wc-starters"></div>
   </div>
   <div id="wc-results" tabindex="-1"></div>
-  <div class="wc-credit"><span id="wc-data">Opening the dictionaries…</span>${b('sources','Sources','wc-link')}</div>
+  <div class="wc-credit"><span id="wc-data">Opening the dictionaries…</span>${b('sources','How to use','wc-link')}</div>
  </section>
  </div></div>
  <div id="wc-live" role="status" aria-live="polite"></div>`
@@ -640,11 +640,11 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  }
  function showSource(){
   view='sources';updateTools()
-  panel.innerHTML=`<div class="wc-row wc-section"><h2>Reference texts</h2>${b('resume','Back','wc-link')}</div>
-   <div class="wc-card"><h3>Longman Language Activator</h3><p>Browse 6,612 meanings and 29,664 word and expression records. The numbered meanings help distinguish uses of the same word. In patterns, “sb” means somebody and “sth” means something.</p>
-   <h3>Longman Collocations Dictionary and Thesaurus</h3><p>Explore 62,201 populated collocations and 6,422 thesaurus alternatives. A slash usually separates options. Choose one form and adapt it before inserting the phrase.</p>
-   <p>Dictionary entries and examples come from the supplied Longman editions. Counts include repeated forms under different senses. IELTS focus cards and course exercises are original teaching material.</p>
-   <p>Search uses local keyword and sense matching. Check that the meaning and register fit your sentence. Your draft stays on your device.</p></div>`
+  panel.innerHTML=`<div class="wc-row wc-section"><h2>How to use the Companion</h2>${b('resume','Back','wc-link')}</div>
+   <div class="wc-card"><h3>Start with an idea</h3><p>Search for a familiar word or a short idea. Choose the numbered meaning closest to your sentence. In a pattern, “sb” means somebody and “sth” means something.</p>
+   <h3>Find a natural combination</h3><p>Choose a word and look at the verbs, adjectives and prepositions that go with it. A slash separates alternatives. For example, choose one verb in “raise / increase awareness”.</p>
+   <h3>Compare your options</h3><p>Read the examples before changing your draft. Check that the meaning, formality and grammar still fit. Try the new phrase in your sentence and read it aloud.</p>
+   </div>`
   panel.scrollTop=0
  }
  function close(target=''){
@@ -757,7 +757,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
    const counts=await startEngine()
    if(done)return
    loaded=true
-   $('#wc-data').textContent='Longman  ·  '+counts[0].toLocaleString('en-US')+' meanings  ·  '+counts[2].toLocaleString('en-US')+' collocations'
+   $('#wc-data').textContent='Select a word in your draft to look it up.'
    worker.onmessage=({data})=>{
     if(done)return
     if(data.error){fail();return}

@@ -361,7 +361,7 @@
         ['Merriam-Webster','https://www.merriam-webster.com/dictionary/'],
         ['Cambridge', 'https://dictionary.cambridge.org/search/english/?q='],
         ['Oxford Learner’s', 'https://www.oxfordlearnersdictionaries.com/search/english/?q='],
-        ['Longman', 'https://www.ldoceonline.com/search/english/direct/?q=']
+
       ];
       const examples = [...new Set([e.example, ...(e.examples || [])].filter(Boolean))];
       content.innerHTML = `<div class="lex-entry">
@@ -409,15 +409,15 @@
         speech.lang = voice?.lang || 'en-US';
         if (voice) speech.voice = voice;
         speech.rate = .93;
-        status.textContent = voice?.name || 'Device voice · English';
-        speech.onend = () => { if (playback === speech) stop(status.textContent); };
+        status.textContent = 'Playing word and definition…';
+        speech.onend = () => { if (playback === speech) stop('Playback complete.'); };
         speech.onerror = () => { if (playback === speech) stop(failed); };
         window.speechSynthesis.speak(speech);
       }
       if (!e.audio) return device();
       const track = playback = new Audio(e.audio);
-      status.textContent = ['Microsoft Edge TTS', e.voice].filter(Boolean).join(' · ');
-      track.onended = () => { if (playback === track) stop(status.textContent); };
+      status.textContent = 'Playing word and definition…';
+      track.onended = () => { if (playback === track) stop('Playback complete.'); };
       track.onerror = () => { if (playback === track) device(); };
       track.play().catch(() => { if (playback === track) device(); });
     }
