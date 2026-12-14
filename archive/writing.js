@@ -183,12 +183,14 @@ function render(keep=false){
  const scroll=keep?box.scrollTop:0
  dispose?.();dispose=null
  box.classList.toggle('quiet',!!state.quiet)
- box.innerHTML=`<div class="iw-bg"></div><header><div class="iw-wrap top">${btn('exit','‹ &nbsp; Atlas','back')}
+ box.classList.toggle('cosmic',!!state.space)
+ box.innerHTML=`<div class="iw-bg"></div>${state.space?'<canvas id="iw-orbit" aria-hidden="true"></canvas>':''}<header><div class="iw-wrap top">${btn('exit','‹ &nbsp; Atlas','back')}
  <nav aria-label="Writing sections">${Object.keys(tabs).map(x=>btn('go:'+x,tabs[x]+(x==='practice'?'<span id="badge"></span>':''),tab===x||x==='lessons'&&tab==='learn'?'current':'')).join('')}</nav>
- <div class="toggles">${btn('sound',state.sound?'Sound on':'Sound off','link','aria-pressed="'+state.sound+'"')}${btn('quiet',state.quiet?'Motion off':'Motion on','link','aria-pressed="'+!state.quiet+'"')}</div></div></header>
+ <div class="toggles">${btn('theme',state.space?'☀ &nbsp; Daylight':'✦ &nbsp; Space','switch-theme','aria-label="Switch to '+(state.space?'daylight':'space')+' theme"')}${btn('sound',state.sound?'Sound on':'Sound off','link','aria-pressed="'+state.sound+'"')}${btn('quiet',state.quiet?'Motion off':'Motion on','link','aria-pressed="'+!state.quiet+'"')}</div></div></header>
  <div class="iw-wrap content" tabindex="-1">${({home,lessons,learn:lessonView,models,library,practice,kit})[tab]()}</div><div id="iw-live" role="status"></div>`
  if(!keep)$('.content').focus({preventScroll:true})
- if(tab==='home')dispose=window.inkStudio($('#iw-ink'),state.quiet)
+ if(state.space)dispose=window.writingOrbits($('#iw-orbit'),state.quiet,$('.sky'))
+ else if(tab==='home')dispose=window.inkStudio($('#iw-ink'),state.quiet)
  if(tab==='library')results()
  if(tab==='practice')count()
  save();box.scrollTop=scroll
@@ -220,6 +222,7 @@ box.addEventListener('click',async ev=>{
  case 'go':go(v);break
  case 'exit':box.close();break
  case 'sound':state.sound=!state.sound;tone();b.textContent=state.sound?'Sound on':'Sound off';b.setAttribute('aria-pressed',state.sound);save();break
+ case 'theme':{const before=box.scrollTop;state.space=!state.space;render(true);box.scrollTop=before;break}
  case 'quiet':state.quiet=!state.quiet;render(true);break
  case 'track':if(state.clock){toast('Finish the timer in Practice before switching modules.');break}state.track=v;mode=v;group='path';render(true);break
  case 'learn':lesson=+v;go('learn');break
