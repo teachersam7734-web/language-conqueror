@@ -20,14 +20,11 @@ const pretty=['Marking method','Academic Task 1','General Training Task 1','Task
 const pathway=()=>['core',state.track,'essay'].flatMap(track=>L.filter(l=>l.track===track))
 const mark=()=>state.track==='report'?'Academic':'General Training'
 const basic=()=>`<div class="switch" aria-label="Exam module">${['report','letter'].map(v=>btn('track:'+v,v==='report'?'Academic':'General Training',v===state.track?'active':'','aria-pressed="'+(v===state.track)+'"')).join('')}</div>`
-let tab='home',lesson=0,model='essay:0',ref='protocol',scope='',cat='',query='',limit=12,star=false,reveal=false,group='path',mode=state.clock?.kind||state.track,dist=0,ctx,dispose,interval,notice
+let tab='home',lesson=0,model='essay:0',ref='protocol',scope='',cat='',query='',limit=12,star=false,reveal=false,group='path',mode=state.clock?.kind||state.track,dist=0,dispose,interval,notice
 const current=()=>T[mode][state.selected[mode]],draft=()=>mode+':'+state.selected[mode],limitOf=()=>mode==='essay'?250:150
-function tone(high=0){
- if(!state.sound||!window.AudioContext)return
- try{ctx??=new AudioContext();if(ctx.state==='suspended')ctx.resume()
- ;(high?[523,659,784]:[440,660]).forEach((hz,i)=>{const a=ctx.createOscillator(),v=ctx.createGain(),t=ctx.currentTime+i*(high?.073:.032)
- a.frequency.value=hz;v.gain.setValueAtTime(.0001,t);v.gain.exponentialRampToValueAtTime(.025,t+.015);v.gain.exponentialRampToValueAtTime(.0001,t+.22)
- a.connect(v).connect(ctx.destination);a.start(t);a.stop(t+.23)})}catch{}
+function tone(action='tap',space=state.space){
+ if(!state.sound)return
+ window.LCSounds?.cue(action===1?'save':action,space?'space':'studio')
 }
 const toast=t=>{clearTimeout(notice);$('#iw-live').textContent=t;notice=setTimeout(()=>{if($('#iw-live'))$('#iw-live').textContent=''},3100)}
 const head=(tag,title,sub,extra='')=>`<div class="heading"><div><div class="eyebrow">${tag}</div><h1>${title}</h1><p>${sub}</p></div>${extra}</div>`
@@ -111,7 +108,7 @@ const clockText=s=>pad(Math.floor(s/60))+':'+pad(s%60)
 function tick(){
  if(!state.clock)return
  const s=seconds()
- if(s<=0&&state.clock.end){state.clock.end=0;state.clock.left=0;save();tone(1);if(tab==='practice')render(true);else toast('Time is up. Your draft is saved.')}
+ if(s<=0&&state.clock.end){state.clock.end=0;state.clock.left=0;save();tone('finish');if(tab==='practice')render(true);else toast('Time is up. Your draft is saved.')}
  if($('#clock'))$('#clock').textContent=clockText(s)
  if($('#badge'))$('#badge').textContent=s?' · '+clockText(s):' · Time'
 }
@@ -230,7 +227,7 @@ function go(t){tab=t;render()}
 function stop(){dispose?.();dispose=null;clearInterval(interval);document.documentElement.classList.remove('writing-open');document.dispatchEvent(new Event('atlas-visibility'))}
 box.addEventListener('close',stop)
 document.getElementById('ielts-open').addEventListener('click',()=>{
- document.documentElement.classList.add('writing-open');document.dispatchEvent(new Event('atlas-visibility'));box.showModal();render();interval=setInterval(tick,500);tone(1)
+ document.documentElement.classList.add('writing-open');document.dispatchEvent(new Event('atlas-visibility'));box.showModal();render();interval=setInterval(tick,500);tone('open')
 })
 box.addEventListener('input',ev=>{
  const t=ev.target
@@ -239,7 +236,7 @@ box.addEventListener('input',ev=>{
 })
 box.addEventListener('change',ev=>{
  const t=ev.target
- if(t.dataset.check){state.checks[t.dataset.check]=t.checked;save()}
+ if(t.dataset.check){tone(t.checked?'on':'off');state.checks[t.dataset.check]=t.checked;save()}
  if(t.id==='iw-topic'){state.selected[mode]=+t.value;render(true)}
  if(t.id==='iw-cat'){cat=t.value;limit=12;results()}
  if(t.id==='iw-scope'){scope=t.value;cat='';limit=12;$('#iw-cat').innerHTML=categories();results()}
@@ -247,11 +244,13 @@ box.addEventListener('change',ev=>{
 box.addEventListener('click',async ev=>{
  const b=ev.target.closest('button[data-w]');if(!b)return
  const [a,v,z]=b.dataset.w.split(':')
- if(a!=='sound')tone(a==='finish'||a==='start')
+ if(a==='theme')tone('theme',!state.space)
+ else if(a==='pick')tone(L[lesson].drills[+v].answer===+z?'correct':'retry')
+ else if(a!=='sound')tone(({finish:'finish',start:'on',pause:'off',stop:'off',learn:'page',go:'page',ref:'page',model:'page',exit:'close',inspect:'write',star:state.marks[v]?'off':'save',track:'on',export:'save',file:'save',recall:'move'})[a]||'tap')
  switch(a){
  case 'go':if(v==='companion')companion();else go(v);break
  case 'exit':box.close();break
- case 'sound':state.sound=!state.sound;tone();b.textContent=state.sound?'Sound on':'Sound off';b.setAttribute('aria-pressed',state.sound);save();break
+ case 'sound':state.sound=!state.sound;if(state.sound)tone('on');else window.LCSounds?.hush();b.textContent=state.sound?'Sound on':'Sound off';b.setAttribute('aria-pressed',state.sound);save();break
  case 'theme':{const before=box.scrollTop;state.space=!state.space;render(true);box.scrollTop=before;break}
  case 'quiet':state.quiet=!state.quiet;render(true);break
  case 'track':if(state.clock){toast('Finish the timer in Practice before switching modules.');break}state.track=v;mode=v;group='path';render(true);break

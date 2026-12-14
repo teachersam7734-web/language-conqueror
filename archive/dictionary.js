@@ -381,6 +381,7 @@
     }
 
     function stop(message='') {
+      window.LCSounds?.narrate('dictionary',false);
       if (!playback) return;
       const source = playback;
       playback = null;
@@ -393,6 +394,7 @@
     }
 
     function listen() {
+      window.LCSounds?.narrate('dictionary',true);
       const e = current, status = $('.lex-voice');
       $('[data-go=listen]').innerHTML = icon('stop') + ' Stop';
       function device() {

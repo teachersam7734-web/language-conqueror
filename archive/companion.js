@@ -663,7 +663,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   if(ev.key==='ArrowDown'&&(ev.target===input||ev.target===second)&&!$('#wc-hints').hidden){ev.preventDefault();$('#wc-hints button')?.focus()}
   if(ev.key==='Enter'&&ev.altKey&&ev.target===text){ev.preventDefault();$('[data-c=selection]').click()}
  })
- $('.wc-search').addEventListener('submit',ev=>{ev.preventDefault();search();tone()})
+ $('.wc-search').addEventListener('submit',ev=>{ev.preventDefault();search();tone('word')})
  input.oninput=second.oninput=ev=>hints(ev.target)
  text.oninput=()=>{edit=null;selected();write();preview()}
  text.onselect=text.onkeyup=text.onpointerup=()=>{selected();if(!edit)preview()}
@@ -683,7 +683,8 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   const button=ev.target.closest('[data-c]')
   if(!button)return
   const [a,...rest]=button.dataset.c.split(':'),v=rest.join(':'),c=results[+v]
-  if(a!=='apply')tone()
+  if(a==='theme')tone('theme',!space)
+  else if(a!=='apply')tone(({tab:'page',second:'word',ask:'word',hint:'word',save:button.getAttribute('aria-pressed')==='true'?'off':'save',try:'write',variant:'write',contrast:'word',reveal:'correct',next:'page',shelf:'open',exit:'close',undo:'off'})[a]||'tap')
   switch(a){
    case 'tab':changeTool(+v);break
    case 'ask':ask(v);break

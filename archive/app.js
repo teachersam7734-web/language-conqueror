@@ -46,7 +46,7 @@ function button(label,act,cls="ghost",attrs=""){return `<button type="button" cl
 function go(label,id,num,cls=""){return `<a class="button ${cls}" href="${link(id,num)}">${label}</a>`}
 function image(path,cls=""){return `<img src="${assetUrl(path)}" alt="" class="${cls}" decoding="async">`}
 function supportLabel(){support.setAttribute("aria-pressed",String(state.support));support.querySelector("span").textContent=state.support?"On":"Off"}
-function stop(){if(audio){audio.pause();audio.removeAttribute("src");audio.load();audio=null}if(speech){speech.onend=null;speech.onerror=null;window.speechSynthesis?.cancel();speech=null}speechPlaying=false}
+function stop(){window.LCSounds?.narrate("lecture",false);if(audio){audio.pause();audio.removeAttribute("src");audio.load();audio=null}if(speech){speech.onend=null;speech.onerror=null;window.speechSynthesis?.cancel();speech=null}speechPlaying=false}
 function freshCase(previous = {}) {
   return {
     section: 0,
@@ -205,7 +205,7 @@ function setupAudio(){
  const track=new Audio(assetUrl(`./assets/audio/level-${pad(level.id)}/${pad(section+1)}.mp3`));audio=track;track.preload="metadata";track.playbackRate=state.speed;voiceIndex=0;
  const edges=[];let total=0;for(const s of sentences){total+=s.length;edges.push(total)}
  function refresh(){let ratio=fallback?voiceIndex/Math.max(1,sentences.length):(track.duration?track.currentTime/track.duration:0);seek.value=String(Math.round(ratio*1000));time.textContent=fallback?`Passage ${Math.min(voiceIndex+1,sentences.length)} of ${sentences.length}`:`${clock(track.currentTime)} / ${clock(track.duration)}`;caption.textContent=sentences[fallback?voiceIndex:Math.max(0,edges.findIndex(n=>n>=ratio*total))]||"";const playing = fallback ? speechPlaying : !track.paused;
-   pulse.classList.toggle("running", playing);
+   window.LCSounds?.narrate("lecture",playing);pulse.classList.toggle("running", playing);
    pulse.style.setProperty("--playhead", (Math.max(0, Math.min(1, ratio)) * 100) + "%");
    play.textContent=playing?"Ⅱ Pause":"▶ Play"
  }
@@ -231,15 +231,15 @@ main.addEventListener("click",e=>{
  else if(a==="move"){const dest=i+Number(el.dataset.d);moveEvidence(current.order,i,dest);current.boardSolved=current.boardFeedback=false;focus=`[data-act="move"][data-i="${dest}"]:not(:disabled)`;announce(`Moved to position ${dest+1}`)}
  else if(a==="chip"){activeChip=id;focus=`[data-act="chip"][data-id="${CSS.escape(id)}"]`}
  else if(a==="place"){if(activeChip===null)return;current.assign[activeChip]=id;focus=`[data-act="chip"][data-id="${CSS.escape(activeChip)}"]`;activeChip=null;current.boardSolved=current.boardFeedback=false;announce("Statement placed")}
- else if(a==="check-board"){const c=level.challenge;current.boardSolved=c.items.every(x=>evidenceMatches(c.mode,current,x));current.boardFeedback=true;focus="#board-feedback"}
- else if(a==="choice"){const type=stage===3?"checks":"discussion";current.picks[type+i]=j;focus=`[data-act="choice"][data-i="${i}"][data-j="${j}"]`;announce(level[type][i].explanation)}
+ else if(a==="check-board"){const c=level.challenge;current.boardSolved=c.items.every(x=>evidenceMatches(c.mode,current,x));current.boardFeedback=true;window.LCSounds?.cue(current.boardSolved?"correct":"retry");focus="#board-feedback"}
+ else if(a==="choice"){const type=stage===3?"checks":"discussion";current.picks[type+i]=j;window.LCSounds?.cue(level[type][i].answer===j?"correct":"retry");focus=`[data-act="choice"][data-i="${i}"][data-j="${j}"]`;announce(level[type][i].explanation)}
  else if(a==="retry"){
    state.cases[level.id]=freshCase(current);
    save();
    atlasGo(link(level.id));
    return;
  }
- else if(a==="finish"){if(pending().length)return;if(!current.reflection.trim()){document.querySelector("#finish-msg").textContent="Add your reflection above to finish.";document.querySelector("#reflection").focus();return}current.complete=true;current.earned=true;announce("Case complete");focus='.result a'}
+ else if(a==="finish"){if(pending().length)return;if(!current.reflection.trim()){document.querySelector("#finish-msg").textContent="Add your reflection above to finish.";document.querySelector("#reflection").focus();return}current.complete=true;current.earned=true;window.LCSounds?.cue("finish");announce("Case complete");focus='.result a'}
  else return;
  save();redraw(focus)
 });
