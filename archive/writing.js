@@ -14,7 +14,7 @@ const btn=(a,t,c='',extra='')=>`<button type="button" class="${c}" data-w="${e(a
 const opt=(v,t,yes)=>`<option value="${v}" ${yes?'selected':''}>${e(t)}</option>`
 const pad=n=>String(n).padStart(2,'0'),words=t=>(t.trim().match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)||[]).length
 const titles={core:'Foundations',report:'Academic reports',letter:'General Training letters',essay:'Task 2 essays'}
-const tabs={home:'Studio',lessons:'Lessons',models:'Models',library:'Library',practice:'Practice',kit:'Essay Rater'}
+const tabs={home:'Studio',lessons:'Lessons',models:'Models',library:'Library',practice:'Practice',companion:'Companion',kit:'Essay Rater'}
 const order=['protocol','report','letter','essay','language','calibration','revision','sources']
 const pretty=['Marking method','Academic Task 1','General Training Task 1','Task 2','Language & organisation','Sample comparisons','Revision guide','Sources & reading']
 const pathway=()=>['core',state.track,'essay'].flatMap(track=>L.filter(l=>l.track===track))
@@ -36,6 +36,7 @@ const shapes={
  models:'M10 37V7h22l6 6v27H10ZM18 16h10m-10 7h15m-15 7h9M32 7v7h6',
  library:'M7 9h8v30H7zM19 6h7v33h-7zM29 12l7-2 7 28-7 2ZM7 30h8m4-16h7',
  practice:'M24 10a16 16 0 1 1-0.01 0M20 4h8m-4 0v6m0 16 8-8M38 10l3 3',
+ companion:'M24 41C18 36 11 35 4 36V10C12 9 19 11 24 16C30 10 38 9 44 10V36C36 35 29 36 24 41ZM24 16V41M10 19L18 21M10 26L18 28M30 21L38 19M30 28L38 26',
  kit:'M24 4l5 14 14 5-14 5-5 15-5-15-14-5 14-5ZM38 4v8m-4-4h8'}
 const icon=k=>`<svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${shapes[k]}"/></svg>`
 function home(){
@@ -49,7 +50,7 @@ function home(){
  </section>
  <div class="route"><div><div class="eyebrow">${mark()} &nbsp; / &nbsp; ${count===path.length?'Route complete':'Up next'}</div><h2>${e(next.title)}</h2></div>
  <div class="iw-meter"><b>${count} of ${path.length} lessons</b><div class="segments">${path.map((l,i)=>btn('learn:'+L.indexOf(l),'',state.done[l.id]?'filled':next===l?'now':'','aria-label="'+e(l.title)+'" title="'+e(l.title)+'"')).join('')}</div></div></div>
- <div class="launch">${[['lessons','25 lessons','Short drills & rewrites'],['models','Model answers','Inside each paragraph'],['library','540 expressions','Use, context & examples'],['practice','Writing desk','20 prompts & timed mocks'],['kit','Essay Rater','Rubric & downloads']].map(([k,t,u])=>btn('go:'+k,`<span>${icon(k)}</span><b>${t}</b><small>${u}</small>`,'tile')).join('')}</div>
+ <div class="launch">${[['lessons','25 lessons','Short drills & rewrites'],['models','Model answers','Inside each paragraph'],['library','540 expressions','Use, context & examples'],['practice','Writing desk','20 prompts & timed mocks'],['companion','Writing Companion','Ideas, phrases & word choice'],['kit','Essay Rater','Rubric & downloads']].map(([k,t,u])=>btn('go:'+k,`<span>${icon(k)}</span><b>${t}</b><small>${u}</small>`,'tile')).join('')}</div>
  <p class="foot">Every lesson is open. Your drafts and progress stay in this browser. &nbsp; ${btn('ref:sources','Course sources ↗','link')}</p>`
 }
 function lessons(){
@@ -70,7 +71,7 @@ function lessonView(){
  <div class="sheet butter"><div class="eyebrow">Before</div><blockquote>${e(l.before)}</blockquote>
  <details><summary>Reveal the rewrite</summary><blockquote>${e(l.after)}</blockquote>${e(l.why)}</details></div>
  </div><div><div class="sheet"><h2>Check your thinking</h2>${l.drills.map((d,i)=>`<div id="q${i}" class="question">${quiz(l,i)}</div>`).join('')}</div></div></div>
- <div class="sheet exercise"><h2>Try it yourself</h2><p>${e(l.practice)}</p>${area(l.id,'Your version')}<small id="save-note"></small>
+ <div class="sheet exercise"><h2>Try it yourself</h2><p>${e(l.practice)}</p>${area(l.id,'Your version')}${companionButton()}<small id="save-note"></small>
  <details><summary>Compare with one possible answer</summary><blockquote>${e(l.sample)}</blockquote></details>
  <div class="actions">${btn('finish',state.done[l.id]?'Completed ✓':'Mark complete','primary')}${n?btn('learn:'+L.indexOf(n),'Next lesson →'):btn('go:practice','Try a mock →')}</div></div>`
 }
@@ -131,10 +132,39 @@ function practice(){
  <p>Write at least ${limitOf()} words.${mode==='essay'?' Give reasons and include relevant examples from your knowledge or experience.':mode==='letter'?' You do not need to include any addresses.':''}</p>
  <details><summary>Planning space</summary>${area('plan:'+draft(),'Private notes · excluded from export')}</details>
  <details id="self-check"><summary>Review your work</summary>${[...checklists[mode],'Every paragraph serves a clear purpose.','My word choices fit the context and spelling is accurate.','I checked sentence boundaries, verb forms and punctuation.'].map((x,i)=>`<label class="tick"><input type="checkbox" data-check="${draft()+i}" ${state.checks[draft()+i]?'checked':''}>${x}</label>`).join('')}${btn('ref:'+mode,'Read scoring guide ↗','link')}</details></div>
- <div class="sheet iw-page"><div class="route"><b>Your answer</b><span id="wc"></span></div>
+ <div class="sheet iw-page"><div class="route"><b>Your answer</b><span id="wc"></span></div>${companionButton()}
  <textarea data-draft="${draft()}" id="iw-answer" aria-label="Task response" rows="14" placeholder="${lock?'Timer paused or finished':'Start writing…'}" spellcheck="${!c}" ${lock?'readonly':''}>${e(state.drafts[draft()])}</textarea>
  <small id="save-note"></small><div class="actions">${btn('export:one','Save answer ↓','primary')}${btn('export:both','Both tasks ↓')}${btn('copy','Copy for review')}${btn('go:kit','Essay Rater ↗','link')}</div>
  <small>Export includes the question and any visual data. Remove personal details before sharing.</small></div></div>`
+}
+function companionButton(){
+ return state.clock?'<small>Writing Companion will be available after you finish the timer.</small>':
+ btn('go:companion',icon('companion')+' Writing Companion <span>↗</span>','word-open','title="Select words in your draft to look them up"')
+}
+function companion(){
+ if(state.clock){toast('Finish the timed attempt in Practice to open Writing Companion.');return}
+ const field=tab==='practice'?$('#iw-answer'):tab==='learn'?$('.exercise textarea'):null
+ const context=tab==='learn'?L[lesson].track:mode
+ const changed=state.space
+ const before=box.scrollTop
+ const selection=field&&[field.selectionStart,field.selectionEnd,field.scrollTop]
+ dispose?.();dispose=null
+ window.openWritingCompanion({
+   field,context,quiet:state.quiet,space:state.space,state,save,tone,
+   task:tab==='practice'?current().question:tab==='learn'?L[lesson].practice:'',
+   onClose(target){
+    if(target==='practice'){go('practice');return}
+    if(target==='library'){query='';scope='';star=false;cat='';go('library');return}
+    if(changed!==state.space){render(true);box.scrollTop=before}
+    else if(state.space)dispose=window.writingOrbits($('#iw-orbit'),state.quiet,$('.sky'))
+    else if(tab==='home')dispose=window.inkStudio($('#iw-ink'),state.quiet)
+    if(field){
+     const f=tab==='practice'?$('#iw-answer'):$('.exercise textarea')
+     f.focus({preventScroll:true});f.setSelectionRange(field.selectionStart,field.selectionEnd)
+     f.scrollTop=selection[2]
+    }
+   }
+ })
 }
 function count(){
  const n=words($('#iw-answer').value)
@@ -219,7 +249,7 @@ box.addEventListener('click',async ev=>{
  const [a,v,z]=b.dataset.w.split(':')
  if(a!=='sound')tone(a==='finish'||a==='start')
  switch(a){
- case 'go':go(v);break
+ case 'go':if(v==='companion')companion();else go(v);break
  case 'exit':box.close();break
  case 'sound':state.sound=!state.sound;tone();b.textContent=state.sound?'Sound on':'Sound off';b.setAttribute('aria-pressed',state.sound);save();break
  case 'theme':{const before=box.scrollTop;state.space=!state.space;render(true);box.scrollTop=before;break}
@@ -249,5 +279,9 @@ box.addEventListener('click',async ev=>{
  else download(v,Uint8Array.from(atob(K.files[v]),c=>c.charCodeAt(0)),'application/zip');break
  }
 })
-if(new URLSearchParams(location.search).get('course')==='writing')document.getElementById('ielts-open').click()
+const params=new URLSearchParams(location.search)
+if(params.get('course')==='writing'){
+ document.getElementById('ielts-open').click()
+ if(params.get('tool')==='companion')companion()
+}
 })()
