@@ -207,9 +207,7 @@ function lookupEngine(){
    bytes=new Uint8Array(raw.length)
    for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
   }else{
-   const response=await fetch(idiomUrl)
-   if(!response.ok)throw Error('Expressions unavailable')
-   bytes=await response.arrayBuffer()
+   bytes=(await lcTransfer(idiomUrl)).bytes
   }
   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
   const rows=await new Response(stream).json()
@@ -251,28 +249,35 @@ function lookupEngine(){
  }
  let guide,guideUrl
  async function openGuide(embedded){
-  let bytes
+  let bytes,total
   if(embedded){
    const raw=atob(embedded)
    bytes=new Uint8Array(raw.length)
    for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
   }else{
-   const response=await fetch(guideUrl)
-   if(!response.ok)throw Error('Could not open word guide')
-   bytes=new Uint8Array(await response.arrayBuffer())
+   const part=await lcTransfer(guideUrl,{length:768*1024})
+   bytes=part.bytes;total=part.total
   }
-  const inflate=(offset,size)=>new Response(new Blob([bytes.subarray(offset,offset+size)]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+  async function inflate(offset,size){
+   let data
+   if(offset+size<=bytes.length)data=bytes.subarray(offset,offset+size)
+   else{
+    const part=await lcTransfer(guideUrl,{start:offset,length:size})
+    data=part.whole?part.bytes.subarray(offset,offset+size):part.bytes
+   }
+   return new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+  }
   const size=new DataView(bytes.buffer).getUint32(0,true)
   const [names,aliases,step,sizes]=await inflate(4,size)
   const ids=new Map(names.map((s,i)=>[s,i])),cache=new Map()
   let at=4+size
   const offsets=sizes.map(sz=>{at+=sz;return at-sz})
-  if(at!==bytes.length)throw Error('Incomplete word guide')
+  if(at!==(total||bytes.length))throw Error('Incomplete word guide')
   async function load(id){
    const part=Math.floor(id/step)
    if(!cache.has(part)){
-    if(cache.size>=6)cache.delete(cache.keys().next().value)
-    cache.set(part,inflate(offsets[part],sizes[part]))
+    if(cache.size>=24)cache.delete(cache.keys().next().value)
+    cache.set(part,inflate(offsets[part],sizes[part]).catch(err=>{cache.delete(part);throw err}))
    }
    return (await cache.get(part))[id%step]
   }
@@ -386,11 +391,12 @@ function startEngine(){
   const embedded=document.querySelector('#word-data')
   let data=embedded?.textContent
   if(!data){
-   const file=await fetch('./data/companion.bin')
-   if(!file.ok)throw Error('Dictionary download failed')
-   data=await file.arrayBuffer()
+   data=(await lcTransfer('./data/companion.bin',{progress:(n,size)=>{
+    const el=document.querySelector('#wc-data')
+    if(el)el.textContent='Opening the dictionaries · '+Math.floor(n/size*100)+'%'
+   }})).bytes.buffer
   }
-  const url=URL.createObjectURL(new Blob(['('+lookupEngine.toString()+')()'],{type:'text/javascript'}))
+  const url=URL.createObjectURL(new Blob([lcTransfer.toString()+'\n;('+lookupEngine.toString()+')()'],{type:'text/javascript'}))
   try{worker=new Worker(url)}finally{URL.revokeObjectURL(url)}
   return new Promise((resolve,reject)=>{
    worker.onmessage=({data})=>data.ready?resolve(data.counts):reject(Error(data.error))
