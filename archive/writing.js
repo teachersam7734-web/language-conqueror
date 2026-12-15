@@ -47,7 +47,7 @@ function home(){
  </section>
  <div class="route"><div><div class="eyebrow">${mark()} &nbsp; / &nbsp; ${count===path.length?'Route complete':'Up next'}</div><h2>${e(next.title)}</h2></div>
  <div class="iw-meter"><b>${count} of ${path.length} lessons</b><div class="segments">${path.map((l,i)=>btn('learn:'+L.indexOf(l),'',state.done[l.id]?'filled':next===l?'now':'','aria-label="'+e(l.title)+'" title="'+e(l.title)+'"')).join('')}</div></div></div>
- <div class="launch">${[['lessons','25 lessons','Short drills & rewrites'],['models','Model answers','Inside each paragraph'],['library','540 expressions','Use, context & examples'],['practice','Writing desk','20 prompts & timed mocks'],['companion','Writing Companion','Ideas, phrases & word choice'],['kit','Essay Rater','Rubric & downloads']].map(([k,t,u])=>btn('go:'+k,`<span>${icon(k)}</span><b>${t}</b><small>${u}</small>`,'tile')).join('')}</div>
+ <div class="launch">${[['lessons','25 lessons','Short drills & rewrites'],['models','Model answers','Inside each paragraph'],['library','540 expressions','Use, context & examples'],['practice','Writing desk','20 prompts & timed mocks'],['companion','Writing Companion','Word guide, idioms & phrases'],['kit','Essay Rater','Rubric & downloads']].map(([k,t,u])=>btn('go:'+k,`<span>${icon(k)}</span><b>${t}</b><small>${u}</small>`,'tile')).join('')}</div>
  <p class="foot">Every lesson is open. Your drafts and progress stay in this browser. &nbsp; ${btn('ref:sources','Course sources ↗','link')}</p>`
 }
 function lessons(){

@@ -198,15 +198,188 @@ function lookupEngine(){
   }
   return {cards:cards.slice(0,limit),total:cards.length,second:second.slice(0,limit),otherTotal:second.length,senses,chosen,roles,also,notes,more,bank:bank.slice(0,8)}
  }
+ // A compact index points to independent gzip blocks. Keep only the most recent blocks.
+ let idioms,idiomUrl
+ async function openIdioms(embedded){
+  let bytes
+  if(embedded){
+   const raw=atob(embedded)
+   bytes=new Uint8Array(raw.length)
+   for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
+  }else{
+   const response=await fetch(idiomUrl)
+   if(!response.ok)throw Error('Expressions unavailable')
+   bytes=await response.arrayBuffer()
+  }
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const rows=await new Response(stream).json()
+  const indexed=rows.map(([name,def,examples,flags,notes,ref],i)=>{
+   const key=norm(name)
+   const kind=flags.some(x=>/informal|slang|spoken|offensive|impolite|rude|taboo|vulgar/i.test(x))?'Casual or sensitive':flags.includes('Proverb')?'Proverbs':flags.includes('Literal')?'Literal':flags.includes('Figurative')?'Figurative':''
+   const roles=[flags.includes('Phrasal verb')?'Phrasal verbs':flags.includes('Phrase')?'Phrases':'',kind].filter(Boolean)
+   return {key,hay:' '+key+' ',gloss:' '+norm(def)+' ',kind,roles,i,root:ref?norm(ref[0]):'',forms:ref?.[2]}
+  })
+  const suggestions=unique(rows.map(([name])=>name)).map(s=>[s,norm(s)])
+  return {rows,indexed,suggestions}
+ }
+ async function expressionSearch({q:query,limit,group,type}){
+  const {rows,indexed,suggestions}=await idioms,q=norm(query)
+  if(type==='hints')return q?suggestions.filter(([,k])=>k!==q&&k.startsWith(q)).sort((a,b)=>a[0].length-b[0].length).slice(0,6).map(r=>r[0]):[]
+  if(!q)return {empty:true}
+  const keys=bits(q).slice(0,7).map(options)
+  const ranks=[]
+  for(const z of indexed){
+   let score=z.key===q?1000:z.forms?.includes(q)?900:z.hay.includes(' '+q+' ')?600:z.gloss.includes(' '+q+' ')?370:0
+   if(z.roles.includes('Phrasal verbs')&&z.root===q)score=Math.max(930,score+12)
+   if(z.gloss.trim().replace(/^(something|someone|to) /,'')===q)score+=110
+   if(!score&&keys.length){
+    const hits=matches(z.hay,keys)
+    if(hits===keys.length)score=320
+    else if(matches(z.gloss,keys)===keys.length)score=220
+   }
+   if(score&&z.key===q&&z.roles.includes('Phrases'))score+=6
+   if(score)ranks.push([score-Math.min(95,z.key.length)+(rows[z.i][2].length?12:0),z])
+  }
+  ranks.sort((a,b)=>b[0]-a[0])
+  const roles=unique(ranks.flatMap(r=>r[1].roles)).sort((a,b)=>Number(b==='Phrasal verbs')-Number(a==='Phrasal verbs'))
+  const found=ranks.filter(([,z])=>!group||z.roles.includes(group))
+  const cards=found.slice(0,limit).map(([,z])=>{
+   const [name,def,examples,flags,notes,ref]=rows[z.i]
+   return {id:'expression:'+z.key+':'+def,name,def,examples,flags,notes,root:ref?.[0],patterns:ref?.[1],src:'Expression',pos:z.kind||'Idiom or phrase'}
+  })
+  return {expressions:true,cards,total:found.length,roles,more:cards.length?[]:['very easy','break the ice','cut corners','start again']}
+ }
+ let guide,guideUrl
+ async function openGuide(embedded){
+  let bytes
+  if(embedded){
+   const raw=atob(embedded)
+   bytes=new Uint8Array(raw.length)
+   for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
+  }else{
+   const response=await fetch(guideUrl)
+   if(!response.ok)throw Error('Could not open word guide')
+   bytes=new Uint8Array(await response.arrayBuffer())
+  }
+  const inflate=(offset,size)=>new Response(new Blob([bytes.subarray(offset,offset+size)]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+  const size=new DataView(bytes.buffer).getUint32(0,true)
+  const [names,aliases,step,sizes]=await inflate(4,size)
+  const ids=new Map(names.map((s,i)=>[s,i])),cache=new Map()
+  let at=4+size
+  const offsets=sizes.map(sz=>{at+=sz;return at-sz})
+  if(at!==bytes.length)throw Error('Incomplete word guide')
+  async function load(id){
+   const part=Math.floor(id/step)
+   if(!cache.has(part)){
+    if(cache.size>=6)cache.delete(cache.keys().next().value)
+    cache.set(part,inflate(offsets[part],sizes[part]))
+   }
+   return (await cache.get(part))[id%step]
+  }
+  function lookup(q){
+   const direct=ids.get(q),alias=Object.hasOwn(aliases,q)?aliases[q]:[]
+   if(direct!=null)return [direct]
+   if(alias.length)return alias
+   const lemma=q.replace(/^to /,'')
+   const keys=[lemma,...options(lemma).slice(1).filter(x=>!['improve','bad'].includes(x))]
+   const first=keys.find(k=>ids.has(k))
+   return first?[ids.get(first)]:[]
+  }
+  const prefix=q=>{
+   let a=0,b=names.length
+   while(a<b){const m=(a+b)>>1;if(names[m]<q)a=m+1;else b=m}
+   return names.slice(a,a+160).filter(s=>s!==q&&s.startsWith(q)).sort((x,y)=>x.length-y.length).slice(0,6)
+  }
+  return {load,lookup,prefix,names,aliases}
+ }
+ async function define({q:query,limit,group,sense}){
+  const db=await guide,q=norm(query)
+  const base=db.lookup(q),rows=(await Promise.all(base.map(db.load))).flat()
+  rows.sort((a,b)=>Number(b.w===query)-Number(a.w===query))
+  const roles=unique(rows.map(r=>r.pos).filter(Boolean))
+  const sections=rows.filter(r=>!group||r.pos===group)
+  const all=[],related=[]
+  for(const row of sections){
+   for(const [j,z] of row.s.entries()){
+    if(!z.d&&!z.see)continue
+    const name=z.l||row.w
+    const flags=unique([z.g||row.g,...row.r||[],...z.r||[]].filter(Boolean).map(s=>s.replace(/^\[|\]$/g,'')))
+    // A derivative can cover multiple meanings of the parent. Never assign
+    // all its examples to a single definition from the collocation index.
+    if(!z.d){
+     for(const c of at(heads,[norm(row.w)]).map(headCard)){
+      if(c.pos!==row.pos||!c.def||norm(c.name)!==norm(row.w))continue
+      all.push({id:'guide:'+c.id,name:c.name,root:row.w,pos:c.pos,flags,def:c.def,examples:c.examples,patterns:c.flags,src:'Word guide'})
+     }
+    }
+    const def=z.d||('Related form of “'+z.see+'”.')
+    all.push({id:'guide:'+row.w+':'+(row.pos||'')+':'+row.s[0].d?.slice(0,20)+':'+j,src:'Word guide',name,pos:row.pos,flags,def,examples:z.e||[],patterns:z.p,sign:z.s,syn:z.syn,opp:z.opp,see:z.see,root:row.w,ipa:row.ipa,forms:row.forms,academic:row.academic})
+   }
+   related.push(...row.rel||[],row.parent)
+  }
+  const first=all.find(c=>norm(c.name)===q&&norm(c.root)!==q)
+  if(first)all.unshift(...all.splice(all.indexOf(first),1))
+  const pick=all.find(c=>c.id===sense)
+  const cards=pick?[pick]:all
+  if(all.length&&Object.hasOwn(db.aliases,q))for(const id of db.aliases[q])if(!base.includes(id))related.push(db.names[id])
+  const more=all.length?[]:unique([...bits(q).filter(s=>db.lookup(s).length),...db.prefix(q),...db.prefix(q.slice(0,3))]).slice(0,8)
+  const header=sections[0]
+  const choices=rows.flatMap(row=>row.ox||[]).filter(([pos])=>!group||pos===group)
+  return {guide:true,choices,roles,more,cards:cards.slice(0,limit),total:cards.length,count:all.length,
+   senses:all.map((c,i)=>({id:c.id,title:(i+1)+' · '+(c.pos||c.root)+' · '+(c.sign||c.def)})),chosen:pick?.id||'',
+   related:unique(related.filter(Boolean)),coll:unique(sections.flatMap(r=>r.coll||[])),header:header?{word:header.w,academic:sections.some(r=>r.academic),ipa:header.ipa}:null}
+ }
  self.onmessage=async({data})=>{
   try{
-   if(data.init){await start(data);return}
+   if(data.init){idiomUrl=data.idiomUrl;guideUrl=data.guideUrl;await start(data);return}
+   if(data.tool===4){
+    idioms??=openIdioms(data.embedded).catch(e=>{idioms=null;throw e})
+    const result=await expressionSearch(data)
+    postMessage(data.type==='hints'?{hints:result,id:data.id}:{result,id:data.id})
+    return
+   }
+   if(data.tool===3){
+    guide??=openGuide(data.embedded).catch(e=>{guide=null;throw e})
+    const db=await guide,q=norm(data.q)
+    if(data.type==='hints'){postMessage({hints:q?db.prefix(q):[],id:data.id});return}
+    postMessage({result:q?await define(data):{empty:true},id:data.id});return
+   }
    if(data.type==='hints'){const q=norm(data.q);postMessage({hints:q?words.filter(x=>x.startsWith(q)&&q!==x).sort((a,b)=>a.length-b.length).slice(0,6):[],id:data.id});return}
-   postMessage({result:run(data),id:data.id})
-  }catch(e){postMessage({error:String(e),id:data.id})}
+   const result=run(data)
+   if(!result.empty&&data.guideContext){
+    guide??=openGuide(data.embedded).catch(e=>{guide=null;throw e})
+    const slots=data.tool===2&&data.other?[['cards','total',data.q],['second','otherTotal',data.other]]:[['cards','total',data.q]]
+    for(const [slot,count,q] of slots){
+     const extra=await define({q,limit:data.limit})
+     if(data.tool===1){
+      const exact=extra.cards.filter(c=>c.pos==='phrasal verb'||(c.root!==c.name&&norm(c.name)===norm(q)))
+      if(!data.group&&exact.length){
+       result.phrasal=exact
+       if(!result.cards.length)result.more=[]
+      }
+     }else if(!result[slot].length&&extra.cards.length){
+      result[slot]=extra.cards;result[count]=extra.total
+      if(result.cards.length&&result.second.length)result.more=[]
+     }
+    }
+   }
+   postMessage({result,id:data.id})
+  }catch(e){postMessage({error:String(e),id:data.id,guide:data.tool>=3||data.guideContext,tool:data.tool})}
  }
 }
-let worker,ready,token=0
+let worker,ready,token=0,guideSent=false,idiomSent=false
+function send(message){
+ message.guideContext=message.type!=='hints'&&((message.tool===2&&!!message.other)||(message.tool===1&&message.q.trim().includes(' ')))
+ if((message.tool===3||message.guideContext)&&!guideSent){
+  message.embedded=document.getElementById('word-guide')?.textContent
+  guideSent=true
+ }
+ if(message.tool===4&&!idiomSent){
+  message.embedded=document.getElementById('idiom-data')?.textContent
+  idiomSent=true
+ }
+ worker.postMessage(message)
+}
 function startEngine(){
  if(ready)return ready
  ready=(async()=>{
@@ -222,7 +395,8 @@ function startEngine(){
   return new Promise((resolve,reject)=>{
    worker.onmessage=({data})=>data.ready?resolve(data.counts):reject(Error(data.error))
    worker.onerror=reject
-   worker.postMessage({init:true,data,lib:window.IELTS_LIBRARY},typeof data==='string'?[]:[data])
+    guideSent=idiomSent=false
+    worker.postMessage({init:true,data,idiomUrl:document.getElementById('idiom-data')?null:new URL('./data/idioms.bin',document.baseURI).href,guideUrl:document.getElementById('word-guide')?null:new URL('./data/word-guide.bin',document.baseURI).href,lib:window.IELTS_LIBRARY},typeof data==='string'?[]:[data])
   })
  })().catch(err=>{worker?.terminate();ready=null;throw err})
  return ready
@@ -230,6 +404,7 @@ function startEngine(){
 const escape=s=>String(s??'').replace(/[<>"'&]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])
 const e=escape
 const paths={
+ quote:'M10 5H3v8h4q0 3-4 5l2 2q5-2 5-9zM21 5h-7v8h4q0 3-4 5l2 2q5-2 5-9z',
  book:'M12 7C10 4 5 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 3v14M6 9l2 .5M6 13l2 .5m8-4 2-.5m-2 4.5 2-.5',
  idea:'M9 18c0-5-5-5-4-10a7.1 7.1 0 0 1 14 0c1 5-4 5-4 10zM10 22h4M10 10l2 2 2-2m-2 2v6',
  build:'M9 8V5a3 3 0 0 1 6 0v5a3 3 0 0 1-3 3M5 10a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3v-1M15 20h4a3 3 0 0 0 3-3v-4a3 3 0 0 0-3-3',
@@ -245,7 +420,7 @@ const paths={
 }
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
 const b=(action,text,cls='',attrs='')=>`<button type="button" class="${cls}" data-c="${e(action)}" ${attrs}>${text}</button>`
-const names=['Find an idea','Build a phrase','Compare words']
+const names=['Find an idea','Build a phrase','Compare words','Word guide','Idioms']
 const themes=[
  ['Change over time','Report',[
  ['increase','Use with quantities that become larger.','The number of journeys increased by 15%.'],
@@ -328,7 +503,9 @@ const lenses={report:[0,4,5,10],letter:[3,7,11],essay:[1,2,6,8,9]}
 const prompts=[
  ['to increase quickly','make a problem less serious','something that causes difficulties','to say sorry','very important','an advantage'],
  ['congestion','increase','evidence','research','demand','access'],
- ['increase','important','problem','help','change','reduce']
+ ['increase','important','problem','help','change','reduce'],
+ ['evidence','mitigate','account for','significant','albeit','analysis'],
+ ['break the ice','account for','very easy','cut corners','on the fence']
 ]
 function art(){
  const rows=Array.from({length:36},(_,i)=>{
@@ -352,6 +529,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  let start=field?field.selectionStart:isDemo?demoAt:initial.length
  let end=field?field.selectionEnd:isDemo?start+demos[lens][1].length:start
  let query=initial.slice(start,end).trim().slice(0,120),tool=0,sense='',group='',limit=3,other='',view='lookup'
+ let showThes=false
  let latest,sequence=0,seqHints=0,scene,delay,done=false,spinning=false,edit=null,practice=0,fold=0
  let loaded=false,results=[],back=[],undo=[],height=0
  state.wordShelf??=[]
@@ -381,7 +559,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  <div class="wc-rail" role="separator" aria-label="Resize notebook" aria-orientation="vertical" aria-valuemin="30" aria-valuemax="54" aria-valuenow="39" tabindex="0"><i></i></div>
  <section class="wc-lookup">
   <div class="wc-top">
-   <div class="wc-tools" role="group" aria-label="Dictionary tools">${names.map((name,i)=>b('tab:'+i,icon(['idea','build','compare'][i])+'<span>'+name+'</span>')).join('')}</div>
+   <div class="wc-tools" role="group" aria-label="Dictionary tools">${names.map((name,i)=>b('tab:'+i,icon(['idea','build','compare','book','quote'][i])+'<span>'+name+'</span>')).join('')}</div>
    <form class="wc-search" autocomplete="off">
     <div class="wc-searchbox">${icon('search')}<input id="wc-q" type="search" maxlength="120" aria-label="Idea or keyword" autofocus autocomplete="off"><span class="wc-vs">vs</span><input id="wc-other" type="search" maxlength="80" aria-label="Second word to compare" placeholder="Second word (optional)">
     <button class="wc-submit" type="submit" aria-label="Search">${icon('go')}</button></div>
@@ -414,7 +592,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  }
  function remember(){
   if(view!=='lookup'||!latest)return
-  back.push({query,tool,sense,group,limit,other,scroll:panel.scrollTop})
+  back.push({query,tool,sense,group,limit,other,scroll:panel.scrollTop,showThes:!!$('.wg-thes')?.open})
   if(back.length>35)back.shift()
  }
  function write(){
@@ -478,7 +656,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  }
  function apply(){
   if(!edit?.final?.trim())return
-  if(/\b(sb|sth|etc)\b|\//i.test(edit.final)&&edit.checked!==edit.final){
+  if(/\b(sb|sth|etc|somebody|something|someone)\b|[↔/]/i.test(edit.final)&&edit.checked!==edit.final){
    edit.checked=edit.final;notice('Adapt the dictionary pattern, or press again to keep it as written.')
    $('#wc-replace').focus();return
   }
@@ -508,7 +686,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   all('.wc-tools button').forEach((el,i)=>el.setAttribute('aria-pressed',String(tool===i&&view==='lookup')))
   $('[data-c=shelf]').setAttribute('aria-pressed',String(view==='saved'||view==='recall'))
   $('#wc-saved').textContent=shelf().length
-  input.placeholder=['Describe an idea or enter a word…','Enter a keyword or phrase…','First word or phrase'][tool]
+  input.placeholder=['Describe an idea or enter a word…','Enter a keyword or phrase…','First word or phrase','Look up a word or phrasal verb…','Enter an expression, keyword or meaning…'][tool]
   seqHints=++token
   input.value=query;second.value=other
   if(view!=='lookup')orbit([])
@@ -519,10 +697,14 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  function request(){
   if(!loaded||view!=='lookup')return
   sequence=++token
-  worker.postMessage({id:sequence,q:query,tool,other:tool===2?other:'',group,sense,limit})
+  panel.setAttribute('aria-busy','true')
+  if(tool===4&&!idiomSent)panel.innerHTML='<div class="wc-wait" role="status">Opening idioms and phrases…</div>'
+  if(tool===3&&!guideSent)panel.innerHTML='<div class="wc-wait" role="status">Opening the word guide…</div>'
+  send({id:sequence,q:query,tool,other:tool===2?other:'',group,sense,limit})
  }
  function ask(value,comparison='',keep=false){
   if(!keep)remember()
+  showThes=false
   query=value.trim().slice(0,120);other=comparison.trim().slice(0,80)
   if(tool===2&&!other&&/\s+(?:vs\.?|versus)\s+/i.test(query))[query,other]=query.split(/\s+(?:vs\.?|versus)\s+/i,2)
   view='lookup';sense=group='';limit=3;height=0;updateTools()
@@ -541,8 +723,119 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   if(i>=0&&(/[a-z]/i.test(label[i-1]||'')||/[a-z]/i.test(label[i+(key?.length||0)]||'')))return e(label)
   return !key||i<0?e(label):e(label.slice(0,i))+'<mark>'+e(label.slice(i,i+key.length))+'</mark>'+e(label.slice(i+key.length))
  }
+ const plainVersions={
+  'a piece of cake':'very easy','piece of cake':'very easy','break the ice':'help people feel at ease','on the fence':'undecided',
+  'sit on the fence':'remain undecided','a drop in the ocean':'a very small contribution','a drop in the bucket':'a very small amount',
+  'the tip of the iceberg':'a small visible part of a larger problem','cut corners':'compromise quality to save time or money',
+  'cost an arm and a leg':'be very expensive','back to square one':'back at the starting point','go back to square one':'start again',
+  'in the long run':'over the longer term','in a nutshell':'in brief','a blessing in disguise':'an unexpected benefit',
+  'a double-edged sword':'a development with both benefits and drawbacks','a double edged sword':'a development with both benefits and drawbacks',
+  'at the end of the day':'ultimately','once in a blue moon':'very rarely','get the ball rolling':'start the process',
+  'a level playing field':'equal conditions for all participants','out of the blue':'unexpectedly','a mixed bag':'a mixture of positive and negative outcomes'
+ }
+ function idiomCard(c,i,saved){
+  const key=c.name.toLowerCase(),literal=c.flags.includes('Literal')
+  const alt=literal?'':plainVersions[key]
+  const sensitive=/slang|offensive|taboo|rude|vulgar|derogatory|insulting|impolite/i.test(c.flags.join(' '))
+  const help=sensitive?'This wording may offend readers. Avoid it in a test response.':lens==='letter'?'For a personal letter, check how the expression sounds in the examples. Prefer neutral language in a formal request.':lens==='report'?'In a report, use a precise description of the trend or comparison.':'For an essay, check that the expression is precise and suits a formal reader.'
+  return `<article class="wc-card wg-card wg-idiom">
+   <div class="wc-row wc-cardhead"><div><div class="wc-meta">${e(c.flags.join(' · ')||'Expression')}</div><h3>${e(c.name)}</h3></div>
+    ${b('save:'+i,icon('save'),'wc-star','aria-label="'+(saved?'Unsave ':'Save ')+e(c.name)+'" aria-pressed="'+saved+'"')}</div>
+    <p class="wg-definition">${e(c.def)}</p>
+    ${c.patterns?.length?'<div class="wg-patterns">'+c.patterns.map(p=>'<span>'+e(p)+'</span>').join('')+'</div>':''}
+    ${c.examples.length?'<blockquote>'+colouring(c.examples[0],c.name)+'</blockquote>':''}
+    ${c.examples.length>1||c.notes?.length?`<details class="wc-examples"><summary>More usage &amp; examples</summary>${c.examples.slice(1).map(s=>'<blockquote>'+colouring(s,c.name)+'</blockquote>').join('')}${(c.notes||[]).map(s=>'<p>'+e(s)+'</p>').join('')}</details>`:''}
+    ${alt?'<div class="wg-links"><small>Plain alternative</small>'+b('try:'+alt,e(alt)+' '+icon('go'),'wc-chip')+'</div>':''}
+    ${sensitive?'<p class="wc-caution">'+help+'</p>':''}
+    <div class="wc-actions">${b('preview:'+i,'Preview '+icon('go'),'wc-small')+b('ideas:'+c.def.slice(0,100),icon('idea')+' Related ideas','wc-link')+b('define:'+(c.root||c.name),icon('book')+' Word guide','wc-link')+b('contrast:'+i,'Compare','wc-link')}</div>
+  </article>`
+ }
+ function showExpressions({cards,total,roles,more}){
+  const help=lens==='letter'?'Check who will read your letter. Casual idioms can suit a friend, while a formal request calls for neutral wording.':lens==='report'?'Prefer precise descriptions of data and trends. Try a plain alternative in your report.':'Check the context and tone before using an idiom in an essay. A plain alternative may express your point more precisely.'
+  panel.innerHTML=`<div class="wc-summary">
+   <div class="wg-banner wg-expressions"><div class="wc-row">${back.length?b('back',icon('back')+' Back','wc-link'):''}<span class="wc-meta" role="status">${total} matching expression${total===1?'':'s'}</span></div>
+   <p>${help}</p>
+   ${roles.length?'<div class="wc-filters">'+['',...roles].map(g=>b('role:'+g,e(g||'All results'),'wc-chip','aria-pressed="'+(g===group)+'"')).join('')+'</div>':''}</div></div>
+   <div class="wc-cards">${cards.length?cards.map(card).join(''):'<div class="wc-empty">No close match. Try a keyword or describe what the phrase means.</div>'}</div>
+   ${total>limit?b('more','Show more expressions','wc-wide'):''}
+   ${more.length?'<div class="wc-more">'+chips(more)+'</div>':''}`
+  orbit(cards.map(x=>x.name));panel.scrollTop=height;height=0
+ }
+ function thesaurus(choices,word){
+  if(!choices?.length)return ''
+  function groups(rows,opposite=false){
+   return rows.map(([tag,items])=>'<div class="wg-links">'+(tag||opposite?'<small>'+e([opposite?'Opposite':'',tag].filter(Boolean).join(' · '))+'</small>':'')+items.map(w=>b('choose:'+w,e(w),'wc-chip')).join('')+'</div>').join('')
+  }
+  return `<details class="wc-bank wg-thes" ${showThes?'open':''}><summary>${icon('compare')} Thesaurus <small>${choices.length} context${choices.length===1?'':'s'}</small></summary>
+  <p>Find an example close to your meaning. Choose a word to compare it with <b>${e(word)}</b>.</p>
+  ${choices.map(([pos,ex,syn,ant])=>`<section><div class="wc-meta">${e(pos)}</div>${ex?'<q>'+colouring(ex,word)+'</q>':''}${groups(syn)}${groups(ant,true)}</section>`).join('')}</details>`
+ }
+ function grammarHelp(flag){
+  const v=flag.toLowerCase()
+  if(v.includes('intransitive')&&/\btransitive\b/.test(v))return 'This verb can stand alone or take a direct object. Compare “Costs increased” with “The policy increased costs.”'
+  if(v.includes('intransitive'))return 'Use this verb without a direct object, as in “Prices rose.” Check the examples for a following preposition.'
+  if(v.includes('transitive'))return 'In an active sentence, give the verb a direct object. In “The measure reduced costs”, the object is “costs”.'
+  if(v.includes('uncountable')&&/\bcountable\b/.test(v))return 'This noun can name a general concept or an individual instance. Check the articles and plurals in the examples.'
+  if(v.includes('uncountable'))return 'In this sense, use a singular verb and avoid “a” or a plural ending. For example, “The evidence is clear.”'
+  if(v.includes('countable'))return 'Use a determiner with a singular countable noun, as in “a study”. Use the plural to count, as in “two studies”.'
+  if(/informal|spoken|slang|nonstandard|offensive|old-fashioned/.test(v))return 'Check the tone before using this expression. Prefer neutral language in essays, reports and formal letters.'
+  if(v==='formal')return 'This register can suit a report, essay or formal letter. Check that the meaning fits your point.'
+  if(v.includes('before noun'))return 'Place this adjective directly before the noun it describes.'
+  if(v.includes('passive'))return 'In a passive clause, the subject receives the action. Use a form of “be” with the past participle.'
+  return ''
+ }
+ function guideCard(c,i,saved){
+  const extra=c.examples.slice(1)
+  const flag=f=>grammarHelp(f)?`<details class="wg-rule"><summary>${e(f)}</summary><p>${e(grammarHelp(f))}</p></details>`:'<span>'+e(f)+'</span>'
+  const compare=(label,items)=>items?.length?`<div class="wg-links"><small>${label}</small>${items.map(x=>b('pairword:'+i+':'+x,e(x)+' '+icon('compare'),'wc-chip','title="Compare with '+e(c.name)+'"')).join('')}</div>`:''
+  const head=view==='saved'||c.name!==latest?.header?.word||tool!==3
+  const idx=latest?.senses?.findIndex(row=>row.id===c.id)
+  return `<article class="wc-card wg-card">
+   <div class="wc-row wc-cardhead"><div>
+   <div class="wc-row wg-kicker">${!head&&idx>=0?'<b>'+String(idx+1).padStart(2,'0')+'</b>':''}<span class="wc-meta">${e(c.pos||'Word guide')}${c.sign?' · '+e(c.sign):''}</span>
+   ${c.ipa&&(head||c.ipa!==latest?.header?.ipa)?'<span class="wg-ipa">'+e(c.ipa)+'</span>':''}</div>
+   ${head?'<h3>'+e(c.name)+'</h3>':''}</div>
+   ${b('save:'+i,icon('save'),'wc-star','aria-label="'+(saved?'Unsave ':'Save ')+e(c.name)+'" aria-pressed="'+saved+'"')}</div>
+   <p class="wg-definition">${e(c.def)}</p>
+   ${c.see?b('define:'+c.see,e(c.see)+' '+icon('go'),'wc-chip'):''}
+   ${c.flags.length?'<div class="wg-grammar">'+c.flags.map(flag).join('')+'</div>':''}
+   ${c.patterns?.length?'<div class="wg-patterns">'+c.patterns.map(p=>'<span>'+e(p)+'</span>').join('')+'</div>':''}
+   ${c.examples.length?'<blockquote>'+colouring(c.examples[0],c.root)+'</blockquote>':''}
+   ${extra.length?`<details class="wc-examples"><summary>${extra.length} more example${extra.length>1?'s':''}</summary>${extra.map(x=>'<blockquote>'+colouring(x,c.root)+'</blockquote>').join('')}</details>`:''}
+   ${c.forms?.length?'<div class="wg-forms"><small>Forms</small> '+e(c.forms.join(' · ').replace(/^\((.*)\)$/,'$1'))+'</div>':''}
+   ${compare('Similar',c.syn)}${compare('Opposite',c.opp)}
+   <div class="wc-actions">${b('preview:'+i,'Preview '+icon('go'),'wc-small')+b('partners:'+c.root,icon('build')+' Phrases','wc-link')+b('contrast:'+i,icon('compare')+' Compare','wc-link')+b('ideas:'+c.root,icon('idea')+' Ideas','wc-link')+b('expressions:'+(c.pos==='phrasal verb'?c.root:c.name),icon('quote')+' Idioms','wc-link')}</div>
+  </article>`
+ }
+ function renderGuide({choices,header,roles,more,cards,total,count,senses,chosen,related,coll}){
+  sense=chosen
+  const prev=back.length?b('back',icon('back')+' Back','wc-link'):''
+  if(!header){
+   panel.innerHTML=prev+`<div class="wc-empty"><strong>No entry for “${e(query)}”</strong><p>${more.length?'Try one of these words or search for the full phrase.':'Check your spelling or describe your idea.'}</p><div class="wc-more">${chips(more)}</div>${b('partners:'+query,'Search phrases','wc-link')+' '+b('ideas:'+query,'Find an idea','wc-link')}</div>`
+   orbit(more);panel.scrollTop=0;return
+  }
+  const filters=roles.length>1?'<div class="wc-filters">'+['',...roles].map(g=>b('role:'+g,e(g||'All forms'),'wc-chip','aria-pressed="'+(g===group)+'"')).join('')+'</div>':''
+  const nav=count<2?'':`<label class="wc-sense"><span>Meaning</span><select id="wc-sense" aria-label="Choose a meaning"><option value="">All ${count} meanings</option>${senses.map(x=>'<option value="'+e(x.id)+'" '+(chosen===x.id?'selected':'')+'>'+e(x.title)+'</option>').join('')}</select></label>`
+  const lines=Array.from({length:15},(_,j)=>`<path d="M3 ${65+j} C53 ${-22+j*1.3} 112 ${157-j*5} 188 ${17+j*4}"/>`).join('')
+  panel.innerHTML=`<div class="wc-summary">
+   <div class="wg-banner"><svg aria-hidden="true" viewBox="0 0 190 104">${lines}</svg>
+    <div class="wc-row">${prev}<span class="wc-meta" role="status">Word guide${header.academic?' · Academic word':''}</span></div>
+    <div class="wg-title"><h2>${e(header.word)}</h2>${header.ipa?'<span class="wg-ipa" title="American pronunciation">'+e(header.ipa)+'</span>':''}</div>
+    ${filters}
+   </div>${nav}
+   ${thesaurus(choices,header.word)}
+   ${coll.length||related.length?`<details class="wc-bank wg-related"><summary>Explore ${e(header.word)}</summary>
+    ${related.length?'<div class="wg-links"><small>Related</small>'+chips(related,'define')+'</div>':''}
+    ${coll.length?'<div class="wg-links"><small>Word partners</small>'+chips(coll,'try')+'</div><small>Choose a word partner to preview it in your sentence.</small>':''}</details>`:''}
+   </div><div class="wc-cards">${cards.map(card).join('')}</div>${limit<total?b('more','Show more meanings','wc-wide'):''}`
+  showThes=false
+  orbit([header.word,...related,...cards.flatMap(c=>c.syn||[])])
+  panel.scrollTop=height;height=0
+ }
  function entry(c,i){
   const saved=shelf().some(x=>x.id===c.id)
+  if(c.src==='Expression')return idiomCard(c,i,saved)
+  if(c.src==='Word guide')return guideCard(c,i,saved)
   const text=c.name,head=c.head||text,example=c.examples?.[0]
   const fragments=c.extra?.filter(x=>x[0]!=='d'||x[1]!==c.def)??[]
   const more=fragments.length>1||c.examples?.length>1||c.notes?.length
@@ -556,33 +849,38 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
    ${warning?'<p class="wc-caution">Check the register. This may sound out of place in an academic response.</p>':''}
    ${example?'<blockquote>'+colouring(example,text.split('/')[0])+'</blockquote>':''}
    ${more?`<details class="wc-examples"><summary>Usage &amp; examples</summary>${fragments.length?fragments.map(([kind,v])=>`<div class="wc-line-${kind}">${e(v)}</div>`).join(''):[...c.examples.slice(1),...(c.notes||[])].map(v=>'<p>'+e(v)+'</p>').join('')}</details>`:''}
-   <div class="wc-actions">${b('preview:'+i,'Preview '+icon('go'),'wc-small')+b('find:'+i,icon('build')+' Phrases','wc-link')+b('contrast:'+i,icon('compare')+' Compare','wc-link')}</div>
+   <div class="wc-actions">${b('preview:'+i,'Preview '+icon('go'),'wc-small')+b('define:'+(c.head||text.split('/')[0]),icon('book')+' Define','wc-link')+b('find:'+i,icon('build')+' Phrases','wc-link')+b('contrast:'+i,icon('compare')+' Compare','wc-link')}</div>
   </article>`
  }
  function card(c){const n=results.push(c)-1;return entry(c,n)}
  function welcome(){
   orbit(prompts[tool])
-  panel.innerHTML=`<div class="wc-intro"><div class="wc-meta">${['01 · Meaning','02 · Collocations','03 · Word choice'][tool]}</div><h2>${['What do you want to say?','What goes with your word?','Which word fits best?'][tool]}</h2><p>${['Start with a description, then choose the meaning closest to yours.','Explore verbs, adjectives and other natural partners for a keyword.','Look up one word for alternatives or enter two for a side-by-side comparison.'][tool]}</p>
-    <div class="wc-map">${art()}${prompts[tool].slice(0,4).map((w,i)=>b('ask:'+w,e(w),'wc-node node'+i)).join('')}<span>${icon(['idea','build','compare'][tool])}</span></div></div>`
+  panel.innerHTML=`<div class="wc-intro"><div class="wc-meta">${['01 · Meaning','02 · Collocations','03 · Word choice','04 · Word guide','05 · Idioms & phrases'][tool]}</div><h2>${['What do you want to say?','What goes with your word?','Which word fits best?','How does this word work?','What does the expression mean?'][tool]}</h2><p>${['Start with a description, then choose the meaning closest to yours.','Explore verbs, adjectives and other natural partners for a keyword.','Look up one word for alternatives or enter two for a side-by-side comparison.','Check a meaning, explore a grammar pattern and see how it fits your sentence.','Search by wording or meaning. Check the context and try the expression in your draft.'][tool]}</p>
+    <div class="wc-map">${art()}${prompts[tool].slice(0,4).map((w,i)=>b('ask:'+w,e(w),'wc-node node'+i)).join('')}<span>${icon(['idea','build','compare','book','quote'][tool])}</span></div></div>`
   panel.scrollTop=0;panel.removeAttribute('aria-busy')
  }
  function renderResults(data){
   if(view!=='lookup')return
   latest=data;results=[];panel.removeAttribute('aria-busy')
   if(data.empty){welcome();return}
+  if(data.expressions){showExpressions(data);return}
+  if(data.guide){renderGuide(data);return}
   const {senses,chosen,cards,second:pair,roles,also,notes,bank,more,total,otherTotal}=data
   sense=chosen||''
   const side=tool===2&&!!other
   const pick=senses.find(x=>x.id===chosen)
   const options=senses.map(x=>`<option value="${e(x.id)}" ${chosen===x.id?'selected':''}>${e(x.tag)} · ${e(x.title)}</option>`).join('')
-  const blank=word=>`<div class="wc-empty"><strong>No close match for “${e(word)}”</strong><p>Try a shorter keyword or one of the suggestions below.</p></div>`
+  const blank=word=>`<div class="wc-empty"><strong>No close match for “${e(word)}”</strong><p>Try a shorter keyword or one of the suggestions below.</p>${b('define:'+word,icon('book')+' Try the word guide','wc-main')}</div>`
   panel.innerHTML=`<div class="wc-summary"><div class="wc-row">
    ${back.length?b('back',icon('back'),'wc-link','aria-label="Previous results"'):''}<div class="wc-meta" role="status">${side?'Word comparison':total+' '+(total===1?'match':'matches')+(senses.length>1?' &nbsp; / &nbsp; '+senses.length+' meanings':'')}</div></div>
    ${pick?`<label class="wc-sense"><span>Meaning</span><select id="wc-sense" aria-label="Choose a meaning">${options}</select></label>`:''}
    ${roles.length?`<div class="wc-filters">${['',...roles].map(x=>b('role:'+x,e(x||'All partners'),'wc-chip','aria-pressed="'+(x===group)+'"')).join('')}</div>`:''}
    ${notes.length?`<details class="wc-notes"><summary>Usage notes</summary>${notes.map(v=>'<p>'+e(v)+'</p>').join('')}</details>`:''}</div>
+   ${tool===1?'<div class="wg-links">'+b('expressions:'+query,icon('quote')+' Idioms &amp; phrasal verbs','wc-chip')+b('define:'+query,icon('book')+' Word guide','wc-chip')+'</div>':''}
+   ${data.phrasal?.length?'<div class="wg-phrasal">'+data.phrasal.map(card).join('')+'</div>':''}
+   ${tool===2?'<div class="wg-links"><small>Thesaurus</small>'+chips([query,other].filter(Boolean),'thes')+'</div>':''}
    ${side?contrast(query,other):''}
-   ${side?`<div class="wc-pair">${[[query,cards],[other,pair]].map(([k,arr])=>`<section><h2>${e(k)}</h2>${arr.length?arr.map(card).join(''):blank(k)}</section>`).join('')}</div>`:`<div class="wc-cards">${cards.length?cards.map(card).join(''):blank(query)}</div>`}
+   ${side?`<div class="wc-pair">${[[query,cards],[other,pair]].map(([k,arr])=>`<section><h2>${e(k)}</h2>${arr.length?arr.map(card).join(''):blank(k)}</section>`).join('')}</div>`:`<div class="wc-cards">${cards.length?cards.map(card).join(''):data.phrasal?.length?'':blank(query)}</div>`}
    ${more.length?`<div class="wc-more">${chips(more,side&&!pair.length?'second':'ask')}</div>`:''}
    ${limit<Math.max(total,otherTotal)?b('more','Show more results','wc-wide'):''}
    ${also.length?`<div class="wc-more"><small>Explore</small>${chips(also)}</div>`:''}
@@ -595,7 +893,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   const c=results[i],j=shelf().findIndex(r=>r.id===c.id)
   if(j<0){
    const {id,name,def,pos,src,examples,head,variants,flags}=c
-   shelf().unshift({id,name,def,pos,src,examples:examples.slice(0,2),head,variants,flags})
+   shelf().unshift(['Word guide','Expression'].includes(c.src)?{...c,examples:examples.slice(0,3)}:{id,name,def,pos,src,examples:examples.slice(0,2),head,variants,flags})
   }else shelf().splice(j,1)
   save()
   $('#wc-saved').textContent=shelf().length
@@ -631,7 +929,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   const q=el.value.trim()
   hintInput=el;seqHints=++token
   $('#wc-hints').hidden=true
-  if(q.length>1&&loaded)worker.postMessage({id:seqHints,type:'hints',q})
+  if(q.length>1&&loaded)send({id:seqHints,type:'hints',tool,q})
  }
  function search(){
   if(!input.value.trim()&&second.value.trim()&&tool===2){ask(second.value);return}
@@ -641,7 +939,9 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  function showSource(){
   view='sources';updateTools()
   panel.innerHTML=`<div class="wc-row wc-section"><h2>How to use the Companion</h2>${b('resume','Back','wc-link')}</div>
-   <div class="wc-card"><h3>Start with an idea</h3><p>Search for a familiar word or a short idea. Choose the numbered meaning closest to your sentence. In a pattern, “sb” means somebody and “sth” means something.</p>
+   <div class="wc-card"><h3>Read the word guide</h3><p>Select a word in your draft and choose Word guide. Filter by part of speech, then check the meaning, pronunciation and examples. Open a grammar label for a plain-English tip. Save the meaning you want to practise. Choose a similar word to compare it with your original.</p><h3>Check an expression</h3><p>Choose Phrasal verbs to filter results for a verb such as “take”. Search Idioms with a phrase like “break the ice” or a meaning like “very easy”. Compare examples and register labels. A literal meaning describes what actually happens. A figurative meaning expresses an idea indirectly. Try the plain alternative when one is available.</p>
+   <h3>Explore the thesaurus</h3><p>In Word guide, open Thesaurus. Choose the context closest to your sentence before comparing options. Similar words can require different grammar.</p>
+   <h3>Start with an idea</h3><p>Search for a familiar word or a short idea. Choose the numbered meaning closest to your sentence. In a pattern, “sb” means somebody and “sth” means something.</p>
    <h3>Find a natural combination</h3><p>Choose a word and look at the verbs, adjectives and prepositions that go with it. A slash separates alternatives. For example, choose one verb in “raise / increase awareness”.</p>
    <h3>Compare your options</h3><p>Read the examples before changing your draft. Check that the meaning, formality and grammar still fit. Try the new phrase in your sentence and read it aloud.</p>
    </div>`
@@ -669,7 +969,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
  text.onselect=text.onkeyup=text.onpointerup=()=>{selected();if(!edit)preview()}
  dlg.addEventListener('input',ev=>{if(ev.target.id==='wc-replace'){edit.value=ev.target.value;updatePreview()}})
  dlg.addEventListener('change',ev=>{
-  if(ev.target.id==='wc-sense'){remember();sense=ev.target.value;group='';limit=3;request()}
+  if(ev.target.id==='wc-sense'){remember();sense=ev.target.value;if(tool!==3)group='';limit=3;request()}
   if(ev.target.id==='wc-lens'){
    lens=state.wordLens=ev.target.value;save();text.value=draft()
    const i=state.drafts[notebook()]==null?text.value.indexOf(demos[lens][1]):-1
@@ -686,23 +986,37 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
   if(a==='theme')tone('theme',!space)
   else if(a!=='apply')tone(({tab:'page',second:'word',ask:'word',hint:'word',save:button.getAttribute('aria-pressed')==='true'?'off':'save',try:'write',variant:'write',contrast:'word',reveal:'correct',next:'page',shelf:'open',exit:'close',undo:'off'})[a]||'tap')
   switch(a){
+   case 'reload-guide':request();break
    case 'tab':changeTool(+v);break
+   case 'thes':remember();tool=3;ask(v,'',true);showThes=true;break
+   case 'choose':{
+    const original=latest.header.word
+    remember();tool=2;ask(original,v,true);break
+   }
+   case 'expressions':remember();tool=4;ask(v,'',true);break
+   case 'define':remember();tool=3;ask(v,'',true);break
+   case 'partners':remember();tool=1;ask(v,'',true);break
+   case 'ideas':remember();tool=0;ask(v,'',true);break
+   case 'pairword':{
+    const [n,...words]=rest
+    remember();tool=2;ask(results[+n].name,words.join(':'),true);break
+   }
    case 'ask':ask(v);break
    case 'hint':hintInput.value=v;search();break
    case 'second':ask(query,v);break
-   case 'role':remember();height=0;group=v;limit=3;request();break
+   case 'role':remember();height=0;if(tool===3)sense='';group=v;limit=3;request();break
    case 'theme':space=state.space=!space;save();paint();break
    case 'exit':case 'practice':case 'library':close(a);break
    case 'cancel':edit=null;preview();if(isSmall())$('.wc-pad').scrollTop=0;break
    case 'apply':apply();break
    case 'try':tryWord(v);break
    case 'variant':edit.value=v;$('#wc-replace').value=v;updatePreview();break
-   case 'preview':tryWord(c.name);break
+   case 'preview':tryWord(c.root&&(c.pos==='phrasal verb'||c.flags?.includes('Phrasal verb'))?c.root:c.name);break
    case 'undo':restore();break
    case 'selection':selected();ask(text.value.slice(start,end));if(isSmall())$('.wc-lookup').scrollIntoView({block:'start'});break
    case 'nextfocus':fold++;coach();break
    case 'contrast':{
-    const name=c.name.split('/')[0]
+    const name=c.flags?.includes('Phrasal verb')&&c.root?c.root:c.name.split('/')[0]
     const alternative=c.head||query
     remember();tool=2;ask(alternative&&alternative.toLowerCase()!==name.toLowerCase()?alternative:name,alternative&&alternative.toLowerCase()!==name.toLowerCase()?name:'',true)
     if(!other)second.focus()
@@ -722,7 +1036,7 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
    }
    case 'back':{
     const prev=back.pop()
-    if(prev){({query,tool,sense,group,limit,other,scroll:height}=prev);updateTools();request()}
+    if(prev){({query,tool,sense,group,limit,other,scroll:height,showThes}=prev);updateTools();request()}
     break
    }
    case 'resume':resume();break
@@ -760,6 +1074,15 @@ window.openWritingCompanion=function runCompanion({field,context,quiet,space,sta
    $('#wc-data').textContent='Select a word in your draft to look it up.'
    worker.onmessage=({data})=>{
     if(done)return
+    if(data.error&&data.guide){
+     if(data.tool===4)idiomSent=false
+     else guideSent=false
+     if(data.id===sequence&&view==='lookup'){
+      panel.removeAttribute('aria-busy')
+      panel.innerHTML='<div class="wc-empty">This reference could not load. '+b('reload-guide','Try again','wc-main')+'</div>'
+     }
+     return
+    }
     if(data.error){fail();return}
     if(data.hints&&data.id===seqHints&&document.activeElement===hintInput){
      $('#wc-hints').innerHTML=chips(data.hints,'hint');$('#wc-hints').hidden=!data.hints.length

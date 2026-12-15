@@ -289,3 +289,57 @@
  #lc-word .wc-pair section .wc-card:nth-child(n+3){order:5}
  #lc-word .wc-pair section .wc-empty{order:4}
 }
+
+/* Word guide */
+#lc-word .wc-lookup{container-type:inline-size}
+#lc-word .wc-tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+#lc-word .wc-tools button{font-size:clamp(12px,2.1cqw,17px);gap:6px;line-height:1.12}
+#lc-word .wg-banner{position:relative;overflow:hidden;padding:13px 20px 17px;border-radius:20px;isolation:isolate;border:1px solid var(--rim);background:radial-gradient(ellipse at 98% 90%,var(--wash),transparent 65%),linear-gradient(112deg,var(--low),var(--note));box-shadow:0 6px 20px #1633690c}
+#lc-word .wg-banner>svg{position:absolute;right:-2%;top:0;width:38%;height:100%;stroke:var(--pop);fill:none;stroke-width:.7;opacity:.5;z-index:-1;animation:wg-flow 10s ease-in-out infinite alternate}
+@keyframes wg-flow{to{transform:translate(5%,8%) rotate(-12deg);stroke:var(--ocean)}}
+#lc-word .wg-banner .wc-meta{color:var(--strong)}
+#lc-word .wg-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 16px}
+#lc-word .wg-title h2{color:var(--ink);font:500 clamp(31px,6.6cqw,55px)/1.08 Georgia,serif;margin:3px 0;letter-spacing:-.05em;max-width:100%}
+#lc-word .wg-ipa{color:var(--ocean);font:500 17px/1.35 'Segoe UI',Arial,sans-serif}
+#lc-word .wg-banner .wc-filters{margin-top:7px}
+#lc-word .wg-related{padding:0 5px}
+#lc-word .wg-links,#lc-word .wg-grammar,#lc-word .wg-patterns,#lc-word .wg-kicker{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#lc-word .wg-kicker b{border-radius:11px;background:var(--low);color:var(--strong);padding:7px 9px;font:600 13px/1 var(--mono);margin-right:4px}
+#lc-word .wg-links,#lc-word .wg-forms{margin:10px 0}
+#lc-word .wg-links small,#lc-word .wg-forms small{font-size:13px;color:var(--muted);font-weight:620;margin-right:5px}
+#lc-word .wg-links .wc-chip{white-space:normal;overflow-wrap:anywhere;max-width:100%;text-align:left}
+#lc-word .wg-links .wc-chip svg{width:15px;height:15px}
+#lc-word .wg-forms{font-size:14px;color:var(--pop)}
+#lc-word .wg-patterns{color:var(--strong);font-size:15px;font-weight:600;margin:9px 0}
+#lc-word .wg-patterns span+span:before{content:'·';margin-right:6px;color:var(--pop)}
+#lc-word .wg-grammar{align-items:flex-start}
+#lc-word .wg-grammar>span,#lc-word .wg-rule summary{font:600 13px/1.4 var(--font);padding:4px 10px;border-radius:15px;color:var(--ocean);background:var(--wash);width:fit-content}
+#lc-word .wg-rule[open]{flex-basis:100%}
+#lc-word .wg-rule p{font-size:15px;color:var(--muted);padding:6px 12px 0}
+#lc-word .wg-card .wg-definition{color:var(--ink);font-size:clamp(17px,2.5cqw,21px);line-height:1.35;font-weight:540;margin-block:7px 11px}
+#lc-word .wg-card h3{overflow-wrap:anywhere}
+@container(max-width:640px){#lc-word .wc-tools button svg{display:none}#lc-word .wc-tools button{padding-inline:3px}#lc-word .wg-banner>svg{opacity:.17}}
+@container(max-width:410px){#lc-word .wc-tools button{padding:6px 2px;font-size:12px;min-height:44px}#lc-word .wg-banner{padding:10px 12px}#lc-word .wg-ipa{font-size:15px}}
+
+#lc-word .wc-tools{grid-template-columns:repeat(5,minmax(0,1fr))}
+#lc-word .wc-tools button{font-size:clamp(12px,1.92cqw,16px);min-height:47px}
+#lc-word .wg-thes{border:1px solid var(--stroke);border-radius:14px;background:var(--tile);padding:11px 15px}
+#lc-word .wg-thes summary{font-weight:640;font-size:16px}
+#lc-word .wg-thes summary svg{display:inline-block;width:17px;height:16px;vertical-align:middle;margin:0 6px}
+#lc-word .wg-thes summary small{float:right;color:var(--muted);font-weight:520}
+#lc-word .wg-thes section{border-top:1px solid var(--stroke);padding-top:10px;margin-top:12px}
+#lc-word .wg-thes p,#lc-word .wg-expressions p{color:var(--ink);font-size:15px;line-height:1.45;margin:6px 0}
+#lc-word .wg-thes q{display:block;color:var(--ink);font:italic 18px/1.35 Georgia,serif}
+#lc-word .wg-thes .wc-chip{background:var(--well)}
+#lc-word .wg-thes .wc-chip:hover{background:var(--wash);color:var(--ocean)}
+#lc-word .wg-idiom{border-left:3px solid var(--pop)}
+#lc-word .wg-expressions{background:linear-gradient(107deg,var(--wash),var(--note),var(--low))}
+@container(max-width:750px){#lc-word .wc-tools button svg{display:none}}
+@container(max-width:560px){#lc-word .wc-tools button{padding:5px 1px;line-height:1.16;font-size:12px;min-height:41px}#lc-word .wc-tools{grid-template-columns:.94fr 1.04fr 1.08fr .96fr .86fr;gap:1px}#lc-word .wg-thes{padding:8px 10px}}
+@container(max-width:350px){#lc-word .wc-tools button{font-size:11px}#lc-word .wc-tools button span{overflow-wrap:normal}#lc-word .wg-thes summary small{display:none}}
+
+#lc-word .wc-tools button{padding-inline:3px;gap:4px}
+#lc-word .wg-thes summary small{margin-right:12px}
+#lc-word .wg-rule summary::after{margin-left:7px}
+#lc-word .wg-phrasal{border-left:3px solid var(--ocean);border-radius:16px}
+@container(min-width:751px){#lc-word .wc-tools button{font-size:clamp(13px,1.8cqw,16px)}}
